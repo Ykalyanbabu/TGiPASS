@@ -1,0 +1,160 @@
+.uh-topnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 48px;
+  padding: 0 20px;
+  background: linear-gradient(101.72deg, #0D919C 14.51%, #034C52 95.93%);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  position: relative;
+  
+      margin-top: 6%;
+}
+
+/* Left section */
+.uh-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Logo */
+.uh-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.uh-logo-box {
+  background: #0f766e;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.uh-logo-text {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* Menu */
+.uh-menu {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.uh-menu > li {
+  position: relative;
+}
+
+/* Menu links */
+.uh-menu a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 6px;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.uh-menu a:hover {
+  background: #e6fffa;
+  color: #0f766e;
+}
+
+/* Active */
+.uh-menu a.active {
+  background: #ccfbf1;
+  color: #0f766e;
+  font-weight: 500;
+}
+
+/* Submenu */
+.uh-submenu {
+  position: absolute;
+  z-index: 99;
+  top: 110%;
+  left: 0;
+  background: #fff;
+  min-width: 200px;
+  border-radius: 12px;
+  padding: 8px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.25s ease;
+}
+
+/* Submenu links */
+.uh-submenu a {
+  padding: 10px 16px;
+  color: #0f172a;
+}
+
+.uh-submenu a:hover {
+  background: #f1f5f9;
+  color: #0f766e;
+}
+
+/* Show dropdown */
+.uh-dropdown:hover .uh-submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Right section */
+.uh-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Search */
+.uh-search {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  outline: none;
+}
+
+/* Profile */
+.uh-profile {
+  width: 35px;
+  height: 35px;
+  background: #14b8a6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+form.d-none.d-xl-flex.align-items-center.h-100.w-lg-250px.w-xxl-300px.position-relative {
+    margin-left: 10%;
+}
+aside#menubar {
+    display: none;
+}
+input.form-control.px-sm-3.bg-light {
+    margin-left: 5%;
+}
+.app-wrapper{
+  margin: 8px 8px;
+}
+
+ul.uh-submenu li {
+    list-style: none;
+}

@@ -1,0 +1,33 @@
+footer, .footer-2__bottom-wrapper.footer-10__bottom-wrapper {
+    padding-bottom: 0px !important;
+}
+.footer-2__bottom-wrapper.footer-10__bottom-wrapper {
+    padding-bottom: 0px !important;
+}
+section.breadcrumb {
+    background: linear-gradient(45deg, transparent, #111f6c24);
+    *border-bottom: 1px dotted #ccc;
+}
+section.breadcrumb {
+    margin-top: 92px;
+}
+.breadcrumb.__list {
+    margin: 5px 0px;
+    font-size: 14px;
+    float: right;
+    font-weight: 600;
+}
+.breadcrumb.__list a {
+    font-weight: 500;
+}
+section.internaldata {
+   
+    background: url("../imgs/internalbg1.png") no-repeat top;
+    background-size:cover;
+    background-attachment: fixed;
+    
+    padding: 10px;
+    margin: 20px;
+    border-radius: 4px;
+    border: 1px solid #d8deff;
+}

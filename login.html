@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login TG-iPASS V4.0</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/login.css">
+	<link rel="shortcut icon" type="image/x-icon" href="assets/imgs/logo/favicon.png">
+	<link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+</head>
+<body>
+    <div class="container" id="container">
+	<div class="form-container sign-up-container">
+		<form action="#">
+            <img src="assets/imgs/logo/logo1.jpg" alt="logo" style="width: 100%;"/>
+			<h3>Entrepreneur Registration</h3>
+			
+             <input type="text" placeholder="Company/Enterprise Name" />
+			<input type="text" placeholder="Entrepreneur First Name" />
+			<input type="text" placeholder="Entrepreneur Last Name" />
+			<input type="text" placeholder="Email ID" />
+            <input type="text" placeholder="Mobile Number" />
+			<button>Register</button>
+		</form>
+	</div>
+	<div class="form-container sign-in-container">
+		<form action="#">
+            <img src="assets/imgs/logo/logo1.jpg" alt="logo" style="width: 100%;"/>
+			<h3 style="font-weight: 500 !important;">Entrepreneur Login<br/><br/></h3>
+			<!-- <select name="loginType" id="loginType">
+                <option value="entrepreneur">Entrepreneur</option>
+                <option value="admin">Admin</option></select> -->
+			<input type="email" placeholder="User Name" />
+			<input type="password" placeholder="Password" />
+			<div style="display: flex; align-items: center; gap: 15px;">
+  <input type="text" placeholder="Enter Code" style="padding: 12px; border: 1px solid #ccc; border-radius: 4px;width:40%">
+  
+  <div style="
+              padding: 8px 15px;
+              border-radius: 4px;
+              border: 1px solid #e9f5ff;
+              font-family: monospace;
+              font-size: 18px;
+              font-weight: bold;
+              text-decoration: line-through;
+              background: #e9f5ff;
+              box-shadow: 1px 2px 4px #ccc;
+              ">
+    WWvQRn
+  </div>
+  
+  <button style="background: none; border: none;color: #000; cursor: pointer; font-size: 20px;margin: 0px !important;
+    padding: 10px !important;"><i class="fi fi-rr-feedback-cycle-loop"></i></button>
+</div>
+			<br/>
+			<button>Login</button>
+            <a href="#">Forgot your Login ID/password?</a>
+			
+			<a href="Registration.html" target="_blank" class="ghost" style="margin-bottom: 10px;color: #2196F3;text-transform: capitalize;"> Click here for Register! </a>
+		</form>
+	</div>
+	<div class="overlay-container">
+		<div class="overlay">
+			<div class="overlay-panel overlay-left">
+				<h2 style="
+    
+    
+    color: #000;font-weight: 500;
+">Hello, Welcome Back!</h2>
+				
+				<p style="color: #000;">To keep connected with us please login with your personal info</p>
+				<button class="ghost" id="signIn" style="background: #063860;border: 1px solid #063860;">Login</button>
+				<a href="index.html"><button class="ghost" id="signIn" style="padding: 12px 46px !important;background: #2196F3;border: 1px solid blue;box-shadow: 1px 2px 2px #0d1b5a;margin-top: 15px;"> Home </button></a>
+				
+			</div>
+			<div class="overlay-panel overlay-right">
+				<h2 style="
+    position: fixed;
+    top: 10px;
+    color: #000;font-weight: 500;
+">Hello, Entrepreneur!</h2>
+				
+				<a href="index.html"><button class="ghost" id="signUp" style="padding: 12px 54px !important;background: #2196F3;border: 1px solid #18a364;box-shadow: 1px 2px 2px #697e74;position: fixed;bottom: 20px;left: 32%;"> Home </button></a>
+			</div>
+		</div>
+	</div>
+</div>
+
+<footer>
+	<div class="footer-2__bottom">
+                            <div class="footer-2__copyright">
+                                <p>Copyright © 2025 Government of Telangana. All Rights Reserved Industries Chasing Cell.</p>
+                            </div>
+                            <div class="footer-2__copyright-menu" style="text-align: right;">
+                                <p>Design and Developed by : <img src="assets/imgs/fotterlogo1.png" alt="Fotter CMS logo" style="width: 16%;margin-top: -7px;margin-bottom: -11px;"> </p>
+                            </div>
+                        </div>
+</footer>
+<script>
+    const signUpButton = document.getElementById('signUp');
+const signInButton = document.getElementById('signIn');
+const container = document.getElementById('container');
+
+signUpButton.addEventListener('click', () => {
+	container.classList.add("right-panel-active");
+});
+
+signInButton.addEventListener('click', () => {
+	container.classList.remove("right-panel-active");
+});
+</script>
+</body>
+</html>

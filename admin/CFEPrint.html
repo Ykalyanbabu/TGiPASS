@@ -1,0 +1,1741 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- begin::UrbanHub Meta Basic -->
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#0D919C">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="LayoutDrop">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="keywords" content="Real Estate Dashboard, Property Management System, Real Estate Admin Template, Property Listing Dashboard, Rent & Lease Management, Real Estate CRM, Agent Management System, Housing Society Dashboard, Apartment Management System, Real Estate Analytics, Property Booking Dashboard, Real Estate Web App, Bootstrap Real Estate Template, Modern Real Estate UI Kit, Responsive Admin Template, Property Sales Dashboard">
+  <meta name="description" content="UrbanHub is a modern and feature-rich Real Estate Management Admin Dashboard Template built with Bootstrap. It includes tools for managing properties, agents, leads, bookings, payments, maintenance, and detailed analytics — perfect for real estate companies, builders, housing societies, and property management platforms.">
+  <!-- end::UrbanHub Meta Basic -->
+
+  <!-- begin::UrbanHub Meta Social -->
+  <meta property="og:url" content="https://ipass.telangana.gov.in/">
+  <meta property="og:site_name" content="TGiPASS V4.0">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:title" content="TGiPASS V4.0">
+  <meta property="og:description" content="UrbanHub is a professional Real Estate Management Admin Dashboard Template with tools for managing properties, agents, payments, bookings, and analytics.">
+  <meta property="og:image" content="https://ipass.telangana.gov.in/">
+  <!-- end::UrbanHub Meta Social -->
+
+  <!-- begin::UrbanHub Meta Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:url" content="https://ipass.telangana.gov.in/">
+  <meta name="twitter:creator" content="@layoutdrop">
+  <meta name="twitter:title" content="TGiPASS V4.0">
+  <meta name="twitter:description" content="A complete Real Estate Admin Dashboard Template for managing listings, agents, payments, bookings, and analytics.">
+  <!-- end::UrbanHub Meta Twitter -->
+
+  <!-- begin::UrbanHub Website Page Title -->
+  <title>TGiPASS V4.0</title>
+  <!-- end::UrbanHub Website Page Title -->
+
+  <!-- begin::UrbanHub Mobile Specific -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- end::UrbanHub Mobile Specific -->
+
+  <!-- begin::UrbanHub Favicon Tags -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+  <!-- end::UrbanHub Favicon Tags -->
+
+  <!-- begin::UrbanHub Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="../css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!-- end::UrbanHub Google Fonts -->
+
+  <link rel="stylesheet" href="assets/libs/bootstrap-select/css/bootstrap-select.min.css">
+
+  <!-- begin::UrbanHub Required Stylesheet -->
+  <link rel="stylesheet" href="assets/libs/flaticon/css/all/all.css">
+  <link rel="stylesheet" href="assets/libs/lucide/lucide.css">
+  <link rel="stylesheet" href="assets/libs/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/libs/simplebar/simplebar.css">
+  <!-- end::UrbanHub Required Stylesheet -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- begin::UrbanHub CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/libs/jsvectormap/jsvectormap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- end::UrbanHub CSS Stylesheet -->
+
+  <style>
+
+.form-page{
+  max-width:1000px;
+  margin:30px auto;
+  background:#fff;
+  padding:35px;
+  border-radius:16px;
+}
+
+.header{
+  text-align:center;
+  padding-bottom:15px;
+}
+
+
+.header h2{
+  margin:18px 0 0;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  font-family: "Times New Roman", serif;
+}
+.sub-title{
+  font-size:18px;
+  font-weight:600;
+  color:#000;
+  padding:12px 14px;
+}
+
+.section{
+  margin-top:15px;
+  border:1px solid #d1d5db;
+  border-radius:14px;
+  overflow:hidden;
+  background:#fff;
+}
+
+.section-title{
+  background:#ebf3f4;
+  color:#000000;
+  text-align:center;
+  padding:10px;
+  font-size:16px;
+  font-weight:700;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+td,th{
+  border:1px solid #d1d5db;
+  padding:12px 14px;
+  font-size:15px;
+  vertical-align:middle;
+}
+
+td.label{
+  font-weight:600;
+  color:#111827;
+}
+
+td.value{
+  color:#111827;
+  font-weight:500;
+}
+
+.bold{
+  font-weight:800;
+}
+
+.spacer{
+  height:40px;
+}
+
+@media(max-width:768px){
+  .form-page{
+    margin:10px;
+    padding:18px;
+  }
+
+  .header h2{
+    font-size:20px;
+  }
+
+  .section-title{
+    font-size:17px;
+  }
+
+  table,tbody,tr,td,th{
+    display:block;
+    width:100%;
+  }
+
+  td,th{
+    border-bottom:none;
+  }
+
+  tr{
+    border-bottom:1px solid #d1d5db;
+  }
+}
+</style>
+</head>
+
+<body>
+  <div class="page-layout">
+
+    <!-- begin::UrbanHub Page Header -->
+    <header class="app-header">
+      <div class="app-header-inner">
+        <div class="app-header-start">
+          <button class="app-toggler" type="button">
+            <i class="fi fi-br-angle-small-left"></i>
+          </button>
+          <div class="app-header-brand">
+            <a class="navbar-brand-logo" href="index.html">
+              <img src="assets/images/logo1.jpg" alt="">
+            </a>
+            
+          </div>
+          <form class="d-none d-xl-flex align-items-center h-100 w-lg-450px w-xxl-300px position-relative" action="#">
+            <a class="navbar-brand-logo ml-5 mr-5" href="index.html">
+              <img src="assets/images/logo1.jpg" alt=""> 
+            </a>
+             <!-- <img src="assets/images/logo1.jpg" alt="UrbanHub Admin Dashboard"> -->
+            <input type="text" class="form-control px-sm-3 bg-light" placeholder="Search anything">
+            <button type="button" class="btn btn-sm text-primary border-0 position-absolute end-0 me-3 p-0">
+              <i class="fi fi-rr-search"></i>
+            </button>
+            
+          </form>
+          <h6 class="mt-2 fw-bold"><i class="icon-phone-call"></i> Helpdesk :: 040-23441636</h6>
+          
+        </div>
+        <div class="app-header-end">
+          <div class="d-flex align-items-center gap-sm-1 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="javascript:void(0);" class="btn btn-icon btn-action-gray" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <i class="icon-bell">
+                  <span class="visually-hidden">New alerts</span>
+                </i>
+              </a>
+              <div class="dropdown-menu dropdown-menu-lg-end p-0 w-300px mt-2">
+                <div class="px-3 py-3 border-bottom d-flex justify-content-between align-items-center">
+                  <h6 class="mb-0">Notifications <span class="badge badge-sm rounded-pill bg-primary ms-1">9</span>
+                  </h6>
+                  <i class="bi bi-x-lg cursor-pointer"></i>
+                </div>
+                <div class="p-2" style="height: 300px;" data-simplebar="">
+                  <ul class="list-group list-group-hover list-group-smooth list-group-unlined">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar2.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">Need to update the details.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">7 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-success rounded-circle text-white">D</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Design Team</h6>
+                        <small class="text-body d-block">Check your shared folder.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">6 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-dark rounded-circle text-white">
+                        <i class="fi fi-rr-lock"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Security Update</h6>
+                        <small class="text-body d-block">Password successfully set.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-info rounded-circle text-white">
+                        <i class="fi fi-rr-shopping-cart"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Invoice #1432</h6>
+                        <small class="text-body d-block">has been paid Amount: $899.00</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-danger rounded-circle text-white">R</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">added you to Dashboard Analytics</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar3.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Olivia Clark</h6>
+                        <small class="text-body d-block">You can now view the “Report”.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">4 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-danger rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar5.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Isabella Walker</h6>
+                        <small class="text-body d-block">@Isabella please review.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">2 hr ago</small>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="p-2">
+                  <a href="javascript:void(0);" class="btn w-100 btn-primary">View all notifications</a>
+                </div>
+              </div>
+            </div>
+            <a href="email/inbox.html.htm" class="btn btn-md btn-icon btn-action-gray">
+              <i class="icon-message-square-text"></i>
+              <span class="visually-hidden">Inbox</span>
+            </a>
+            <a href="calendar.html.htm" class="btn btn-md btn-icon btn-action-gray d-none d-sm-flex">
+              <i class="icon-calendar"></i>
+              <span class="visually-hidden">Calendar</span>
+            </a>
+            <a href="javascript:void(0);" class="btn btn-md btn-icon btn-action-gray theme-btn">
+              <i class="icon-sun-medium icon-light"></i>
+              <i class="icon-moon icon-dark"></i>
+            </a>
+          </div>
+          <div class="d-flex align-items-center gap-sm-2 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="#" class="d-flex align-items-center py-2" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <div class="text-end me-2 d-none d-lg-inline-block">
+                  <div class="fw-bold text-dark">Y Kalyanbabu</div>
+                  <small class="text-body d-block lh-sm">
+                    <i class="fi fi-rr-angle-down text-3xs me-1"></i> Manager
+                  </small>
+                </div>
+                <div class="avatar avatar-sm rounded-circle avatar-status-success">
+                  <img src="assets/images/avatar/avatar1.webp" alt="">
+                </div>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end w-225px mt-1">
+                <li class="d-flex align-items-center p-2">
+                  <div class="avatar avatar-sm rounded-circle">
+                    <img src="assets/images/avatar/avatar1.webp" alt="">
+                  </div>
+                  <div class="ms-2">
+                    <div class="fw-bold text-dark">Y Kalyanbabu </div>
+                    <small class="text-body d-block lh-sm">kalyan_y@gamil.com</small>
+                  </div>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-user scale-1x"></i> View Profile
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/faq.html.htm">
+                    <i class="fi fi-rs-interrogation scale-1x"></i> Help Center
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-settings scale-1x"></i> Account Settings
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/pricing.html.htm">
+                    <i class="fi fi-rr-usd-circle scale-1x"></i> Upgrade Plan
+                  </a>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2 text-danger" href="authentication/login.html.htm">
+                    <i class="fi fi-sr-exit scale-1x"></i> Log Out
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end::UrbanHub Page Header -->
+     <header class="uh-topnav">
+  
+  <div class="uh-left">
+   
+
+    <ul class="uh-menu">
+      <li><a class="active" href="index.html"><i data-lucide="home"></i> Dashboard</a></li>
+<!-- 
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="factory"></i> Industry Registration <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="#"><i data-lucide="inbox"></i> Inbox</a></li>
+          <li><a href="#"><i data-lucide="send"></i> Messages</a></li>
+        </ul>
+      </li> -->
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="map-pin"></i> Plot Allotment <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="plotallotment.html"><i data-lucide="calendar-days"></i> New Apply</a></li>
+          <li><a href="Userdashboard.html"><i data-lucide="clock"></i> Check DashBoard</a></li>
+          <li><a href="frmTSIICPaymentPrint.html"><i data-lucide="settings"></i> Payment Print Ack</a></li>
+        </ul>
+      </li>
+
+       <li class="uh-dropdown">
+        <a href="#"><i data-lucide="file-plus"></i> Pre-Establishment(CFE) <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="PreEstablishmentdashboard.html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="Questionnaire.html"><i data-lucide="calendar-days"></i> Questionnaire</a></li>
+          <!-- <li><a href="DepartmentApprovalDetails.html"><i data-lucide="clock"></i> CAF</a></li> -->
+          <li><a href="CfeQueryRespondDetails.html"><i data-lucide="settings"></i> Respond To Query</a></li>
+
+          <li><a href="DepartmentApprovalDetails.html"><i data-lucide="settings"></i> Payment</a></li>
+          <li><a href="ApplicationTrakerDetailed.html"><i data-lucide="settings"></i> Track Your Application</a></li>
+          <!-- <li><a href="ApplicantPaymentDtls.html"><i data-lucide="settings"></i> Payment History</a></li>
+          <li><a href="AcknowledgmentEntrPrint.html"><i data-lucide="settings"></i> Print Acknowledgment</a></li>
+          
+          <li><a href="CFEPrint.html"><i data-lucide="settings"></i> Print CFE</a></li>
+          <li><a href="SearchDuplicateReceipt.html"><i data-lucide="settings"></i> Duplicate Receipt</a></li> -->
+        </ul>
+      </li>
+
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="settings"></i> Pre-Operational(CFO) <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="PreOperational(CFO).html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="QuestionnaireCFO.html"><i data-lucide="calendar-days"></i> Questionnaire</a></li>
+          <li><a href="DepartmentApprovalDetailsCFO.html"><i data-lucide="clock"></i> CAF</a></li>
+          <li><a href="CFEDepartmentsViewApplStatusCFO.html"><i data-lucide="settings"></i> Respond To Query</a></li>
+
+          <li><a href="DepartmentApprovalDetailsCFO.html"><i data-lucide="settings"></i> Payment</a></li>
+          <li><a href="AcknowledgmentEntrPrint.html"><i data-lucide="settings"></i>Print Acknowledgment</a></li>
+          <li><a href="ApplicationTrakerDetailed.html"><i data-lucide="settings"></i> Track Your Application</a></li>
+          <li><a href="CFOPrint.html"><i data-lucide="settings"></i> Print CFO</a></li>
+        </ul>
+      </li>
+      
+      <li class="uh-dropdown"><a href="#"><i data-lucide="refresh-cw"></i> Renewals <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="RenewalDashboard.html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="RenewalApplicationslist.html"><i data-lucide="file-text"></i>Print Acknowledgment</a></li>
+        </ul>
+      </li>
+      
+      <li><a href="#"><i data-lucide="badge-percent"></i> Incentives</a></li>
+      <li><a href="#"><i data-lucide="alert-circle"></i> Help Desk</a></li>
+      
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="grid-2x2"></i> Other's <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="Loan.html"><i data-lucide="calendar-days"></i> Loan Application</a></li>
+          <li><a href="#"><i data-lucide="clock"></i> Check DashBoard</a></li>
+          <li><a href="#"><i data-lucide="settings"></i> Payment Print Ack</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- <div class="uh-right">
+    <input type="text" placeholder="Search anything..." class="uh-search">
+    <div class="uh-profile">RB</div>
+  </div> -->
+
+</header>
+
+<nav aria-label="breadcrumb" class="breadcrumb">
+                  <ol class="breadcrumb p-3 rounded">
+                    <li class="breadcrumb-item">
+                      <a class="link-primary" href="javascript:void(0);">
+                        <i class="fi fi-rr-home"></i>
+                        <span class="visually-hidden">Home</span>
+                      </a>
+                    </li>
+                    <li class="breadcrumb-item">
+                      <a class="link-primary fw-medium text-decoration-none" href="javascript:void(0);">Dashboard</a>
+                    </li>
+                    <!-- <li class="breadcrumb-item active" aria-current="page">
+                      Data
+                    </li> -->
+                  </ol>
+                  <ol>
+                    <!-- <button type="button" class="btn btn-sm btn-subtle-dark waves-effect waves-light"><i data-lucide="send-to-back"></i> Back</button> -->
+
+                    <button type="button" class="btn btn-sm btn-subtle-dark waves-effect waves-light"><i data-lucide="send-to-back"></i> Track Application</button>
+                  </ol>
+                </nav>
+
+    <!-- begin::UrbanHub Sidebar Menu -->
+    <aside class="app-menubar" id="menubar">
+      <button class="app-toggler" type="button">
+        <i class="fi fi-br-angle-small-left"></i>
+      </button>
+      <div class="app-navbar-brand">
+        <a class="navbar-brand-logo" href="index.html">
+          <img src="assets/images/logo1.jpg" alt="UrbanHub Admin Dashboard">
+        </a>
+        
+      </div>
+      <nav class="app-navbar" data-simplebar="">
+        <ul class="menubar">
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);">
+              <i class="icon-house"></i>
+              <span class="menu-label">Dashboard</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="index.html.htm">
+                  <span class="menu-label">Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="index-2.html.htm">
+                  <span class="menu-label">Agent Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="index-3.html.htm">
+                  <span class="menu-label">Analytics Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="add-agent.html.htm">
+                  <span class="menu-label">Add Agents</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="all-agents.html.htm">
+                  <span class="menu-label">All Agents</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="agent-profile.html.htm">
+                  <span class="menu-label">Agent Profile</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="add-property.html.htm">
+                  <span class="menu-label">Add Property</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-list.html.htm">
+                  <span class="menu-label">Property List</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-grid.html.htm">
+                  <span class="menu-label">Property Grid</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-details.html.htm">
+                  <span class="menu-label">Property Details</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="chat.html.htm">
+              <i class="icon-message-square-text"></i>
+              <span class="menu-label">Chat</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="calendar.html.htm">
+              <i class="icon-calendar-days"></i>
+              <span class="menu-label">Calendar</span>
+            </a>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-mail-open"></i>
+              <span class="menu-label">Email</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="email/inbox.html.htm">
+                  <span class="menu-label">Inbox</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="email/compose.html.htm">
+                  <span class="menu-label">Compose</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="email/read-email.html.htm">
+                  <span class="menu-label">Read email</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-file"></i>
+              <span class="menu-label">Pages</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="pages/pricing.html.htm">
+                  <span class="menu-label">Pricing</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/faq.html.htm">
+                  <span class="menu-label">FAQ's</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/coming-soon.html.htm">
+                  <span class="menu-label">Coming Soon</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/error-404.html.htm">
+                  <span class="menu-label">Error 404</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-circle-user-round"></i>
+              <span class="menu-label">Authentication</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/login.html.htm">
+                  <span class="menu-label">Login</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/register.html.htm">
+                  <span class="menu-label">Register</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/forgot-password.html.htm">
+                  <span class="menu-label">Forgot Password</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/new-password.html.htm">
+                  <span class="menu-label">New Password</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-folder-open"></i>
+              <span class="menu-label">UI Components</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="components/accordion.html.htm">
+                  <span class="menu-label">Accordion</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/alerts.html.htm">
+                  <span class="menu-label">Alerts</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/badge.html.htm">
+                  <span class="menu-label">Badge</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/breadcrumb.html.htm">
+                  <span class="menu-label">Breadcrumb</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/buttons.html.htm">
+                  <span class="menu-label">Buttons</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/typography.html.htm">
+                  <span class="menu-label">Typography</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/button-group.html.htm">
+                  <span class="menu-label">Button Group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/card.html.htm">
+                  <span class="menu-label">Card</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/collapse.html.htm">
+                  <span class="menu-label">Collapse</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/carousel.html.htm">
+                  <span class="menu-label">Carousel</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/dropdowns.html.htm">
+                  <span class="menu-label">Dropdowns</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/modal.html.htm">
+                  <span class="menu-label">Modal</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/list-group.html.htm">
+                  <span class="menu-label">List Group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/tabs.html.htm">
+                  <span class="menu-label">Tabs</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/offcanvas.html.htm">
+                  <span class="menu-label">Offcanvas</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/pagination.html.htm">
+                  <span class="menu-label">Pagination</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/popovers.html.htm">
+                  <span class="menu-label">Popovers</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/progress.html.htm">
+                  <span class="menu-label">Progress</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/scrollspy.html.htm">
+                  <span class="menu-label">Scrollspy</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/spinners.html.htm">
+                  <span class="menu-label">Spinners</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/toasts.html.htm">
+                  <span class="menu-label">Toasts</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/tooltips.html.htm">
+                  <span class="menu-label">Tooltips</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-star"></i>
+              <span class="menu-label">Icons</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="icons/flaticon.html.htm">
+                  <span class="menu-label">Flaticon</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="icons/lucide.html.htm">
+                  <span class="menu-label">Lucide</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="icons/fontawesome.html.htm">
+                  <span class="menu-label">Font Awesome</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-file-text"></i>
+              <span class="menu-label">Form Elements</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-elements.html.htm">
+                  <span class="menu-label">Form Elements</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-floating.html.htm">
+                  <span class="menu-label">Form floating</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-input-group.html.htm">
+                  <span class="menu-label">Form input group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-layout.html">
+                  <span class="menu-label">Form layout</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-validation.html">
+                  <span class="menu-label">Form validation</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/flatpickr.html">
+                  <span class="menu-label">Flatpickr</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/tagify.html">
+                  <span class="menu-label">Tagify</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-table-2"></i>
+              <span class="menu-label">Table</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="table/tables-basic.html">
+                  <span class="menu-label">Table</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="table/tables-datatable.html">
+                  <span class="menu-label">Datatable</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-chart-pie"></i>
+              <span class="menu-label">Charts</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="chart/apexchart.html">
+                  <span class="menu-label">Apex Chart</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="chart/chartjs.html">
+                  <span class="menu-label">Chart JS</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-map-pinned"></i>
+              <span class="menu-label">Maps</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="maps/jsvectormap.html">
+                  <span class="menu-label">JS Vector Map</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="maps/leaflet.html">
+                  <span class="menu-label">Leaflet</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="javascript:void(0);">
+              <i class="icon-badge-percent"></i>
+              <span class="menu-label">Badge</span>
+              <span class="badge badge-sm rounded-pill bg-secondary ms-2 float-end">5</span>
+            </a>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-layers"></i>
+              <span class="menu-label">Multi Level</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item menu-arrow">
+                <a class="menu-link" href="javascript:void(0);">
+                  <span class="menu-label">Multi Level 2</span>
+                </a>
+                <ul class="menu-inner">
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="app-footer">
+        <a href="pages/faq.html.htm" class="btn btn-outline-light btn-shadow btn-app-nav w-100">
+          <i class="fi fi-rs-interrogation text-primary"></i>
+          <span class="nav-text">Help and Support</span>
+        </a>
+      </div>
+    </aside>
+    <!-- end::UrbanHub Sidebar Menu -->
+
+    <main class="app-wrapper">
+      <div class="row">
+        <div class="col-lg-12">
+            <div class="card">
+              <div class="card-header">
+                <h6 class="card-title">CFE Print Page</h6>
+              </div>
+              <div class="card-body">
+
+                <form class="row g-3 needs-validation" novalidate="">
+                  <div class="form-page">
+
+                      <div class="header">
+                        <div class=""><img src="assets/images/logo1.jpg" alt=""></div>
+                        <h2>TG-iPASS COMMON APPLICATION FORM</h2>
+                      </div>
+
+                      <div class="section">
+                        <table>
+                          <tr>
+                            <td class="label">UID No:</td>
+                            <td class="value">LRG0060012140685</td>
+                          </tr>
+                          <tr>
+                            <td class="label">NAME OF INDUSTRIAL UNDERTAKING</td>
+                            <td class="value">ABC Solutions PVT LTD</td>
+                          </tr>
+                          <tr>
+                            <td class="label">NAME OF PROMOTER</td>
+                            <td class="value">ss</td>
+                          </tr>
+                          <tr>
+                            <td class="label">S/o. D/o. W/o</td>
+                            <td class="value">x</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <div class="section">
+                        <div class="section-title">Proposed Location of Unit Address</div>
+                        <table>
+                          <tr>
+                            <td class="label">Location of Factory</td>
+                            <td class="value" colspan="3">Kamareddy</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Survey No</td>
+                            <td class="value">Sy NO: 44847,46p</td>
+                            <td class="label">Name of District Grampanchayat/IE/IDA/SEZ</td>
+                            <td class="value">cmsrajnikar</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Village/Town</td>
+                            <td class="value">Fareedpet</td>
+                            <td class="label">Mandal</td>
+                            <td class="value">Palvancha</td>
+                          </tr>
+                          <tr>
+                            <td class="label">District</td>
+                            <td class="value">Kamareddy</td>
+                            <td class="label">PinCode</td>
+                            <td class="value">502336</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Email-ID</td>
+                            <td class="value">tester@gmail.com</td>
+                            <td class="label">Telephone</td>
+                            <td class="value">04044608222</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Total extent of site area as per document(in Sq.mts)</td>
+                            <td class="value">406709.40</td>
+                            <td class="label">Proposed area for development(in Sq mts)</td>
+                            <td class="value">15000.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Total built-up area(in Sq.mts)</td>
+                            <td class="value">10000000.00</td>
+                            <td class="label">Existing width of approach road(in feet)</td>
+                            <td class="value">60.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Type of Approach Road</td>
+                            <td class="value">WDM</td>
+                            <td class="label">Land comes under</td>
+                            <td class="value">DT&amp;CP</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Case type</td>
+                            <td class="value">Pvt Ltd</td>
+                            <td class="label">Category of Industry</td>
+                            <td class="value">White</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Caste</td>
+                            <td class="value">OC</td>
+                            <td class="label">Building Approval</td>
+                            <td class="value">Revised</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Differently Abled</td>
+                            <td class="value">No</td>
+                            <td class="label">Height of the building (in mtrs.)</td>
+                            <td class="value">11.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Type of Building</td>
+                            <td class="value">Industrial</td>
+                            <td class="label">Is land part of</td>
+                            <td class="value">Approved layout</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Women Entrepreneur</td>
+                            <td class="value">NO</td>
+                            <td class="label">Minority</td>
+                            <td class="value">NO</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Category of Registration</td>
+                            <td class="value">EM-PART I</td>
+                            <td class="label">Registration No</td>
+                            <td class="value">1</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Registration Date</td>
+                            <td class="value">12-02-2025</td>
+                            <td class="label">Type of Factories</td>
+                            <td class="value">Non-Hazardous</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Land Use as per Master Plan</td>
+                            <td class="value">Industrial</td>
+                            <td class="label">Affected in Road Widening</td>
+                            <td class="value">Extend of affected area in sq.mts : 15000.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Land Conversion to</td>
+                            <td class="value">Manufacturing</td>
+                            <td class="value"></td>
+                            <td class="value"></td>
+                          </tr>
+                        </table>
+                      </div>
+                      <div class="section">
+                        <div class="section-title">Address of the Entreprenuer</div>
+                        <table>
+                          <tr>
+                            <td class="label">Door No.</td>
+                            <td class="value">3</td>
+                            <td class="label">Street Name</td>
+                            <td class="value">Y</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Village/Town</td>
+                            <td class="value">Dornakal</td>
+                            <td class="label">State</td>
+                            <td class="value">Telangana</td>
+                          </tr>
+                          <tr>
+                            <td class="label">District</td>
+                            <td class="value">Mahabubabad</td>
+                            <td class="label">PinCode</td>
+                            <td class="value">342132</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Cell No</td>
+                            <td class="value">1234567890</td>
+                            <td class="label">Mandal</td>
+                            <td class="value">Dornakal</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Email-ID</td>
+                            <td class="value">tester@gmail.com</td>
+                            <td class="label">Telephone</td>
+                            <td class="value"></td>
+                          </tr>
+                        </table>
+                      </div>
+                      <div class="spacer"></div>
+                      <div class="section">
+                        <div class="section-title">Proposal</div>
+                        <table>
+                          <tr>
+                            <td class="label">Proposal For</td>
+                            <td class="value">New</td>
+                          </tr>
+                          <tr>
+                            <td class="value"></td>
+                            <td class="label">Proposed Investment</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Land Value(in Lakhs)</td>
+                            <td class="value">100.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Building Value(in Lakhs)</td>
+                            <td class="value">100.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Plant and Machinery Value (in Lakhs)</td>
+                            <td class="value">100.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Total Value (in Lakhs)</td>
+                            <td class="value">300</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Annual Turnover(in Lakhs)</td>
+                            <td class="value">20</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <div class="section">
+                        <div class="section-title">Probable Employment Potential(In NO. of persons to be employed)</div>
+                        <table>
+                          <tr>
+                            <td class="label"></td>
+                            <td class="label">Male</td>
+                            <td class="label">Female</td>
+                          </tr>
+                          <tr>
+                            <td class="label">DIRECT</td>
+                            <td class="value">300</td>
+                            <td class="value">200</td>
+                          </tr>
+                          <tr>
+                            <td class="label">INDIRECT</td>
+                            <td class="value">3</td>
+                            <td class="value">3</td>
+                          </tr>
+                          <tr>
+                            <td class="label">TOTAL</td>
+                            <td class="value">303</td>
+                            <td class="value">203</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!-- LINE OF ACTIVITY -->
+                      <div class="section">
+                        <div class="section-title">LINE OF ACTIVITY</div>
+                        <table>
+                          <tr>
+                            <td class="label">Line of Activity</td>
+                            <td class="value">THERMOMETER MANUFACTURING-Digital thermometer manufacturing</td>
+                          </tr>
+                        </table>
+
+                        <table>
+                          <tr><td class="label" colspan="5">LINE OF MANUFACTURE</td></tr>
+                          <tr>
+                            <td class="label">S No</td>
+                            <td class="label">Item</td>
+                            <td class="label">Quantity</td>
+                            <td class="label">Units</td>
+                            <td class="label">Quantity Per</td>
+                          </tr>
+                          <tr>
+                            <td class="value">1</td>
+                            <td class="value">dfss</td>
+                            <td class="value">2</td>
+                            <td class="value">KG</td>
+                            <td class="value">Week</td>
+                          </tr>
+                        </table>
+
+                        <table>
+                          <tr><td class="label" colspan="5">RAW MATERIALS USED IN PROCESS</td></tr>
+                          <tr>
+                            <td class="label">S No</td>
+                            <td class="label">Item</td>
+                            <td class="label">Quantity</td>
+                            <td class="label">Units</td>
+                            <td class="label">Quantity Per</td>
+                          </tr>
+                          <tr>
+                            <td class="value">1</td>
+                            <td class="value">glysen</td>
+                            <td class="value">12</td>
+                            <td class="value">Tonne</td>
+                            <td class="value">Day</td>
+                          </tr>
+                          <tr>
+                            <td class="value">2</td>
+                            <td class="value">ddd</td>
+                            <td class="value">4</td>
+                            <td class="value">Tonne</td>
+                            <td class="value">Week</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!-- POWER -->
+                      <div class="section">
+                        <div class="section-title">Power</div>
+                        <table>
+                          <tr>
+                            <td class="label">Contracted maximum demand in KVA :</td>
+                            <td class="value">8</td>
+                            <td class="label">Connected load in KW/HP:</td>
+                            <td class="value">0/10</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Aggregate Installed Capacity OF The transformer to be installed by the Entrepreneur:</td>
+                            <td class="value">0</td>
+                            <td class="label">Required Voltage Level:</td>
+                            <td class="value">LT</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <div class="section">
+                        <table>
+                          <tr>
+                            <td class="label">Any other services existing in the same premises:</td>
+                            <td class="value">No</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!-- WORKING HOURS -->
+                      <div class="section">
+                        <div class="section-title">Proposed maximum working hours:</div>
+                        <table>
+                          <tr>
+                            <td class="label">Per day</td>
+                            <td class="value">14</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Per month</td>
+                            <td class="value">16</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Expected month and year of trial production:</td>
+                            <td class="value">12-02-2025</td>
+                            <td class="label">Probable date of requirement of power supply:</td>
+                            <td class="value">19-02-2025</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!-- WATER -->
+                      <div class="section">
+                        <div class="section-title">Water</div>
+                        <table>
+                          <tr>
+                            <td class="label">Water supply from :</td>
+                            <td class="value">New Bore well, HMWS & SB, Rivers/Canals</td>
+                            <td class="label">Water requirement</td>
+                            <td class="value"></td>
+                          </tr>
+                          <tr>
+                            <td class="label">Drinking water ( in KL/Day ):</td>
+                            <td class="value">5.60</td>
+                            <td class="label">Water for processing(Industrial use) ( in KL/Day ):</td>
+                            <td class="value">20.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Source of water:</td>
+                            <td class="value"></td>
+                            <td class="label">Requirement of water (in KL/Day):</td>
+                            <td class="value">6.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Quantity of water required for consumptive use (in KL/Day)</td>
+                            <td class="value">10.00</td>
+                            <td class="label">Quantity of required for non-consumptive use (in KL/Day):</td>
+                            <td class="value">12.00</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Geo Coordinates of Proposed Intake Point</td>
+                            <td class="value">1222</td>
+                            <td class="label">Geo Coordinates of Proposed Storage Point/ Utilisation point</td>
+                            <td class="value">1221</td>
+                          </tr>
+                          <tr>
+                            <td class="label">Minimum Water requirements ( mcft) per annum</td>
+                            <td class="value">12</td>
+                            <td class="label">Maximum Water requirement ( mcft) per annum</td>
+                            <td class="value">12</td>
+                          </tr>
+                        </table>
+                      </div>
+                      <div class="section fire-section">
+                        <div class="section-title">FIRE</div>
+
+                        <table>
+                          <tr>
+                            <td class="label">Height of the building (in mtrs.)</td>
+                            <td class="value">17.00</td>
+                            <td class="label">Height of each floor (in mtrs.)</td>
+                            <td class="value">2.80</td>
+                          </tr>
+
+                          <tr>
+                            <td colspan="4" class="sub-title">Means of Escape</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Internal Stair Case</td>
+                            <td class="value"></td>
+                            <td class="label">External Stair Case</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Width of Stair Case ((min 1)</td>
+                            <td class="value"></td>
+                            <td class="label">No Of Exits</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Width of each exit (in mts.)</td>
+                            <td class="value"></td>
+                            <td class="label">Width of Stair Case ((min 1.5 mtrs)</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td colspan="4" class="sub-title">Open spaces all around the building: (in mts)</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">East</td>
+                            <td class="value">4.00</td>
+                            <td class="label">West</td>
+                            <td class="value">4.00</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">North</td>
+                            <td class="value">3.00</td>
+                            <td class="label">South</td>
+                            <td class="value">5.00</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">Level of the ground</td>
+                            <td class="value" colspan="2">Not Levelled</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">Fire Detection System (Automatic)</td>
+                            <td class="value" colspan="2">Heat</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">Fire Alarm System</td>
+                            <td class="value" colspan="2">Manual</td>
+                          </tr>
+
+                          <tr>
+                            <td colspan="4" class="sub-title">Automatic Fire Fighting System:</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">Sprinkler</td>
+                            <td class="value" colspan="2">No</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">Foam</td>
+                            <td class="value" colspan="2"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">CO2</td>
+                            <td class="value" colspan="2">No</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">DCP</td>
+                            <td class="value" colspan="2"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">Fire service inlet: One - 4 way</td>
+                            <td class="value" colspan="2"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Under ground static water tank capacity (in hydrants lts.)</td>
+                            <td class="value"></td>
+                            <td class="label">Number of Court yard</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Fire pumps - Electrical 15 mtrs. To 30 mtrs. Ht.</td>
+                            <td class="value"></td>
+                            <td class="label">Fire pumps - Diesel</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label" colspan="2">Fire pumps - Electrical 30 mtrs. To 45 mtrs. Ht.</td>
+                            <td class="value" colspan="2"></td>
+                          </tr>
+                        </table>
+                      </div>
+                      <div class="section">
+                        <div class="section-title">Transformer protection measures:</div>
+
+                        <table>
+                          <tr>
+                            <td class="label">45 Ltrs. From Trolley *</td>
+                            <td class="value">Yes</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Fencing</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Soak pit</td>
+                            <td class="value">Yes</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Lightening protection</td>
+                            <td class="value">Yes</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Control Room</td>
+                            <td class="value">No</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">
+                              Whether the Hydraulic Platform can be moved all around the bldg
+                            </td>
+                            <td class="value">No</td>
+                          </tr>
+
+                        </table>
+                      </div>
+                      <div class="section">
+                        <div class="section-title">Labour Department</div>
+
+                        <table class="labour-table">
+
+                          <tr>
+                            <td colspan="2" class="sub-title">
+                              Address of the Manager or person responsible for the Supervision and control of the Establishment:
+                            </td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Category of Establishment</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Full name</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Father's Name</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Designation</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Address of the Manager</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">
+                              Nature of work / is to be carried on in the establishment
+                            </td>
+                            <td class="value">
+                              Diesel pump repairing and servicing ( complete mechanical dry process)
+                            </td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">
+                              Estimated date of commencement of building or other construction work
+                            </td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">
+                              Maximum number of building workers to be employed on any day
+                            </td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">
+                              Estimated date of completion of building or other construction work
+                            </td>
+                            <td class="value"></td>
+                          </tr>
+
+
+                          <tr>
+                            <td colspan="2" class="sub-title">
+                              Full name and address of the Principal Employer:
+                            </td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Name</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Father's Name</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Designation</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Age</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Email</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Mobile No</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Address</td>
+                            <td class="value"></td>
+                          </tr>
+
+
+                          <tr>
+                            <td colspan="2" class="sub-title">
+                              Name and address of the Director / Partners (in case of companies/firm)
+                            </td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Full Name</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Door No.</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">District</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Mandal</td>
+                            <td class="value"></td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">Village/Town</td>
+                            <td class="value"></td>
+                          </tr>
+
+
+                          <tr>
+                            <td colspan="2" class="sub-title">
+                              Particulars of Contractors and migrant workmen
+                            </td>
+                          </tr>
+
+                          <tr>
+                            <td colspan="2" class="empty-space"></td>
+                          </tr>
+
+                        </table>
+                      </div>
+                      <div class="section">
+                        <div class="section-title">Forest Details</div>
+
+                        <!-- A. Forest -->
+                        <table class="forest-table">
+
+                          <tr>
+                            <td colspan="6" class="sub-title">A. Forest</td>
+                          </tr>
+
+                          <tr class="table-head">
+                            <td class="label">Species</td>
+                            <td class="label">Timber Length</td>
+                            <td class="label">Timber Volume</td>
+                            <td class="label">Timber Girth</td>
+                            <td class="label">Estimated Firewood</td>
+                            <td class="label">Pole</td>
+                          </tr>
+
+                          <tr>
+                            <td class="value">Test</td>
+                            <td class="value">10</td>
+                            <td class="value">10</td>
+                            <td class="value">10</td>
+                            <td class="value">10</td>
+                            <td class="value">10</td>
+                          </tr>
+
+                        </table>
+
+
+                        <!-- B. Boundary Description -->
+                        <table class="forest-table boundary-table">
+
+                          <tr>
+                            <td colspan="2" class="sub-title">B. Boundary Description</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">North</td>
+                            <td class="value">10</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">East</td>
+                            <td class="value">10</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">West</td>
+                            <td class="value">10</td>
+                          </tr>
+
+                          <tr>
+                            <td class="label">South</td>
+                            <td class="value">10</td>
+                          </tr>
+
+                        </table>
+                      </div>
+
+
+                  </div>
+                
+                  <div class="col-12 d-flex" style="justify-content: center; gap: 10px;">
+                    <button type="button" class="btn btn-info waves-effect waves-light">Print</button>
+                    <a href="index.html" <button class="btn btn-primary" type="submit">Home</a></button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+      </div>
+
+    </main>
+
+    <!-- begin::UrbanHub Footer -->
+    <footer class="footer-wrapper">
+      <div class="container-fluid">
+        <div class="row g-3">
+          <div class="col-md-8 text-center text-md-start">
+            <p class="mb-0">© Government of Telangana | TG-iPASS Portal
+Last Updated: May 2026.</p>
+          </div>
+          <div class="col-md-4">
+            <ul class="d-flex list-inline mb-0 gap-4 flex-wrap justify-content-center justify-content-md-end">
+              <li>
+                <a class="text-body" href="index.html.htm">Home</a>
+              </li>
+              <li>
+                <a class="text-body" href="pages/faq.html.htm">Faq's</a>
+              </li>
+              <li>
+                <a class="text-body" href="pages/faq.html.htm">Support</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end::UrbanHub Footer -->
+
+  </div>
+  <!-- begin::UrbanHub Page Scripts -->
+  <script src="assets/libs/global/global.min.js"></script>
+  <script src="assets/libs/jsvectormap/jsvectormap.min.js"></script>
+  <script src="assets/libs/jsvectormap/maps/world.js"></script>
+  <script src="assets/js/jsvectormap.js"></script>
+  <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/js/apexchart.js"></script>
+  <script src="assets/js/appSettings.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+
+ <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- end::UrbanHub Page Scripts -->
+   <script>
+    function toggleMenu() {
+  document.querySelector(".menu").classList.toggle("active");
+}
+
+/* Load icons */
+lucide.createIcons();
+   </script>
+</body>
+
+</html>

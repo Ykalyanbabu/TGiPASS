@@ -1,0 +1,129 @@
+
+        .container.d-flex {
+            align-items: center;
+            justify-content: space-around;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .step-wrapper {
+            display: flex;
+            align-items: center;
+            position: relative;
+            cursor: pointer;
+        }
+
+        /* --- KEYFRAMES FOR ANIMATION --- */
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        @keyframes rotateRing {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* 1. Scale the whole unit */
+        .step-wrapper:hover .outer-ring {
+            transform: scale(1.05);
+            border: 2px dashed #ffffff; 
+            animation: none;
+        }
+
+        /* 2. Counter-rotate internal content so text stays upright while ring spins */
+        /* .step-wrapper:hover .inner-circle,
+        .step-wrapper:hover .badge {
+            animation: rotateRing 10s linear infinite reverse;
+        } */
+
+        /* Hover effect */
+        .step-wrapper:hover .inner-circle {
+            transform: translateY(-8px) scale(1.05);
+            background: linear-gradient(135deg, #00bed3, #5c3bb0);
+            color: #fff;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Make text & icon white on hover */
+        .step-wrapper:hover .inner-circle .description,
+        .step-wrapper:hover .inner-circle .icon {
+            color: #fff;
+        }
+
+        /* 3. Make the Icon Move */
+        .step-wrapper:hover .icon {
+            animation: floating 2s ease-in-out infinite;
+        }
+
+        /* 4. Pop the Badge */
+        .step-wrapper:hover .badge {
+            transform: scale(1.2);
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        /* --- BASE ELEMENT STYLING --- */
+
+        .outer-ring {
+            width: 175px;
+            height: 185px;
+            border-radius:22px;
+            /* border: 2px solid #00315e; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* position: relative;
+            background: transparent;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); */
+        }
+
+        .inner-circle {
+            width: 150px;
+            height: 170px;
+            background: #fff;
+            border-radius: 16%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.5s ease;
+        }
+
+        .icon {
+            font-size: 40px; 
+            margin-bottom: 40px;
+            transition: all 0.3s ease;
+        }
+
+        .title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #000000;
+            line-height: 1.5;
+        }
+
+        /* Color Themes */
+        .color-1 { color: #00bed3; }
+
+        .color-2 { color: #5c3bb0; }
+
+        .color-3 { color: #ffb100; }
+        /* .bg-3 { background-color: #ffb100; } */
+
+        @media (max-width: 1000px) {
+            .container { flex-direction: column; gap: 40px; }
+            .arrow { display: none; }
+        }
+    

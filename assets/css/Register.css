@@ -1,0 +1,42 @@
+ div#registrationNoteModal {
+    background: url(assets/imgs/bg12.jpg);
+    background-size: cover;
+}
+        .sign-in-container {
+    left: 0;
+    width: 100% !important;
+    z-index: 2;
+}
+.container {
+    min-height: 520px !important;
+}
+.col-sm-8.d-flex.gap-2 {
+    height: 38px;
+}
+body {
+    background: url(assets/imgs/registerbg.jpg) !important;
+    background-position: center;
+    background-attachment: scroll;
+    opacity: 1;
+    background-size: cover;
+}
+input#agreementCheckbox {
+    padding: 7px 0px;
+    margin-left: -11px;
+    border: 1px solid #009688;
+}
+ .blink-text {
+    animation: blinker 1.2s linear infinite;
+    font-weight: 600;
+  }
+  @keyframes blinker {
+    50% {
+      opacity: 1;
+      color: red;
+      
+    }
+  }
+
+  .form-container.sign-in-container {
+    width: 100%;
+}

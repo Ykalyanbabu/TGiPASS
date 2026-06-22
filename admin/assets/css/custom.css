@@ -1,0 +1,17 @@
+@import url('tgipass-theme.css');
+
+/* Target the generated Lucide SVG */
+.row.maindashboardcard{
+.btn svg {
+  display: inline-block;
+  margin-left: 4px;
+  animation: arrowSlide 0.9s ease-in-out infinite;
+}
+
+/* Animation */
+@keyframes arrowSlide {
+  0%   { transform: translateX(0); opacity: 1; }
+  50%  { transform: translateX(8px); opacity: 0.6; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+}

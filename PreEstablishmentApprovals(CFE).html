@@ -1,0 +1,1664 @@
+﻿<!doctype html>
+<html class="no-js" lang="zxx">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>TG-iPASS V4.0</title>
+    <meta name="description" content="">
+    <meta name="author" content="soukhinkhan">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Place favicon.ico in the root directory -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/imgs/logo/favicon.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="../css2?family=Sofia&display=swap" rel="stylesheet">
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/vendor/animate.min.css">
+    <link rel="stylesheet" href="assets/css/vendor/odometer.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/swiper.min.css">
+    <link rel="stylesheet" href="assets/css/vendor/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/vendor/fontawesome-pro.css"> 
+    <link rel="stylesheet" href="assets/css/vendor/spacing.css">
+    <link rel="stylesheet" href="assets/css/vendor/custom-font.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/internal.css">
+
+
+
+
+    <link rel='stylesheet'
+    href='https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <style>
+select#autoSizingSelect {
+    width: 60%;
+    padding: 7px 10px;
+}
+input.btn.btn-primary {
+    background: linear-gradient(45deg, #9e1fd8, #437ef8);
+    font-size: 16px;
+}
+.row input#inputEmail3 {
+    width: 60%;
+    padding: 6px;
+    margin-left: 10px; 
+    
+}  
+    </style>
+<style>
+    :root{
+      --gov-blue:#1f6fbf;
+      --gov-blue-dark:#155a9d;
+      --gov-light:#f3f6fa;
+      --gov-border:#d7e0ea;
+      --gov-text:#1d2a3a;
+      --gov-muted:#5c6b7a;
+      --gov-green:#1f9d3a;
+      --gov-orange:#e8a33a;
+      --gov-white:#ffffff;
+      --shadow:0 10px 30px rgba(18, 52, 86, 0.08);
+    }
+
+    /* body{
+      margin:0;
+      background:linear-gradient(180deg,#edf3f8 0%, #f7f9fc 100%);
+      font-family:"Segoe UI", Arial, sans-serif;
+      color:var(--gov-text);
+    } */
+
+    .page-wrap{
+      max-width:1450px;
+      margin:0px auto;
+      padding:0px;
+    }
+
+    .gov-card{
+      background:var(--gov-white);
+      border:1px solid var(--gov-border);
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+    }
+
+    .stepper-wrap{
+      background:#f8fbff;
+      border-bottom:1px solid var(--gov-border);
+      padding:18px 24px;
+    }
+
+    .accordion-btn{
+      width:20%;
+      text-align:left;
+      display:flex;
+      align-items:center;
+      padding:10px 14px;
+      border-radius:50px 50px 0px 50px;
+      background:#e9eef4;
+      color:#607083;
+      font-weight:600;
+      border:1px solid #d8e2ec;
+      transition:.3s ease;
+      cursor:pointer;
+      margin-bottom:0px;
+      font-size:16px;
+    }
+
+    .accordion-btn:last-child{
+      margin-bottom:0;
+    }
+
+    .accordion-btn.active{
+      background:linear-gradient(135deg,#2d87df,#1968b9);
+      color:#fff;
+      box-shadow:0 10px 22px rgba(25,104,185,.18);
+    }
+
+    .step-count{
+      width:34px;
+      height:34px;
+      border-radius:50%;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      margin-right:10px;
+      font-weight:700;
+      background:rgba(255,255,255,.22);
+      flex-shrink:0;
+    }
+
+    .accordion-btn:not(.active) .step-count{
+      background:#d7e7f7;
+      color:#0f5ca7;
+    }
+
+    .form-body{
+      padding:24px;
+      background:var(--gov-light);
+    }
+
+    .step-panel{ 
+      display:none; 
+    }
+
+    .step-panel.active{
+      display:block;
+      animation:fadeIn .35s ease;
+    }
+
+    @keyframes fadeIn{
+      from{opacity:0; transform:translateY(8px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    .section-box{
+      background:#fff;
+      border:1px solid var(--gov-border);
+      border-radius:16px;
+      padding:22px;
+      margin-bottom:22px;
+      box-shadow:0 6px 16px rgba(13, 57, 97, 0.04);
+    }
+
+    .section-title{
+      margin:0 0 18px;
+      padding-bottom:10px;
+      border-bottom:2px solid #e6edf5;
+      font-size:20px;
+      font-weight:700;
+      color:#15324d;
+    }
+
+    .form-group{
+      margin-bottom:18px;
+    }
+
+    .col-form-label{
+      display:block;
+      margin-bottom:0px;
+      font-size:14px;
+      font-weight:600;
+      color:#334155;
+      min-height:40px;
+    }
+
+    .required::after{
+      content:" *";
+      color:#dc2626;
+      font-weight:700;
+    }
+
+    .form-control,
+    .select-form{
+      height:46px;
+      border:1px solid #cfd9e3;
+      border-radius:10px;
+      background:#fff;
+      font-size:16px;
+      padding:10px 16px;
+      box-shadow:none;
+      transition:.25s ease;
+      width: 100%;
+      appearance:none;
+      -webkit-appearance:none;
+      -moz-appearance:none;
+    }
+
+    .form-control:focus,
+    .select-form:focus{
+      border-color:#3c8de0;
+      box-shadow:0 0 0 4px rgba(60,141,224,.12);
+        outline:none;
+    }
+
+    textarea.form-control{
+      height:auto;
+      min-height:110px;
+      resize:vertical;
+    }
+
+    .radio-group,
+    .checkbox-group{
+      min-height:46px;
+      display:flex;
+      align-items:center;
+      gap:18px;
+      flex-wrap:wrap;
+      padding-top:5px;
+    }
+
+    .radio-group label,
+    .checkbox-group label{
+      margin:0;
+      font-size:15px;
+      font-weight:600;
+      color:#1e293b;
+    }
+
+    .radio-group input,
+    .checkbox-group input{
+      margin-right:6px;
+      transform:translateY(1px);
+    }
+
+    .status-pill{
+      display:inline-block;
+      padding:8px 16px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:700;
+    }
+
+    .status-green{
+      background:#dcfce7;
+      color:#15803d;
+    }
+
+    .table-box{
+      overflow-x:auto;
+      border:1px solid #d8e5f1;
+      border-radius:12px;
+    }
+
+    .gov-table{
+      width:100%;
+      min-width:860px;
+      border-collapse:collapse;
+    }
+
+    .gov-table th{
+      background:#00315e;
+      color:#fff;
+      padding:12px 10px;
+      font-size:14px;
+      border:1px solid #d4d9de;
+      white-space:nowrap;
+    }
+
+    .gov-table td{
+      background:#fff;
+      border:1px solid #d9e1e8;
+      padding:10px;
+      vertical-align:middle;
+      font-size: 16px;
+    }
+
+    .gov-table tbody tr:nth-child(even) td{
+      background:#f9fbfd;
+    }
+
+    .btn-area{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+      padding:0 24px 24px;
+      background:var(--gov-light);
+    }
+
+    .right-btns{
+      margin-left:auto;
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    .btn-gov{
+      min-width:160px;
+      height:48px;
+      border:none;
+      border-radius:40px;
+      font-weight:600;
+      font-size:17px;
+      transition:.25s ease;
+    }
+
+    .btn-prev{
+      background:#00315e;
+      color:#fff;
+    }
+
+    /* .btn-prev:hover{ background:#566577; } */
+
+    .btn-next{
+      background:linear-gradient(to right, rgb(2, 13, 81), rgb(25, 176, 220));
+      color:#fff;
+    }
+
+    /* .btn-next:hover{
+      background:#17822f;
+      transform:translateY(-1px);
+    } */
+
+    .btn-submit{
+      background:linear-gradient(to right, rgb(2, 13, 81), rgb(25, 176, 220));
+      color:#fff;
+    }
+
+    /* .btn-submit:hover{
+      background:#125fb0;
+      transform:translateY(-1px);
+    } */
+
+    .btn-orange{
+      background:var(--gov-orange);
+      color:#fff;
+      min-width:140px;
+      height:44px;
+      border:none;
+      border-radius:40px;
+      font-weight:600;
+    }
+
+    .btn-blue{
+      background:#2d78bf;
+      color:#fff;
+      min-width:200px;
+      height:44px;
+      border:none;
+      border-radius:40px;
+      font-weight:600;
+    }
+
+    .action-inline{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:20px;
+      justify-content: center;
+    }
+
+    @media (max-width:991px){
+      .col-form-label{ min-height:auto; }
+    }
+
+    @media (max-width:768px){
+      .gov-header,
+      .stepper-wrap,
+      .form-body,
+      .btn-area{
+        padding-left:16px;
+        padding-right:16px;
+      }
+    }
+    .stepper-wrap.d-flex {
+    gap: 5px;
+    align-items: flex-start;
+}
+  </style>
+</head>
+
+
+<body>
+
+
+
+<!-- preloader start -->
+
+<!-- Backtotop start -->
+
+<!-- Backtotop end -->
+
+<!-- Offcanvas area start -->
+<div class="fix">
+    <div class="offcanvas__area">
+        <div class="offcanvas__wrapper">
+            <div class="offcanvas__content">
+                <div class="offcanvas__top d-flex justify-content-between align-items-center">
+                    <div class="offcanvas__logo">
+                        <a href="index.html">
+                            <img src="assets/imgs/logo/offcanvas-logo.png" alt="logo not found">
+                        </a>
+                    </div>
+                    <div class="offcanvas__close">
+                        <button class="offcanvas-close-icon animation--flip">
+                                <span class="offcanvas-m-lines">
+                              <span class="offcanvas-m-line line--1"></span><span class="offcanvas-m-line line--2"></span><span class="offcanvas-m-line line--3"></span>
+                                </span>
+                        </button>
+                    </div>
+                </div>
+                <div class="mobile-menu fix"></div>
+                <div class="offcanvas__social">
+                    <h3 class="offcanvas__title mb-20">Subscribe & Follow</h3>
+                    <ul>
+                        <li><a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="https://pinterest.com/"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                        <li><a href="https://youtube.com/"><i class="fab fa-youtube"></i></a></li>
+                        <li><a href="https://linkedin.com/"><i class="fab fa-linkedin"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="offcanvas__overlay"></div>
+<div class="offcanvas__overlay-white"></div>
+<!-- Offcanvas area start -->
+
+<!-- Header area start -->
+<section id="topbar">
+    <div class="top_nav" style="background-color: #01315c;border-radius: 0px 0px 12px 12px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6" style="color: #fff;margin-top: 5px;"><i class="fi fi-rr-phone-rotary"></i> Help Desk : 040-23441636 &nbsp;| <span id="ct5" style="color: #fff !important;">7/31/2025 - 6:22:53: PM</span> &nbsp;| <a href="#headpara" title="Skip to Main Contact" style="color: #eef7ff;font-weight: 600;">Skip to Main Content</a> | <a class="speak-toggle" id="toggleSpeak" title="Toggle Voice">🔊</a></div>
+                 <!-- | <button class="toggle-btn" onclick="toggleMode()">🌙 Dark Mode</button> -->
+                <div class="col-sm-6 d-flex" style="flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;">
+                    <div>
+
+<select class="form-select" aria-label="Default select example">
+  <option selected>Languages</option>
+  <option value="1">English</option>
+  <option value="2">Telugu</option>
+  
+</select>
+                    </div>
+                    
+                    
+                       <div class="btn-group btn-group-sm pull-right">
+                        <a href="#" class="text-white mt-2 mr-3"><i tabindex="0" class="fi fi-rr-search"></i> </a>
+                        <a href="#" class="text-white mt-2 mr-3"><i tabindex="0" class="fi fi-rr-house-chimney" title="Home Page"></i> </a>
+                        <!-- <a href="#" class="text-white mt-2"><i tabindex="0" class="fi fi-rr-tally-1"></i></a> -->
+                        <a href="#" target="_blank" class="text-white mt-2 mr-2">
+                            <i tabindex="0" class="fi fi-rr-sitemap" title="Sitemap"></i></a>
+                              <a class="increase btn btn-info accessibility" href="javascript:void(0);" onclick="set_font_size('increase')"> A+ </a>
+                           <a class="reset btn btn-info accessibility" href="javascript:void(0);" onclick="set_font_size('')"> A&nbsp; </a>
+                           <a class="decrease btn btn-info accessibility" href="javascript:void(0);" onclick="set_font_size('decrease')"> A- </a>
+                           <a class="dark btn btn-default" onclick="swapStyleSheet('resources/NewTemplate/css/dark.css')" style="background:#300b3e; border-color:none; color:#fff"> A&nbsp;</a>
+                           <a class="dark btn btn-default" onclick="swapStyleSheet('resources/NewTemplate/css/customstyle.css')" style="background:#d4d4d4; border-color:none; color:#000"> A&nbsp;</a>
+                       </div>
+    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="">
+<section id="logopart">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 d-flex">
+                <div class="col-md-6">
+                    <img src="assets/imgs/logo/logo1.jpg" alt="logo" style="width: 70%;margin-top: 6px;"/>
+                </div>
+               <div class="col-md-6 text-center" style="float: right;display: flex;flex-direction: row;flex-wrap: nowrap;justify-content: flex-end;">
+                    <img src="assets/imgs/logo/cmsb.jpg" alt="logo" style="width: 30%;">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<header>
+    <div id="header-sticky" class="header header-10">
+        <div class="container-fluid">
+            <div class="mega__menu-wrapper p-relative z-1">
+                <div class="header__main header2__main">
+                    
+                    <div class="header__middle">
+                        <div class="mean__menu-wrapper d-none d-xl-block">
+                            <div class="main-menu main-menu-2 main-menu-10">
+                                <nav id="mobile-menu">
+                                    <ul>
+                                        <li>
+                                            <a href="index.html" class="speak-on-hover"><i class="fi fi-rr-house-chimney"></i> Home</a>
+                                        </li>
+                                        
+                                        <li>
+                                            <a href="Aboutus.html" class="speak-on-hover"><i class="fi fi-rr-id-card-clip-alt"></i> About Us</a>
+                                        </li>
+                                        <li class="has-dropdown ">
+                                            <a href="javascript:void(0)" class="speak-on-hover"><i class="fi fi-rr-customization-cogwheel"></i> Services</a>
+                                            <ul class="submenu">
+                                                <li><a href="CertificateVerification.html" class="speak-on-hover">Certificate Verification</a></li>
+                                                <li><a href="Incentive.html">Incentive</a></li>
+                                                <li><a target="_blank" href="http://industries.telangana.gov.in/">Raw Material Allocation</a></li>    
+                                                <li><a href="GrievanceFeedback.html">Grievance/Feedback</a></li>
+                                                <li><a href="InvestorFacilitationCell.html">Investor Facilitation Cell</a></li>
+                                                <li><a target="_blank" onclick="if ( ! UserDeleteConfirmation()) return false;" href="https://udyamregistration.gov.in">Udyam Registration</a></li> 
+                                                <li><a href="CentralInspectionSystem.html">Central Inspection System</a></li>
+                                                <li><a href="EODBReports.html">EODB Reports</a></li>
+                                                <li><a href="MSMECatelogue.html">MSME Catelogue</a></li>
+                                                <li><a href="BestPracticesinTelangana.html">Best Practices in Telangana</a></li>
+                                                <!-- <li><a href="404.html">404 Page</a></li> -->
+                                            </ul>
+                                        </li>
+                                       
+                                        <li class="has-dropdown">
+                                            <a href="#" class="speak-on-hover"><i class="fi fi-rr-window-restore"></i> NSWS</a>
+                                            <ul class="submenu">
+                                                <li><a href="About.html" class="speak-on-hover">About</a></li>
+                                                <li><a href="ApprovedDetails.html" class="speak-on-hover">Approved Details</a></li>
+                                                <li><a href="https://www.nsws.gov.in/" class="speak-on-hover">Login</a></li>
+                                            </ul>
+                                        </li>
+                                         <li>
+                                            <a href="AssociatedDepartments.html" class="speak-on-hover"><i class="fi fi-rr-department-structure"></i> Associated Departments</a>
+                                        </li>
+                                         <li>
+                                            <a href="InformationWizard.html" class="speak-on-hover"><i class="fi fi-rr-dashboard-panel"></i> Information Wizard</a>
+                                        </li>
+                                         <li>
+                                            <a href="Act&Rules.html" class="speak-on-hover"><i class="fi fi-rr-rules-alt"></i> Act & Rules</a>
+                                        </li>
+                                         <li>
+                                            <a href="BusinessRegulations.html" class="speak-on-hover"><i class="fi fi-rr-trust-alt"></i> Business Regulations</a>
+                                        </li>
+                                        
+                                        <li>
+                                            <a href="contact.html" class="speak-on-hover"><i class="fi fi-rr-customer-service"></i> Contact</a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="header__right header-4__right">
+                        <div class="header__action header-10__action d-flex align-items-center">
+                            <div class="header__btn-wrap header-10__btn d-none d-sm-inline-flex">
+                                <a href="login.html" class="login-btn"><i class="fi fi-rr-user-key"></i> Login</a>
+                            </div>
+                            <div class="header__hamburger ml-20 d-xl-none">
+                                <div class="sidebar__toggle">
+                                    <button class="bar-icon">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div id="popup-search-box">
+    <div class="box-inner-wrap d-flex align-items-center">
+        <form id="form" action="#" method="get" role="search">
+            <input id="popup-search" type="text" name="s" placeholder="Type keywords here...">
+        </form>
+        <div class="search-close"><i class="fa-sharp fa-regular fa-xmark"></i></div>
+    </div>
+</div>
+</div>
+<!-- Header area end -->
+
+<!-- Body main wrapper start -->
+<div id="smooth-wrapper">
+    <div id="smooth-content">
+        <main>
+            <br/>
+            <br/>
+            <br/>
+            <br/>
+           <section class="breadcrumb">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="breadcrumb__content text-center">
+                                <div class="breadcrumb  __list">
+                                    <span><a href="index.html">Home</a></span>
+                                    <span class="dvdr">&nbsp;<i class="fa-regular fa-angle-right"></i>&nbsp;</span>
+                                    <span>Pre-Establishment Approvals(CFE)</span>  
+                                </div>
+                            </div>  
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- breadcrumb area end -->
+    <section class="internaldata">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-12">
+                            <div class="section__title-wrapper hero">
+                                <h4>Pre-Establishment Approvals(CFE)</h4>
+                                <br>                              
+                               <div class="row">
+                               <div class="page-wrap">
+  <div class="gov-card">
+
+    <div class="stepper-wrap d-flex">
+      <button type="button" class="accordion-btn active" onclick="openSection(1)">
+        <span class="step-count">1</span> Project Details
+      </button>
+
+      <button type="button" class="accordion-btn" onclick="openSection(2)">
+        <span class="step-count">2</span> Project Financials
+      </button>
+
+      <button type="button" class="accordion-btn" onclick="openSection(3)">
+        <span class="step-count">3</span> Project Requirements
+      </button>
+    </div>
+
+    <div class="form-body">
+
+      <!-- STEP 1 -->
+      <div class="step-panel active" id="step1">
+        <div class="section-box">
+          <h3 class="section-title">1. Project Details</h3>
+
+          <div class="row">
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">1. Name of Unit</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" placeholder="Enter name of unit">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">2. Constitution of the unit</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                    <option value="">Proprietary</option>
+                    <option value="">Partnership</option>
+                    <option value="">Pvt Ltd</option>
+                    <option value="">Public Limited</option>
+                    <option value="">Co-Operative</option>
+                    <option value="">LLP</option>
+                    <option value="">Trust</option>
+                    <option value="">Government Body</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">3. Whether land purchased from TSIIC</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="land_tsiic">Yes</label>
+                  <label><input type="radio" name="land_tsiic" checked>No</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">4. Proposed Location District</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+             <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Name of the Industrial Park</label>
+                <div class="col-lg-12 d-flex">
+                 <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">4a. Proposed Location Mandal</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+           
+          </div>
+
+          <div class="row">
+           <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">4b. Proposed Location Village</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            
+             <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Plot Number</label>
+                <div class="col-lg-12 d-flex">
+                 <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">5. Total Extent of Land</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                    <option value="">Acre</option>
+                    <option value="">Sq. yard</option>
+                    <option value="">Sq.feet</option>
+                    <option value="">Hectare</option>
+                    <option value="">Square Meter</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label"> Acres</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" id="" placeholder="Enter Acres">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label"> Gunthas</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="number" class="form-control" id="" placeholder="Enter number">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Sq. yard</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="number" class="form-control" id="" placeholder="Enter number">
+                </div>
+              </div>
+            </div>
+             <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Sq.feet</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="number" class="form-control" id="" placeholder="Enter number">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Hectare</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="number" class="form-control" id="" placeholder="Enter number">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Square Meter</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="number" class="form-control" id="" placeholder="Enter number">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">In Square Meter</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" placeholder="Enter square meter">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">6. Location of the unit</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">7. Built up Area (Including Parking Cellars) - Square Meters</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" placeholder="Enter built up area">
+                </div>
+              </div>
+            </div>
+            
+          </div>
+
+          <div class="row">
+
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">8. Line of Activity</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">9. Type of Enterprise</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                    <option value="">Manufacturing</option>
+		                <option value="">Service</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">10. Pollution Category of Enterprise</label>
+                <div class="col-lg-12 d-flex">
+                  <span class="status-pill status-green">Green</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step-panel" id="step2">
+        <div class="section-box">
+          <h3 class="section-title">2. Project Financials</h3>
+
+          <div class="row">
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">11. Proposed Employment</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="number" class="form-control" placeholder="Enter proposed employment">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">12. Proposal For</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">13. Project Cost</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>In Rs</option>
+                    <option>In Lakhs</option>
+                    <option>In Crores</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+         <div class="col-lg-12">
+          <div class="table-box">
+            <table class="gov-table">
+              <thead style="text-align: center;">
+                <tr>
+                    <th rowspan="2" style="width:70px;">Sl.No</th>
+                    <th rowspan="2">(Mention Zero in case of leased premises)</th>
+                    <th colspan="2">New Investment</th>
+                </tr>
+                <tr>
+                    <th>Amount</th>
+                    <th>In Rs. Lakhs</th>
+                </tr>
+              </thead>
+              <tbody style="text-align: center;">
+                <tr>
+                  <td>a)</td>
+                  <td>Value of Land as per saleDeed</td>
+                  <td><input type="text" class="form-control" placeholder="Enter amount"></td>
+                  <td><input type="text" class="form-control" placeholder="0"></td>
+                </tr>
+                <tr>
+                  <td></td>
+                  <td>Land Market Value as Per SRO for (33 Square Meter 0 Gunthas)	</td>
+                  <td><input type="text" class="form-control" placeholder="Enter market value"></td>
+                  <td><input type="text" class="form-control" placeholder="0"></td>
+                </tr>
+                <tr>
+                  <td>b)</td>
+                  <td><label class="required">Value of Building</label></td>
+                  <td><input type="text" class="form-control" placeholder="Enter amount"></td>
+                  <td><input type="text" class="form-control" placeholder="0"></td>
+                </tr>
+                <tr>
+                  <td>c)</td>
+                  <td><label class="required">Value of Plant &amp; Machinery or Service Equipment</label></td>
+                  <td><input type="text" class="form-control" placeholder="Enter amount"></td>
+                  <td><input type="text" class="form-control" placeholder="0"></td>
+                </tr>
+                <tr>
+                  <td colspan="2"><strong><label class="required">Total Project Cost (in Lakhs)</label></strong></td>
+                  <td><input type="text" class="form-control" placeholder="0"></td>
+                  <td><input type="text" class="form-control" placeholder="0"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          </div>
+
+          <div class="col-lg-12 mt-1">
+                <div class="table-box">
+                    <table class="gov-table">
+                        <thead style="text-align: center;">
+                            <tr>
+                                <th rowspan="2" style="width:60px;">Sl.No</th>
+                                <th rowspan="2">(Mention Zero in case of leased premises)</th>
+                                <th colspan="2">Existing Investment</th>
+                                <th colspan="2">Expansion Investment</th>
+                                <th rowspan="2">Total Investment (In Rs. Lakhs)</th>
+                            </tr>
+                            <tr>
+                                <th>Amount</th>
+                                <th>In Rs. Lakhs</th>
+                                <th>Amount</th>
+                                <th>In Rs. Lakhs</th>
+                            </tr>
+                        </thead>
+
+                        <tbody style="text-align: center;">
+
+                            <!-- a -->
+                            <tr>
+                                <td rowspan="2">a)</td>
+                                <td>Value of Land as per saleDeed</td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td><input type="text" class="form-control" value="0"></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td><input type="text" class="form-control" value="0"></td>
+
+                                <td rowspan="3" style="vertical-align:middle; font-weight:bold;">0</td>
+                            </tr>
+
+                            <tr>
+                                <td>Land Market Value as Per SRO for (33 Square Meter 0 Gunthas)</td>
+
+                                <td colspan="2">
+                                    <input type="text" class="form-control" placeholder="Enter market value">
+                                    <div style="color:red; font-weight:600; margin-top:5px;font-size: 11px;">
+                                        Click Here to Calculate Market Value as Per SRO
+                                    </div>
+                                </td>
+
+                                <td colspan="2"></td>
+                            </tr>
+
+                            <!-- <tr>
+                                <td><b>In Rs. Lakhs</b></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td></td>
+                            </tr> -->
+
+                            <!-- b -->
+                            <tr>
+                                <td>b)</td>
+                                <td><label class="required">Value of Building</label></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td><input type="text" class="form-control" value="0"></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td><input type="text" class="form-control" value="0"></td>
+                            </tr>
+
+                            <!-- c -->
+                            <tr>
+                                <td>c)</td>
+                                <td><label class="required">Value of Plant &amp; Machinery or Service Equipment</label></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td><input type="text" class="form-control" value="0"></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td><input type="text" class="form-control" value="0"></td>
+
+                                <td style="font-weight:bold;">0</td>
+                            </tr>
+
+                            <!-- Total -->
+                            <tr>
+                                <td colspan="2">
+                                    <strong><label class="required">Total Project Cost (in Lakhs)</label></strong>
+                                </td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td></td>
+
+                                <td><input type="text" class="form-control" value="0"></td>
+                                <td></td>
+
+                                <td style="font-weight:bold;">0</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+          <div class="row mt-4">
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Category enterprise</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" value="Micro">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step-panel" id="step3">
+        <div class="section-box">
+          <h3 class="section-title">3. Project Requirements</h3>
+
+          <div class="row">
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label required">14. Power requirement in HP</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                    <option>10 HP</option>
+                    <option>25 HP</option>
+                    <option>50 HP</option>
+                    <option>100 HP</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">15. Do you store Rectified Spirit/Kerosene/Naptha</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="spirit">Yes</label>
+                  <label><input type="radio" name="spirit" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">16. Do you have Existing borewell in proposed factory Location</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="borewell" checked>Yes</label>
+                  <label><input type="radio" name="borewell">No</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-box mb-4">
+            <table class="gov-table">
+              <thead>
+                <tr>
+                  <th style="width: 60px;">Sl. No.</th>
+                  <th style="width: 70px;">Select</th>
+                  <th>Water required from</th>
+                  <th>Water Required per day (in KLD)</th>
+                </tr>
+              </thead>
+              <tbody style="text-align: center;">
+                <tr>
+                  <td>1</td>
+                  <td><input type="checkbox"></td>
+                  <td>HMWS & SB</td>
+                  <td><input type="text" class="form-control" placeholder="Enter KLD"></td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td><input type="checkbox"></td>
+                  <td>Rivers/Canals</td>
+                  <td><input type="text" class="form-control" placeholder="Enter KLD"></td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td><input type="checkbox"></td>
+                  <td>CDMA</td>
+                  <td><input type="text" class="form-control" placeholder="Enter KLD"></td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td><input type="checkbox"></td>
+                  <td>Mission Bhagiratha</td>
+                  <td><input type="text" class="form-control" placeholder="Enter KLD"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="row">
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">17. Generator Requirement</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="generator">Yes</label>
+                  <label><input type="radio" name="generator" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">18. Height of the building(in Meters)</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" placeholder="Enter height in meters">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">19. Is there any need to Fell trees in Proposed Site</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="felltrees">Yes</label>
+                  <label><input type="radio" name="felltrees" checked>No</label>
+                </div>
+              </div>
+            </div>
+          </div>  
+
+          <div class="row">
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Number of trees to be felled(Girth of tree > 30 centimeters)</label>
+                <div class="col-lg-12 d-flex">
+                 <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="form-group row">
+                <label class="col-form-label">Are there any trees in Non-Exempted(Other than trees in this List )</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="felltrees_extra">Yes</label>
+                  <label><input type="radio" name="felltrees_extra" checked>No</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h4 class="section-title" style="font-size:18px;">20. Labour Application Type</h4>
+
+          <div class="row">
+            
+            <div class="col-md-8">
+              <div class="form-group row">
+                <label class="col-form-label">20a. Does your establishment employ 05 or more contract Laour as defined in the Contract Labour(Regulation and Abolition)Act,1970?</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q20a">Yes</label>
+                  <label><input type="radio" name="q20a" checked>No</label>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">No of Workers</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <div class="form-group row">
+                <label class="col-form-label">20b. Does your establishment employ 05 or more Inter-State migrant workmen as defined in the Inter-state Migrant Workmen Act,1979?</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q20b">Yes</label>
+                  <label><input type="radio" name="q20b" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">No of Workers</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12">
+              <div class="form-group row">
+                <label class="col-form-label">20c. Does your establishment fall under the definition of establishment as per Building and Other Constrution Worker(RE&COS) Act,1996?</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q20c">Yes</label>
+                  <label><input type="radio" name="q20c" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <div class="form-group row">
+                <label class="col-form-label"> Whether your establishment has employed or had employed on any day of the preceding 12 months, 10 or more building workers in any “Building & Other Construction Works”.</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q20c_building">Yes</label>
+                  <label><input type="radio" name="q20c_building" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">No of Workers</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <div class="form-group row">
+                <label class="col-form-label">20d. Does your establishment provide 05 or more inter-state migrant workmen on contractual basis as defined in the Inter-state Migrant Workmen Act, 1979?(for Contractor)</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q20d">Yes</label>
+                  <label><input type="radio" name="q20d" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">No of Workers</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12">
+              <div class="form-group row">
+                <label class="col-form-label">21. Does the unit Location fall within 100mts vicinity of any water body?</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q21">Yes</label>
+                  <label><input type="radio" name="q21" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12">
+              <div class="form-group row">
+                <label class="col-form-label">22. Do you require approval from Commerical Tax</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q22" checked>Yes</label>
+                  <label><input type="radio" name="q22">No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label required">23. DO you Use (High Tension)HT meter Above 70KVA</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q23">Yes</label>
+                  <label><input type="radio" name="q23" checked>No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Regulation</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Voltage</label>
+                <div class="col-lg-12 d-flex">
+                  <select class="select-form">
+                    <option>--Select--</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="form-group row">
+                <label class="col-form-label">Aggregate Capacity</label>
+                <div class="col-lg-12 d-flex">
+                  <input type="text" class="form-control" id="">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12">
+              <div class="form-group row mb-0">
+                <label class="col-form-label">24. Does your product fall under the One District One Product (ODOP) list as notified by the State or Central Government</label>
+                <div class="col-lg-12 d-flex radio-group">
+                  <label><input type="radio" name="q24">Yes</label>
+                  <label><input type="radio" name="q24" checked>No</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="action-inline" style="font-size: 14px;">
+            <button type="button" class="btn-orange">ClearAll</button>
+            <button type="button" class="btn-blue" style="width: 230px;">Show Approvals Required</button>
+            <button type="button" class="btn-blue">Show Enclosures List</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="btn-area">
+      <button type="button" class="btn-gov btn-prev" id="prevBtn" onclick="changeStep(-1)" style="display:none;">Previous</button>
+
+      <div class="right-btns">
+        <button type="button" class="btn-gov btn-next" id="nextBtn" onclick="changeStep(1)">Next</button>
+        <button type="button" class="btn-gov btn-submit" id="submitBtn" style="display:none;">Submit</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+                                
+                                 
+                               </div>
+                                    
+                            </div>
+                        </div>
+                        
+                        
+                    </div>
+                </div>
+            </section>
+            
+
+        </main>
+        
+        <!-- Footer area start -->
+        <footer>
+            <section class="footer-2 heading-bg footer-10 overflow-hidden p-relative z-1">
+
+                <div class="experience__wrapper p-relative overflow-hidden">
+                                <div class="experience__shapes">
+                                    <div class="experience__shapes-shape-1"></div>
+                                    <div class="experience__shapes-shape-2"></div>
+                                    <div class="experience__shapes-shape-3 line-to-bottom-360-l"></div>
+                                    <div class="experience__shapes-shape-4 line-to-bottom-360"></div>
+                                    <div class="experience__shapes-shape-5">
+                                        <img src="assets/imgs/shapes/experience-shape-1.png" alt="img not found">
+                                    </div>
+                                    <div class="experience__shapes-shape-6">
+                                        <img src="assets/imgs/shapes/experience-shape-2.png" alt="img not found">
+                                    </div>
+                                </div>
+                                <div class="experience__content hero">
+                                    
+                                   <div class="row mb-minus-30 footer-10__top">
+                        <div class="col-lg-5 col-md-6 col-sm-6">
+                            <div class="footer-10__top-item footer-10__top-item-2 mb-30">
+                                <div class="footer-10__top-item-icon">
+                                    <a href="#" class="footer-10__top-item-icon-2">
+                                        <img src="assets/imgs/icon/footer-10-top-icon-2.png" alt="img not found">
+                                    </a>
+                                </div>
+                                <div class="footer-10__top-item-text">
+                                     <h6>Address:  
+                                        <a href="mailto:ipass.telangana@gmail.com">Commissioner of Industries,<br/>
+Chirag Ali Lane, Abids, Hyderabad - 500 001.
+</a></h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="footer-10__top-item footer-10__top-item-1 mb-30">
+                                <div class="footer-10__top-item-icon">
+                                    <a href="#" class="footer-10__top-item-icon-1">
+                                        <img src="assets/imgs/icon/footer-10-top-icon-1.png" alt="img not found">
+                                    </a>
+                                </div>
+                                <div class="footer-10__top-item-text">
+                                     <h6>Call Us: <a href="tel:04023441636">040-23441636</a></h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-6">
+                            <div class="footer-10__top-item footer-10__top-item-2 mb-30">
+                                <div class="footer-10__top-item-icon">
+                                    <a href="#" class="footer-10__top-item-icon-2">
+                                        <img src="assets/imgs/icon/footer-10-top-icon-2.png" alt="img not found">
+                                    </a>
+                                </div>
+                                <div class="footer-10__top-item-text">
+                                     <h6>Email: <a href="mailto:ipass.telangana@gmail.com">ipass[dot]telangana[at]gmail[dot]com</a></h6>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                                    
+                                </div>
+                            </div>
+                <div class="container">
+                    
+                    <div class="row footer-10__wrap p-relative">
+                        <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3">
+                            <div class="footer-10__widget">
+                                <!-- <div class="footer-2__widget-title mb-25 mb-md-10 mb-sm-10 mb-xs-10">
+                                    <h4 class="mt-md-0 mt-xs-0">Contact Us</h4>
+                                </div> -->
+                                <div class="footer-10__content">
+                                    <p class="dec">
+                                        <img src="assets/imgs/logo/logo1.jpg" alt="logo not found" style="border-radius: 8px;">
+                                        
+                                    </p>
+                                    <h6 class="mt-1 ml-10">Last reviewed and updated on : <br/><span id="yesterday"><b>05-August-2025</b></span></h6>
+                                        <h6 class="ml-10">Visitors Count : <b>9879876</b></h6>
+                                </div>
+                                
+                                <div class="footer-7__social footer-10__social mt-30">
+                                    <ul>
+                                        <li><a class="rr-btn btn-transparent" href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a></li>
+                                        <li><a class="rr-btn btn-transparent" href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a class="rr-btn btn-transparent" href="https://vimeo.com/"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                                    </ul>
+                                    
+                                </div>
+                                <!-- <div class="footer-10__content mt-5">
+                                    <p class="dec">
+                                        
+                                    </p>
+                                </div> -->
+                                
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3">
+                            <div class="footer-2__widget footer-10__widget-2th-left">
+                                <!-- <div class="footer-2__widget-title mb-25 mb-md-10 mb-sm-10 mb-xs-10">
+                                    <h4 class="mt-md-0">For Investors</h4>
+                                </div> -->
+                                <div class="footer-2__link footer-10__link">
+                                    <ul>
+                                        <li><a href="#">Central Inspection System</a></li>
+                                        <li><a href="#">Service Dashboard</a></li>
+                                        <li><a href="service-details.html">Know Your Approvals</a></li>
+                                        <li><a href="service.html">Know Your Incentives</a></li>
+                                        <!--  -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3">
+                            <div class="footer-2__widget" style="padding-left: 150px;">
+                                <!-- <div class="footer-2__widget-title mb-25 mb-md-10 mb-sm-10 mb-xs-10">
+                                    <h4 class="mt-md-0">&nbsp;</h4>
+                                </div> -->
+                                <div class="footer-2__link footer-10__link">
+                                    <ul>
+                                        <li><a href="about-us.html">Terms & Conditions</a></li>
+                                        <li><a href="faq.html">Privacy Policy</a></li>
+                                        <li><a href="service-details.html">Hyperlinking Policy</a></li>
+                                        <li><a href="service.html">Copyright Policy</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3">
+                            <div class="footer-2__widget">
+                                <!-- <div class="footer-2__widget-title mb-25 mb-md-10 mb-sm-10 mb-xs-10">
+                                    <h4 class="mt-md-0">&nbsp;</h4>
+                                </div> -->
+                                <div class="footer-2__link footer-10__link">
+                                    <ul>
+                                        <li><a href="about-us.html">Disclaimer</a></li>
+                                        <li><a href="faq.html">Visionize Emotivo</a></li>
+                                        <li><a href="service-details.html">Cyber Security</a></li>
+                                        <li><a href="service.html">Sitemap</a></li>
+                                        
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-2__bottom-wrapper footer-10__bottom-wrapper">
+                    <div class="container">
+                        <div class="footer-2__bottom">
+                            <div class="footer-2__copyright footer-10__copyright">
+                                <p class="text-center">Copyright © 2025 Government of Telangana. All Rights Reserved Industries Chasing Cell.</p>
+                                
+                            </div>
+                            <div class="footer-2__copyright-menu footer-10__menu">
+                                <p>Design and Developed by : <img src="assets/imgs/fotterlogo1.png" alt="Fotter CMS logo" style="width: 16%;margin-top: -5px;"> </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </footer>
+        <!-- Footer area end -->
+    </div>
+ </div>
+
+<div id="scroll-percentage"><span id="scroll-percentage-value"></span></div>
+
+
+ <!-- Chatbot Toggle Button -->
+  <!-- <div id="chatbot-icon" onclick="toggleChatbot()">💬<img src="img/chatbot.gif" alt="chatbot"/></div> -->
+  <div id="chatbot-icon">
+    <img src="assets/imgs/chatbot.gif" alt="Chatbot Icon" title="TG-iPASS Help Chatbot" />
+  </div>
+
+  <div id="chatbot-popup">
+    <div class="chat-header">TG-iPASS Help</div>
+    <div class="chat-content" id="chat-content">
+      <p>Choose a question:</p>
+      <ul>
+        <li onclick="showAnswer(0)">1. User Registration & Login?</li>
+        <li onclick="showAnswer(1)">2. Approvals?</li>
+        <li onclick="showAnswer(2)">3. Check application status?</li>
+        <li onclick="showAnswer(3)">4. Fire Safety NOC?</li>
+        <li onclick="showAnswer(4)">5. Industrial Land Bank Details?</li>
+      </ul>
+      <div id="answer" class="answer-box"></div>
+    </div>
+  </div>
+
+
+<!-- JS here -->
+<script src="assets/js/vendor/jquery-3.7.1.min.js"></script>
+<script src="assets/js/vendor/chroma.min.js"></script>
+<script src="assets/js/plugins/waypoints.min.js"></script>
+<script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+<script src="assets/js/plugins/meanmenu.min.js"></script>
+<script src="assets/js/plugins/swiper.min.js"></script>
+<script src="assets/js/plugins/gsap.js"></script>
+<script src="assets/js/plugins/ScrollSmoother.js"></script>
+<script src="assets/js/plugins/ScrollToPlugin.js"></script>
+<script src="assets/js/plugins/ScrollTrigger.js"></script>
+<script src="assets/js/plugins/SplitText.js"></script>
+<script src="assets/js/plugins/wow.js"></script>
+<script src="assets/js/vendor/magnific-popup.min.js"></script>
+<script src="assets/js/vendor/type.js"></script>
+<script src="assets/js/vendor/vanilla-tilt.js"></script>
+<script src="assets/js/plugins/nice-select.min.js"></script>
+<script src="assets/js/vendor/odometer.min.js"></script>
+<script src="assets/js/vendor/jquery-ui.min.js"></script>
+<script src="assets/js/plugins/parallax-scroll.js"></script>
+<script src="assets/js/plugins/jquery.countdown.min.js"></script>
+<script src="assets/js/plugins/isotope-docs.min.js"></script>
+<script src="assets/js/vendor/ajax-form.js"></script>
+<script src="assets/js/main.js"></script>
+
+<script>
+  let currentStep = 1;
+  const totalSteps = 3;
+
+  function openSection(step){
+    currentStep = step;
+    showStep(currentStep);
+  }
+
+  function showStep(step){
+    for(let i = 1; i <= totalSteps; i++){
+      document.getElementById('step' + i).classList.remove('active');
+      document.querySelectorAll('.accordion-btn')[i - 1].classList.remove('active');
+    }
+
+    document.getElementById('step' + step).classList.add('active');
+    document.querySelectorAll('.accordion-btn')[step - 1].classList.add('active');
+
+    document.getElementById('prevBtn').style.display = step === 1 ? 'none' : 'inline-block';
+    document.getElementById('nextBtn').style.display = step === totalSteps ? 'none' : 'inline-block';
+    document.getElementById('submitBtn').style.display = step === totalSteps ? 'inline-block' : 'none';
+  }
+
+  function changeStep(direction){
+    currentStep += direction;
+    if(currentStep < 1) currentStep = 1;
+    if(currentStep > totalSteps) currentStep = totalSteps;
+    showStep(currentStep);
+  }
+
+  showStep(currentStep);
+</script>
+</body>
+
+</html>

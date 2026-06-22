@@ -1,0 +1,1876 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- begin::UrbanHub Meta Basic -->
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#0D919C">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="LayoutDrop">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="keywords" content="Real Estate Dashboard, Property Management System, Real Estate Admin Template, Property Listing Dashboard, Rent & Lease Management, Real Estate CRM, Agent Management System, Housing Society Dashboard, Apartment Management System, Real Estate Analytics, Property Booking Dashboard, Real Estate Web App, Bootstrap Real Estate Template, Modern Real Estate UI Kit, Responsive Admin Template, Property Sales Dashboard">
+  <meta name="description" content="UrbanHub is a modern and feature-rich Real Estate Management Admin Dashboard Template built with Bootstrap. It includes tools for managing properties, agents, leads, bookings, payments, maintenance, and detailed analytics — perfect for real estate companies, builders, housing societies, and property management platforms.">
+  <!-- end::UrbanHub Meta Basic -->
+
+  <!-- begin::UrbanHub Meta Social -->
+  <meta property="og:url" content="https://ipass.telangana.gov.in/">
+  <meta property="og:site_name" content="TGiPASS V4.0">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:title" content="TGiPASS V4.0">
+  <meta property="og:description" content="UrbanHub is a professional Real Estate Management Admin Dashboard Template with tools for managing properties, agents, payments, bookings, and analytics.">
+  <meta property="og:image" content="https://ipass.telangana.gov.in/">
+  <!-- end::UrbanHub Meta Social -->
+
+  <!-- begin::UrbanHub Meta Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:url" content="https://ipass.telangana.gov.in/">
+  <meta name="twitter:creator" content="@layoutdrop">
+  <meta name="twitter:title" content="TGiPASS V4.0">
+  <meta name="twitter:description" content="A complete Real Estate Admin Dashboard Template for managing listings, agents, payments, bookings, and analytics.">
+  <!-- end::UrbanHub Meta Twitter -->
+
+  <!-- begin::UrbanHub Website Page Title -->
+  <title>TGiPASS V4.0</title>
+  <!-- end::UrbanHub Website Page Title -->
+
+  <!-- begin::UrbanHub Mobile Specific -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- end::UrbanHub Mobile Specific -->
+
+  <!-- begin::UrbanHub Favicon Tags -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+  <!-- end::UrbanHub Favicon Tags -->
+
+  <!-- begin::UrbanHub Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="../css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!-- end::UrbanHub Google Fonts -->
+
+  <link rel="stylesheet" href="assets/libs/bootstrap-select/css/bootstrap-select.min.css">
+
+  <!-- begin::UrbanHub Required Stylesheet -->
+  <link rel="stylesheet" href="assets/libs/flaticon/css/all/all.css">
+  <link rel="stylesheet" href="assets/libs/lucide/lucide.css">
+  <link rel="stylesheet" href="assets/libs/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/libs/simplebar/simplebar.css">
+  <!-- end::UrbanHub Required Stylesheet -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- begin::UrbanHub CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/libs/jsvectormap/jsvectormap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- end::UrbanHub CSS Stylesheet -->
+
+  <style>
+    table thead tr {
+    text-align: center;
+}
+  </style>
+</head>
+
+<body>
+  <div class="page-layout">
+
+    <!-- begin::UrbanHub Page Header -->
+    <header class="app-header">
+      <div class="app-header-inner">
+        <div class="app-header-start">
+          <button class="app-toggler" type="button">
+            <i class="fi fi-br-angle-small-left"></i>
+          </button>
+          <div class="app-header-brand">
+            <a class="navbar-brand-logo" href="index.html">
+              <img src="assets/images/logo1.jpg" alt="">
+            </a>
+            
+          </div>
+          <form class="d-none d-xl-flex align-items-center h-100 w-lg-450px w-xxl-300px position-relative" action="#">
+            <a class="navbar-brand-logo ml-5 mr-5" href="index.html">
+              <img src="assets/images/logo1.jpg" alt=""> 
+            </a>
+             <!-- <img src="assets/images/logo1.jpg" alt="UrbanHub Admin Dashboard"> -->
+            <input type="text" class="form-control px-sm-3 bg-light" placeholder="Search anything">
+            <button type="button" class="btn btn-sm text-primary border-0 position-absolute end-0 me-3 p-0">
+              <i class="fi fi-rr-search"></i>
+            </button>
+            
+          </form>
+          <h6 class="mt-2 fw-bold"><i class="icon-phone-call"></i> Helpdesk :: 040-23441636</h6>
+          
+        </div>
+        <div class="app-header-end">
+          <div class="d-flex align-items-center gap-sm-1 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="javascript:void(0);" class="btn btn-icon btn-action-gray" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <i class="icon-bell">
+                  <span class="visually-hidden">New alerts</span>
+                </i>
+              </a>
+              <div class="dropdown-menu dropdown-menu-lg-end p-0 w-300px mt-2">
+                <div class="px-3 py-3 border-bottom d-flex justify-content-between align-items-center">
+                  <h6 class="mb-0">Notifications <span class="badge badge-sm rounded-pill bg-primary ms-1">9</span>
+                  </h6>
+                  <i class="bi bi-x-lg cursor-pointer"></i>
+                </div>
+                <div class="p-2" style="height: 300px;" data-simplebar="">
+                  <ul class="list-group list-group-hover list-group-smooth list-group-unlined">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar2.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">Need to update the details.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">7 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-success rounded-circle text-white">D</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Design Team</h6>
+                        <small class="text-body d-block">Check your shared folder.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">6 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-dark rounded-circle text-white">
+                        <i class="fi fi-rr-lock"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Security Update</h6>
+                        <small class="text-body d-block">Password successfully set.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-info rounded-circle text-white">
+                        <i class="fi fi-rr-shopping-cart"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Invoice #1432</h6>
+                        <small class="text-body d-block">has been paid Amount: $899.00</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-danger rounded-circle text-white">R</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">added you to Dashboard Analytics</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar3.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Olivia Clark</h6>
+                        <small class="text-body d-block">You can now view the “Report”.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">4 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-danger rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar5.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Isabella Walker</h6>
+                        <small class="text-body d-block">@Isabella please review.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">2 hr ago</small>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="p-2">
+                  <a href="javascript:void(0);" class="btn w-100 btn-primary">View all notifications</a>
+                </div>
+              </div>
+            </div>
+            <a href="email/inbox.html.htm" class="btn btn-md btn-icon btn-action-gray">
+              <i class="icon-message-square-text"></i>
+              <span class="visually-hidden">Inbox</span>
+            </a>
+            <a href="calendar.html.htm" class="btn btn-md btn-icon btn-action-gray d-none d-sm-flex">
+              <i class="icon-calendar"></i>
+              <span class="visually-hidden">Calendar</span>
+            </a>
+            <a href="javascript:void(0);" class="btn btn-md btn-icon btn-action-gray theme-btn">
+              <i class="icon-sun-medium icon-light"></i>
+              <i class="icon-moon icon-dark"></i>
+            </a>
+          </div>
+          <div class="d-flex align-items-center gap-sm-2 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="#" class="d-flex align-items-center py-2" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <div class="text-end me-2 d-none d-lg-inline-block">
+                  <div class="fw-bold text-dark">Y Kalyanbabu</div>
+                  <small class="text-body d-block lh-sm">
+                    <i class="fi fi-rr-angle-down text-3xs me-1"></i> Manager
+                  </small>
+                </div>
+                <div class="avatar avatar-sm rounded-circle avatar-status-success">
+                  <img src="assets/images/avatar/avatar1.webp" alt="">
+                </div>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end w-225px mt-1">
+                <li class="d-flex align-items-center p-2">
+                  <div class="avatar avatar-sm rounded-circle">
+                    <img src="assets/images/avatar/avatar1.webp" alt="">
+                  </div>
+                  <div class="ms-2">
+                    <div class="fw-bold text-dark">Y Kalyanbabu </div>
+                    <small class="text-body d-block lh-sm">kalyan_y@gamil.com</small>
+                  </div>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-user scale-1x"></i> View Profile
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/faq.html.htm">
+                    <i class="fi fi-rs-interrogation scale-1x"></i> Help Center
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-settings scale-1x"></i> Account Settings
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/pricing.html.htm">
+                    <i class="fi fi-rr-usd-circle scale-1x"></i> Upgrade Plan
+                  </a>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2 text-danger" href="authentication/login.html.htm">
+                    <i class="fi fi-sr-exit scale-1x"></i> Log Out
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end::UrbanHub Page Header -->
+     <header class="uh-topnav">
+  
+  <div class="uh-left">
+   
+
+    <ul class="uh-menu">
+      <li><a class="active" href="index.html"><i data-lucide="home"></i> Dashboard</a></li>
+<!-- 
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="factory"></i> Industry Registration <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="#"><i data-lucide="inbox"></i> Inbox</a></li>
+          <li><a href="#"><i data-lucide="send"></i> Messages</a></li>
+        </ul>
+      </li> -->
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="map-pin"></i> Plot Allotment <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="plotallotment.html"><i data-lucide="calendar-days"></i> New Apply</a></li>
+          <li><a href="Userdashboard.html"><i data-lucide="clock"></i> Check DashBoard</a></li>
+          <li><a href="frmTSIICPaymentPrint.html"><i data-lucide="settings"></i> Payment Print Ack</a></li>
+        </ul>
+      </li>
+
+       <li class="uh-dropdown">
+        <a href="#"><i data-lucide="file-plus"></i> Pre-Establishment(CFE) <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="PreEstablishmentdashboard.html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="Questionnaire.html"><i data-lucide="calendar-days"></i> Questionnaire</a></li>
+          <!-- <li><a href="DepartmentApprovalDetails.html"><i data-lucide="clock"></i> CAF</a></li> -->
+          <li><a href="CfeQueryRespondDetails.html"><i data-lucide="settings"></i> Respond To Query</a></li>
+
+          <li><a href="DepartmentApprovalDetails.html"><i data-lucide="settings"></i> Payment</a></li>
+          <li><a href="ApplicationTrakerDetailed.html"><i data-lucide="settings"></i> Track Your Application</a></li>
+          <!-- <li><a href="ApplicantPaymentDtls.html"><i data-lucide="settings"></i> Payment History</a></li>
+          <li><a href="AcknowledgmentEntrPrint.html"><i data-lucide="settings"></i> Print Acknowledgment</a></li>
+          
+          <li><a href="CFEPrint.html"><i data-lucide="settings"></i> Print CFE</a></li>
+          <li><a href="SearchDuplicateReceipt.html"><i data-lucide="settings"></i> Duplicate Receipt</a></li> -->
+        </ul>
+      </li>
+
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="settings"></i> Pre-Operational(CFO) <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="PreOperational(CFO).html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="QuestionnaireCFO.html"><i data-lucide="calendar-days"></i> Questionnaire</a></li>
+          <li><a href="DepartmentApprovalDetailsCFO.html"><i data-lucide="clock"></i> CAF</a></li>
+          <li><a href="CFEDepartmentsViewApplStatusCFO.html"><i data-lucide="settings"></i> Respond To Query</a></li>
+
+          <li><a href="DepartmentApprovalDetailsCFO.html"><i data-lucide="settings"></i> Payment</a></li>
+          <li><a href="AcknowledgmentEntrPrint.html"><i data-lucide="settings"></i>Print Acknowledgment</a></li>
+          <li><a href="ApplicationTrakerDetailed.html"><i data-lucide="settings"></i> Track Your Application</a></li>
+          <li><a href="CFOPrint.html"><i data-lucide="settings"></i> Print CFO</a></li>
+        </ul>
+      </li>
+      
+      <li class="uh-dropdown"><a href="#"><i data-lucide="refresh-cw"></i> Renewals <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="RenewalDashboard.html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="RenewalApplicationslist.html"><i data-lucide="file-text"></i>Print Acknowledgment</a></li>
+        </ul>
+      </li>
+      
+      <li><a href="#"><i data-lucide="badge-percent"></i> Incentives</a></li>
+      <li><a href="#"><i data-lucide="alert-circle"></i> Help Desk</a></li>
+      
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="grid-2x2"></i> Other's <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="Loan.html"><i data-lucide="calendar-days"></i> Loan Application</a></li>
+          <li><a href="#"><i data-lucide="clock"></i> Check DashBoard</a></li>
+          <li><a href="#"><i data-lucide="settings"></i> Payment Print Ack</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- <div class="uh-right">
+    <input type="text" placeholder="Search anything..." class="uh-search">
+    <div class="uh-profile">RB</div>
+  </div> -->
+
+</header>
+
+<nav aria-label="breadcrumb" class="breadcrumb">
+                  <ol class="breadcrumb p-3 rounded">
+                    <li class="breadcrumb-item">
+                      <a class="link-primary" href="javascript:void(0);">
+                        <i class="fi fi-rr-home"></i>
+                        <span class="visually-hidden">Home</span>
+                      </a>
+                    </li>
+                    <li class="breadcrumb-item">
+                      <a class="link-primary fw-medium text-decoration-none" href="javascript:void(0);">Dashboard</a>
+                    </li>
+                    <!-- <li class="breadcrumb-item active" aria-current="page">
+                      Data
+                    </li> -->
+                  </ol>
+                  <ol>
+                    <!-- <button type="button" class="btn btn-sm btn-subtle-dark waves-effect waves-light"><i data-lucide="send-to-back"></i> Back</button> -->
+
+                    <button type="button" class="btn btn-sm btn-subtle-dark waves-effect waves-light"><i data-lucide="send-to-back"></i> Track Application</button>
+                  </ol>
+                </nav>
+
+    <!-- begin::UrbanHub Sidebar Menu -->
+    <aside class="app-menubar" id="menubar">
+      <button class="app-toggler" type="button">
+        <i class="fi fi-br-angle-small-left"></i>
+      </button>
+      <div class="app-navbar-brand">
+        <a class="navbar-brand-logo" href="index.html.htm">
+          <img src="assets/images/logo1.jpg" alt="UrbanHub Admin Dashboard">
+        </a>
+        
+      </div>
+      <nav class="app-navbar" data-simplebar="">
+        <ul class="menubar">
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);">
+              <i class="icon-house"></i>
+              <span class="menu-label">Dashboard</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="index.html.htm">
+                  <span class="menu-label">Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="index-2.html.htm">
+                  <span class="menu-label">Agent Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="index-3.html.htm">
+                  <span class="menu-label">Analytics Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="add-agent.html.htm">
+                  <span class="menu-label">Add Agents</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="all-agents.html.htm">
+                  <span class="menu-label">All Agents</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="agent-profile.html.htm">
+                  <span class="menu-label">Agent Profile</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="add-property.html.htm">
+                  <span class="menu-label">Add Property</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-list.html.htm">
+                  <span class="menu-label">Property List</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-grid.html.htm">
+                  <span class="menu-label">Property Grid</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-details.html.htm">
+                  <span class="menu-label">Property Details</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="chat.html.htm">
+              <i class="icon-message-square-text"></i>
+              <span class="menu-label">Chat</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="calendar.html.htm">
+              <i class="icon-calendar-days"></i>
+              <span class="menu-label">Calendar</span>
+            </a>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-mail-open"></i>
+              <span class="menu-label">Email</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="email/inbox.html.htm">
+                  <span class="menu-label">Inbox</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="email/compose.html.htm">
+                  <span class="menu-label">Compose</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="email/read-email.html.htm">
+                  <span class="menu-label">Read email</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-file"></i>
+              <span class="menu-label">Pages</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="pages/pricing.html.htm">
+                  <span class="menu-label">Pricing</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/faq.html.htm">
+                  <span class="menu-label">FAQ's</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/coming-soon.html.htm">
+                  <span class="menu-label">Coming Soon</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/error-404.html.htm">
+                  <span class="menu-label">Error 404</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-circle-user-round"></i>
+              <span class="menu-label">Authentication</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/login.html.htm">
+                  <span class="menu-label">Login</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/register.html.htm">
+                  <span class="menu-label">Register</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/forgot-password.html.htm">
+                  <span class="menu-label">Forgot Password</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/new-password.html.htm">
+                  <span class="menu-label">New Password</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-folder-open"></i>
+              <span class="menu-label">UI Components</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="components/accordion.html.htm">
+                  <span class="menu-label">Accordion</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/alerts.html.htm">
+                  <span class="menu-label">Alerts</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/badge.html.htm">
+                  <span class="menu-label">Badge</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/breadcrumb.html.htm">
+                  <span class="menu-label">Breadcrumb</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/buttons.html.htm">
+                  <span class="menu-label">Buttons</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/typography.html.htm">
+                  <span class="menu-label">Typography</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/button-group.html.htm">
+                  <span class="menu-label">Button Group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/card.html.htm">
+                  <span class="menu-label">Card</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/collapse.html.htm">
+                  <span class="menu-label">Collapse</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/carousel.html.htm">
+                  <span class="menu-label">Carousel</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/dropdowns.html.htm">
+                  <span class="menu-label">Dropdowns</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/modal.html.htm">
+                  <span class="menu-label">Modal</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/list-group.html.htm">
+                  <span class="menu-label">List Group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/tabs.html.htm">
+                  <span class="menu-label">Tabs</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/offcanvas.html.htm">
+                  <span class="menu-label">Offcanvas</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/pagination.html.htm">
+                  <span class="menu-label">Pagination</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/popovers.html.htm">
+                  <span class="menu-label">Popovers</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/progress.html.htm">
+                  <span class="menu-label">Progress</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/scrollspy.html.htm">
+                  <span class="menu-label">Scrollspy</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/spinners.html.htm">
+                  <span class="menu-label">Spinners</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/toasts.html.htm">
+                  <span class="menu-label">Toasts</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/tooltips.html.htm">
+                  <span class="menu-label">Tooltips</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-star"></i>
+              <span class="menu-label">Icons</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="icons/flaticon.html.htm">
+                  <span class="menu-label">Flaticon</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="icons/lucide.html.htm">
+                  <span class="menu-label">Lucide</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="icons/fontawesome.html.htm">
+                  <span class="menu-label">Font Awesome</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-file-text"></i>
+              <span class="menu-label">Form Elements</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-elements.html.htm">
+                  <span class="menu-label">Form Elements</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-floating.html.htm">
+                  <span class="menu-label">Form floating</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-input-group.html.htm">
+                  <span class="menu-label">Form input group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-layout.html">
+                  <span class="menu-label">Form layout</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-validation.html">
+                  <span class="menu-label">Form validation</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/flatpickr.html">
+                  <span class="menu-label">Flatpickr</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/tagify.html">
+                  <span class="menu-label">Tagify</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-table-2"></i>
+              <span class="menu-label">Table</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="table/tables-basic.html">
+                  <span class="menu-label">Table</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="table/tables-datatable.html">
+                  <span class="menu-label">Datatable</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-chart-pie"></i>
+              <span class="menu-label">Charts</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="chart/apexchart.html">
+                  <span class="menu-label">Apex Chart</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="chart/chartjs.html">
+                  <span class="menu-label">Chart JS</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-map-pinned"></i>
+              <span class="menu-label">Maps</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="maps/jsvectormap.html">
+                  <span class="menu-label">JS Vector Map</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="maps/leaflet.html">
+                  <span class="menu-label">Leaflet</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="javascript:void(0);">
+              <i class="icon-badge-percent"></i>
+              <span class="menu-label">Badge</span>
+              <span class="badge badge-sm rounded-pill bg-secondary ms-2 float-end">5</span>
+            </a>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-layers"></i>
+              <span class="menu-label">Multi Level</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item menu-arrow">
+                <a class="menu-link" href="javascript:void(0);">
+                  <span class="menu-label">Multi Level 2</span>
+                </a>
+                <ul class="menu-inner">
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="app-footer">
+        <a href="pages/faq.html.htm" class="btn btn-outline-light btn-shadow btn-app-nav w-100">
+          <i class="fi fi-rs-interrogation text-primary"></i>
+          <span class="nav-text">Help and Support</span>
+        </a>
+      </div>
+    </aside>
+    <!-- end::UrbanHub Sidebar Menu -->
+
+    <main class="app-wrapper">
+      <div class="row">
+        <div class="col-lg-12">
+            <div class="card">
+              <div class="card-header">
+                <h6 class="card-title">Renewal Details</h6>
+              </div>
+              <div class="card-body">
+                <form class="row g-3 needs-validation" novalidate="">
+                  <div class="col-md-4">
+                    <label for="validationCustom01" class="form-label">1. Name of the Enterprise / Applicant</label>
+                    <input type="text" class="form-control" id="validationCustom01" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom02" class="form-label">2. Name of Promoter</label>
+                    <input type="text" class="form-control" id="validationCustom02" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom03" class="form-label">3. S/o.D/o.W/o</label>
+                    <input type="text" class="form-control" id="validationCustom03" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                 
+                 <h6 class="mb-0">Location of the Enterprise</h6>
+                  
+                  <div class="col-md-4">
+                    <label for="validationCustom04" class="form-label">4. District</label>
+                    <select class="form-select" id="validationCustom04" required="">
+                      <option selected="" disabled="" value="">Select</option>
+                      <option value="1">Adilabad</option>
+                            <option value="11">Asifabad</option>
+                            <option value="17">Bhadradri Kothagudem</option>
+                            <option value="12">Bhupalpally</option>
+                            <option value="13">Gadwal</option>
+                            <option value="30">Hanumakonda</option>
+                            <option value="5">Hyderabad</option>
+                            <option value="14">Jagtial</option>
+                            <option value="15">Jangaon</option>
+                            <option value="16">Kamareddy</option>
+                            <option value="3">Karimnagar</option>
+                            <option value="10">Khammam</option>
+                            <option value="18">Mahabubabad</option>
+                            <option value="7">Mahbubnagar</option>
+                            <option value="19">Mancherial</option>
+                            <option value="4">Medak</option>
+                            <option value="20">Medchal</option>
+                            <option value="32">Mulugu</option>
+                            <option value="21">Nagarkurnool</option>
+                            <option value="8">Nalgonda</option>
+                            <option value="33">Narayanpet</option>
+                            <option value="22">Nirmal</option>
+                            <option value="2">Nizamabad</option>
+                            <option value="23">Peddapalli</option>
+                            <option value="6">Rangareddy</option>
+                            <option value="24">Sangareddy</option>
+                            <option value="25">Siddipet</option>
+                            <option value="26">Sircilla</option>
+                            <option value="27">Suryapet</option>
+                            <option value="28">Vikarabad</option>
+                            <option value="29">Wanaparthy</option>
+                            <option value="9">Warangal</option>
+                            <option value="31">Yadadri</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a valid District.</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom05" class="form-label">5. Mandal</label>
+                    <select class="form-select" id="validationCustom05" required="">
+                      <option selected="" disabled="" value="">Select</option>
+                      <option>...</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a valid Mandal.</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom06" class="form-label">6. Village/Town</label>
+                    <select class="form-select" id="validationCustom06" required="">
+                      <option selected="" disabled="" value="">Select</option>
+                      <option>...</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a valid Village/Town.</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom07" class="form-label">7. Street Name</label>
+                    <input type="text" class="form-control" id="validationCustom07" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                   <div class="col-md-4">
+                    <label for="validationCustom08" class="form-label">8.	Door No</label>
+                    <input type="text" class="form-control" id="validationCustom08" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                   <div class="col-md-4">
+                    <label for="validationCustom09" class="form-label">9 .Pincode</label>
+                    <input type="tel" class="form-control" id="validationCustom09" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                   <div class="col-md-4">
+                    <label for="validationCustom10" class="form-label">10. Mobile No</label>
+                    <input type="tel" class="form-control" placeholder="1-(123)-456-7890"  required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom11" class="form-label">11. Email</label>
+                    <input type="email" class="form-control" placeholder="info@example.com" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom12" class="form-label">12 .Designation</label>
+                    <input type="text" class="form-control" id="validationCustom12" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom13" class="form-label">13. Age</label>
+                    <input type="number" class="form-control" id="validationCustom13" value="" required="">
+                    <div class="valid-feedback">Looks good!</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom14" class="form-label">14. Sector of Enterprise</label>
+                    <select class="form-select" id="validationCustom14" required="">
+                      <option selected="" value="">Select</option>
+                      <option value="1">Manufacturing</option>
+		                  <option value="2">Service</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a valid.</div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom15" class="form-label">15. Line of Activity</label>
+                    <select class="form-select" id="validationCustom15" required="">
+                      <option selected="" value="">Select</option>
+                      <option value="1047"> Block making of printing without foundry (excluding wooden block making) - White</option>
+                      <option value="1064"> Diesel pump repairing and servicing ( complete mechanical dry process) - White</option>
+                      <option value="1134"> Mineral stack yard / Railway sidings - Green</option>
+                      <option value="1101"> Polythene and plastic processed products manufacturing(Virgin Plastic) - Green</option>
+                      <option value="1106"> Ready mix cement concrete - Green</option>
+                      <option value="2428">Airport &amp; Commercial Air strips having discharge less than 100 KLD - Orange</option>
+                      <option value="2683">All Ferrous and Non-ferrous metal secondary processing/reprocessing units involving different furnaces through melting, refining, casting, alloy-making (using coal/liquid fuels) - Red</option>
+                      <option value="1171">Almirah,  Grill      Manufacturing (DryMechanical Process) - Orange</option>
+                      <option value="2855">Almirah, Grill Manufacturing (Dry Mechanical Process) - Green</option>
+                      <option value="1172">Aluminium &amp; copper extraction from scrap  using  oil  fired  furnace  (dry process only) - Orange</option>
+                      <option value="2681">Aluminium &amp; copper extraction from scrap using an oil-fired furnace (dry process only) - Orange</option>
+                      <option value="2687">ALUMINIUM PROCESSING-Aluminium Refinery - Red</option>
+                      <option value="2686">ALUMINIUM PROCESSING-Aluminium Smelter - Red</option>
+                      <option value="1001">Aluminium Smelter - Red</option>
+                      <option value="1020">Aluminium utensils from aluminium circles by pressing only (dry mechanical operation) - Green</option>
+                      <option value="2856">Asbestos and asbestos based industries - Red</option>
+                      <option value="1002">Asbestos and asbestos basedindustries - Red</option>
+                      <option value="2363">Assembly of Aero-structures / Empennage - Orange</option>
+                      <option value="1025">Assembly of air coolers /conditioners ,repairing and servicing - White</option>
+                      <option value="2788">Assembly of air Coolers/Conditioners, repairing and servicing - White</option>
+                      <option value="2837">Assembly of Bicycles , Baby carriages and other small non motorizing vehicles - White</option>
+                      <option value="1029">Assembly of bicycles ,baby carriages and other small non motorizing vehicles  - White</option>
+                      <option value="2379">Autoclave Aerated Concrete Blocks / Bricks with fuel consumption less than 12 TPD - Green</option>
+                      <option value="1350">Autoclave Aerated Concrete Blocks / Bricks with fuel consumption less than 12 TPD - Green</option>
+                      <option value="1338">Autoclave Aerated Concrete Blocks / Bricks with fuel consumption more than 12 TPD - Orange</option>
+                      <option value="2439">Autoclave Aerated Concrete Blocks / Bricks with fuel consumption more than 12 TPD - Orange</option>
+                      <option value="1003">Automobile Manufacturing(integrated facilities) - Red</option>
+                      <option value="2497">Automobile service stations/ workshops - Orange</option>
+                      <option value="2394">Automobile servicing, repairing and painting (excluding only fuel dispensing) having waste water generation 100 KLD and above - Red</option>
+                      <option value="1173">Automobile servicing, repairing andpainting       (excluding only fuel dispensing) - Orange</option>
+                      <option value="1174">Ayurvedic and homeopathic medicine        - Orange</option>
+                      <option value="1034">Ayurvedic and homeopathic medicines (without boiler) - Green</option>
+                      <option value="2836">Bailing (hydraulic press) of waste papers - White</option>
+                      <option value="1035">Bailing (hydraulic press)of waste papers - White</option>
+                      <option value="1038">Bakery /confectionery /sweets products (with production capacity less than 1 tpd (with gas or electrical oven) - Green</option>
+                      <option value="1175">Bakery and confectionery units with production capacity&gt; 1 TPD.  ( Withovens / furnaces) - Orange</option>
+                      <option value="2854">BAKERY, CONFECTIONERY AND SWEETS PRODUCTS-Bakery, confectionery, sweets with production capacity = 1 TPD - Orange</option>
+                      <option value="2853">BAKERY, CONFECTIONERY AND SWEETS PRODUCTS-Bakery, confectionery, sweets with production capacity = 1 TPD. (using cleaner/gaseous fuel) - Green</option>
+                      <option value="1004">Basic chemicals and electrochemicals and its derivativesincluding manufacturing of acid - Red</option>
+                      <option value="2839">BATTERY MANUFACTURING-Battery manufacturing without boiler (excluding lead acid battery) - Green</option>
+                      <option value="2840">BATTERY MANUFACTURING-Dry cell Battery (excluding manufacturing of electrodes) and assembling &amp; charging of acid lead battery on micro scale - Orange</option>
+                      <option value="2841">BATTERY MANUFACTURING-Lead-acid Battery manufacturing (excluding assembling and charging of lead acid Battery in microscale) - Red</option>
+                      <option value="1176">Bi-axially oriented PP film along with metalizing operations  - Green</option>
+                      <option value="1041">Bio fertilizer and bio-pesticides without using inorganic chemicals  - White</option>
+                      <option value="2835">Bio fertilizer and biopesticides without using inorganic chemicals - White</option>
+                      <option value="1043">Biomass briquettes (sun drying) without using toxic hazardous wastes - Green</option>
+                      <option value="2390">Biotechnology process by using organic solvents - Red</option>
+                      <option value="2427">biotechnology process without solvents - Orange</option>
+                      <option value="1316">Biotechnology process without solvents - Orange</option>
+                      <option value="1044">Biscuits trays etc from rolled PVC sheet (using automatic vacuum forming machines) - White</option>
+                      <option value="2606">Biscuits trays etc from rolled PVC sheet (using automatic vacuum forming machines) - White</option>
+                      <option value="1045">Blending and packing of tea - White</option>
+                      <option value="1046">Blending of mela mine resins &amp; different powder, additives by physical mixing - Green</option>
+                      <option value="2591">Blending of melamine Resins &amp; different powder, additives by physical mixing, including phenolic resin (without boiler) - Green</option>
+                      <option value="2834">Block making of printing without foundry (excluding wooden block making) - White</option>
+                      <option value="2416">Bottling of Anhydrous Ammonia and manufacture of Liquid Ammonia from Anhydrous Ammonia with Ammonia storage less than 60 T. - Orange</option>
+                      <option value="1331">Bottling of Anhydrous Ammonia and Manufacture of Liquid Ammonia with Ammonia Storage of at least 60 T - Red</option>
+                      <option value="1048">Brass and bell metal utensils manufacturing from circles(dry mechanical operation without re-rolling facility)  - Green</option>
+                      <option value="2851">BRICK MANUFACTURING-Brick kilns using biomass as fuel - Orange</option>
+                      <option value="2852">BRICK MANUFACTURING-Brick kilns using coal as fuel - Orange</option>
+                      <option value="2850">BRICK MANUFACTURING-Tunnel brick kilns (gas fired) - Orange</option>
+                      <option value="1177">Brickfields  ( excluding fly ash brick manufacturing using lime process) - Orange</option>
+                      <option value="2838">Briquette manufacturing (coal/biomass/coke) - Green</option>
+                      <option value="2859">BUILDING CONSTRUCTION PROJECTS ( i. During the construction phase, the sector is mainly air polluting. However, in post construction phase it is mainly water polluting due to generation of sewage. Consent to Establish/Operate to be taken as per EC conditions, as applicable. ii. Building construction project &gt;= 5,000 sq. m., but &lt; 20,000 sq. m. built-up area (with connectivity to terminal STP) may not require separate classification. iii. For projects &lt; 5000 the wastewater shall be managed according to on-site sanitation methods as mentioned in the Manual on Sewerage and Sewage Treatment System (2013), published by the Central Public Health and Environmental Engineering Organisation (CPHEEO), and as amended from time to time.)-Building construction project &gt;= 20,000 sq. m. built-up area - Orange</option>
+                      <option value="2858">BUILDING CONSTRUCTION PROJECTS ( i. During the construction phase, the sector is mainly air polluting. However, in post construction phase it is mainly water polluting due to generation of sewage. Consent to Establish/Operate to be taken as per EC conditions, as applicable. ii. Building construction project &gt;= 5,000 sq. m., but &lt; 20,000 sq. m. built-up area (with connectivity to terminal STP) may not require separate classification. iii. For projects &lt; 5000 the wastewater shall be managed according to on-site sanitation methods as mentioned in the Manual on Sewerage and Sewage Treatment System (2013), published by the Central Public Health and Environmental Engineering Organisation (CPHEEO), and as amended from time to time.)-Building construction project &gt;= 5,000 sq. m., but &lt; 20,000 sq. m. built-up area (without connectivity to terminal STP) - Green</option>
+                      <option value="1049">Candy  - Green</option>
+                      <option value="1050">Cardboard or corrugated box and paper products (excluding paper or pulp manufacturing and without using boilers)  - Green</option>
+                      <option value="2797">Cardboard or corrugated box and paper products (excluding paper or pulp manufacturing and without using boilers) - White</option>
+                      <option value="1051">Carpentry &amp; wooden furniture manufacturing (excluding saw mill) with the help of electrical (motorized) machines such  as electrical wood planner, steel saw cutting circular blade, etc - Green</option>
+                      <option value="2746">CARPENTRY &amp; WOODEN FURNITURE MANUFACTURING-Carpentry &amp; wooden furniture manufacturing with spray painting (excluding saw mill) with the help of electrical (motorized) machines such as electrical wood planner, steel saw cutting circular blade, etc - Green</option>
+                      <option value="2745">CARPENTRY &amp; WOODEN FURNITURE MANUFACTURING-Carpentry &amp; wooden furniture manufacturing without spray painting (excluding saw mill) with the help of electrical (motorized) machines such as electrical wood planner, steel saw cutting circular blade, etc. - White</option>
+                      <option value="2801">Cashew nut processing - Orange</option>
+                      <option value="1179">Cashew nut processing                                   - Orange</option>
+                      <option value="1006">Cement - Red</option>
+                      <option value="2817">CEMENT PLANTS-Bulk terminals for storage and packaging of cement - Green</option>
+                      <option value="2819">CEMENT PLANTS-Stand-alone grinding units with CPP - Red</option>
+                      <option value="2818">CEMENT PLANTS-Stand-alone grinding units without CPP - Orange</option>
+                      <option value="2823">CEMENT PLANTS-With co-processing with CPP (Captive Power Plant) - Red</option>
+                      <option value="2822">CEMENT PLANTS-With co-processing without CPP - Red</option>
+                      <option value="2821">CEMENT PLANTS-Without co-processing with CPP - Red</option>
+                      <option value="2820">CEMENT PLANTS-Without co-processing without CPP - Red</option>
+                      <option value="1052">Cement products (without using asbestos / boiler / steam curing) like pipe ,pillar, jafri, well ring, block/tiles etc.(should be done in closed covered shed to control fugitive emissions) - Green</option>
+                      <option value="1053">Ceramic colour manufacturing by mixing &amp; blending only (not using boiler and wastewater recycling process)  - Green</option>
+                      <option value="1005">Ceramics and Refractories - Orange</option>
+                      <option value="2806">CERAMICS-Ceramics/ Glass /Earthen potteries and tile manufacturing (using gas fired kilns)/tunnel kiln - Orange</option>
+                      <option value="2805">CERAMICS-Ceramics/ Glass /Earthen potteries and tile manufacturing (using only electrical kiln) - Green</option>
+                      <option value="2808">CERAMICS-Ceramics/ Glass /Earthen potteries and tile manufacturing using coal/oil fired kilns (fuel consumption: 12 TPD and above) - Red</option>
+                      <option value="2807">CERAMICS-Ceramics/ Glass /Earthen potteries and tile manufacturing using coal/oil fired kilns (fuel consumption: less than 12 TPD) - Orange</option>
+                      <option value="1054">Chalk making from plaster of Paris ( only casting without boilers etc. ( sun drying / electrical oven) - White</option>
+                      <option value="2787">Chalk making from plaster of Paris ( only casting without boilers etc.(sun drying / electrical oven) - White</option>
+                      <option value="1180">Chanachur and ladoo from puffed and beaten  rice( murl  and shira) using husk fired oven - Orange</option>
+                      <option value="1055">Chilling plant and ice making without using ammonia - Green</option>
+                      <option value="1181">Chilling plant, cold storage and ice making  - Green</option>
+                      <option value="2794">CHILLING PLANT, COLD STORAGE AND ICE-MAKING-Chilling plant - Green</option>
+                      <option value="2793">CHILLING PLANT, COLD STORAGE AND ICE-MAKING-Cold storage - Green</option>
+                      <option value="2792">CHILLING PLANT, COLD STORAGE AND ICE-MAKING-Ice Making - Green</option>
+                      <option value="1007">Chlor Alkali - Red</option>
+                      <option value="2816">CHLOR ALKALI-Chlor alkali - Red</option>
+                      <option value="2814">CHLOR ALKALI-Chlor alkali using cleaner/gaseous fuel - Red</option>
+                      <option value="2813">CHLOR ALKALI-Chlor alkali using cleaner/gaseous fuel and washed salt - Orange</option>
+                      <option value="2815">CHLOR ALKALI-Chlor alkali using washed salt - Red</option>
+                      <option value="1008">Chlorates, per-chlorates &amp;peroxides - Red</option>
+                      <option value="1009">Chlorine, fluorine, bromine,iodine and their compounds - Red</option>
+                      <option value="1059">CO2 recovery - Green</option>
+                      <option value="2789">CO2 recovery plant - Green</option>
+                      <option value="1010">Coal  washeries                                        - Orange</option>
+                      <option value="2804">Coal Washeries - Orange</option>
+                      <option value="1056">Coated electrode manufacturing            - Orange</option>
+                      <option value="1347">Cob drying (fuel consumption less than 12 TPD) - Green</option>
+                      <option value="1336">Cob drying (fuel consumption more than 12 TPD) - Orange</option>
+                      <option value="1182">Coffee seed processing                                  - Orange</option>
+                      <option value="2800">COFFEE SEEDS PROCESSING INDUSTRY-Coffee seeds processing (wet process) - Orange</option>
+                      <option value="2799">COFFEE SEEDS PROCESSING INDUSTRY-Coffee seeds processing with eco-pulper - Green</option>
+                      <option value="1183">Coke briquetting ( sun drying)  - Green</option>
+                      <option value="1012">Coke making, liquefaction, coal tar distillation or fuel gas making - Red</option>
+                      <option value="2824">Coke oven plant, coal liquefaction, coal tar distillation and fuel gasmaking - Red</option>
+                      <option value="2413">Common / Standalone Sewage Treatment Plants / Faecal Sludge &amp; Septage Treatment Plants - Red</option>
+                      <option value="2411">Common Bio-Medical Waste Treatment Facility (CBMWTF) - Red</option>
+                      <option value="2519">COMMON BIO-MEDICAL WASTE TREATMENT FACILITY (CBWTF)-CBWTF - Red</option>
+                      <option value="2518">COMMON BIO-MEDICAL WASTE TREATMENT FACILITY (CBWTF)-CBWTF using cleaner/gaseous fuel - Red</option>
+                      <option value="2383">Common Effluent Treatment Plant (CETP) / effluent conveyance project with Green category member industries - Green</option>
+                      <option value="2445">Common Effluent Treatment Plant (CETP) / effluent conveyance project with Orange category member industries - Orange</option>
+                      <option value="2409">Common Effluent Treatment Plant (CETP) / effluent conveyance project with Red category member industries. - Red</option>
+                      <option value="2525">COMMON EFFLUENT TREATMENT PLANT (CETP)-CETP (without having MEE/spray drier), Common MEE/common spray driers - Red</option>
+                      <option value="2526">COMMON EFFLUENT TREATMENT PLANT (CETP)-CETP having MEE/spray drier - Red</option>
+                      <option value="2524">COMMON EFFLUENT TREATMENT PLANT (CETP)-Common Sewage-Effluent Treatment Plant (CSETP) - Red</option>
+                      <option value="2522">COMMON HAZARDOUS WASTE TREATMENT, STORAGE AND DISPOSAL FACILITY-Integrated facility (Secured landfill and incinerator) - Red</option>
+                      <option value="2520">COMMON HAZARDOUS WASTE TREATMENT, STORAGE AND DISPOSAL FACILITY-Only incinerator - Red</option>
+                      <option value="2521">COMMON HAZARDOUS WASTE TREATMENT, STORAGE AND DISPOSAL FACILITY-Only secured landfill - Red</option>
+                      <option value="1013">Common Treatment and disposal facilities (CETP, TSDF, E- Waste recycling, CBMWTF,Effluent conveyance project, incinerators, Solvent/ Acid recovery plant, MSW sanitary landfill tes, STP) - Red</option>
+                      <option value="1057">Compact  disc  computer  floppy  and cassette manufacturing / Reel manufacturing - Orange</option>
+                      <option value="2358">Compressed Bio-gas (CBG)/Bio-CNG Plants (irrespective of the type of feed) producing Fermented Organic Manure &amp; Liquid Fermented Organic Manure as by-products &amp; utilizing entire FOM &amp; LFOM as a fertilizer/manure on land &amp; also not discharging waste water - White</option>
+                      <option value="2382">Compressed Bio-gas (CBG)/Bio-CNG plants based on animal waste (dairy farms, poultry farms, and other animal waste) with wastewater generation upto 100 KLD - Green</option>
+                      <option value="2373">Compressed Bio-gas (CBG)/Bio-CNG plants based on crop residue (paddy straw / wheat straw / corn sweet sorghum / napier grass, etc.,) with wastewater generation upto 100 KLD - Green</option>
+                      <option value="2407">Compressed Bio-gas (CBG)/Bio-CNG plants based on Municipal Solid Waste (MSW) with wastewater generation more than 100 KLD - Red</option>
+                      <option value="2408">Compressed Bio-gas (CBG)/Bio-CNG Plants based on process waste (industrial / process liquid effluent &amp; solid waste like press mud, organic sludge, molasses, etc.) with wastewater generation more than 100 KLD - Red</option>
+                      <option value="2474">Compressed Biogas (CBG/Bio-CNG) Plants-CBG plants based on industrial/process waste. - Red</option>
+                      <option value="2476">Compressed Biogas (CBG/Bio-CNG) Plants-CBG plants irrespective of feed stock- MSW, agro- residue, energy crops/grass/weeds, animal waste, press mud, etc. (apart from industrial/process waste), not discharging any wastewater and producing by-products- (i) Liquid Fermented Organic Manure (LFOM)/ enriched manure and/or (ii) Briquette/pellet using fuel. - Orange</option>
+                      <option value="2475">Compressed Biogas (CBG/Bio-CNG) Plants-CBG plants irrespective of feed stock- MSW, agro-residue, energy crops/grass/weeds, animal waste, press mud, etc. (apart from industrial process waste), not discharging any wastewater and producing by-products- (i) Fermented Organic Manure (FOM)/ Liquid Fermented Organic Manure (LFOM)/ enriched manure and/or (ii) Briquette/pellet using electricity. - White</option>
+                      <option value="2478">Compressed Biogas (CBG/Bio-CNG) Plants-CBG plants irrespective of feed stock- MSW, agro-residue, energy crops/grass/weeds, animal waste, press mud, etc. (apart from industrial/ process waste) generating wastewater of 50 KLD or above. - Red</option>
+                      <option value="2477">Compressed Biogas (CBG/Bio-CNG) Plants-CBG plants irrespective of feed stock-MSW, agro-residue, energy crops/grass/weeds, animal waste, press mud, etc. (apart from industrial/ process waste) generating wastewater less than 50 KLD. - Orange</option>
+                      <option value="1058">Compressed oxygen gas from crude liquid oxygen ( without use of any solvents and by maintaining pressure &amp; temperature only for separation of other gases) - White</option>
+                      <option value="2726">Compressed oxygen Gas from crude liquid oxygen (without use of any solvents and by maintaining pressure &amp; temperature only for separation of other Gases) - White</option>
+                      <option value="1200">Construction &amp; Demolition (C&amp;D) waste Processing Plants - Orange</option>
+                      <option value="2481">Construction and Demolition (C&amp;D) Waste Processing Plants - Orange</option>
+                      <option value="2684">Copper Smelter - Red</option>
+                      <option value="1011">Copper Smelter - Red</option>
+                      <option value="1184">Cotton  spinning  and  weaving (medium and large scale)                                                                                                                                                       - Orange</option>
+                      <option value="1060">Cotton and woolen hosiers making ( Dry process only without any dying / washing operation) - White</option>
+                      <option value="2531">Cotton and woollen Hosiers making (Dry process only without any dying / washing operation) - White</option>
+                      <option value="2401">Cotton seed De-linting by Acid use (Wastewater generation &lt; 100 KLD) - Red</option>
+                      <option value="1334">Cotton seed De-linting by Acid use (Wastewater generation &lt; 100 KLD) - Orange</option>
+                      <option value="1326">Cotton seed De-linting by Acid use (Wastewater generation &gt; 100 KLD) - Red</option>
+                      <option value="2434">Cotton seed De-linting by Acid use (Wastewater generation &gt; 100 KLD) - Orange</option>
+                      <option value="1345">Cotton seed Ginning / De-linting by Mechanical means - Green</option>
+                      <option value="1061">Cotton spinning an. weaving (small scale)  - Green</option>
+                      <option value="1325">Crop research and development - Orange</option>
+                      <option value="2364">Crumb Rubber / Polymer Modified Bitumen - Red</option>
+                      <option value="1185">Cutting, sizing and polishing of marble stone - Green</option>
+                      <option value="2562">Cutting, Sizing and polishing of marble, granite and other stones - Green</option>
+                      <option value="1186">Dairy and dairy products  ( small scale)         - Orange</option>
+                      <option value="1332">Dairy Farm (Stand-alone or isolated dairy farm, having 15 animals &amp; above) - Orange</option>
+                      <option value="1322">Dairy farm in colonies/clusters - Red</option>
+                      <option value="2400">Dairy farm in colonies/clusters - Red</option>
+                      <option value="1187">Dal Mills  - Green</option>
+                      <option value="1062">Decoration of ceramic cups and plates by electric furnace  - Green</option>
+                      <option value="2791">Decoration of Ceramic Cups and plates by electric furnace - Green</option>
+                      <option value="1297">DG Set of capacity &gt; 5 MVA - Red</option>
+                      <option value="1188">DG set of capacity &gt;1MVA but&lt; SMVA          - Orange</option>
+                      <option value="2667">Die-casting /extrusion process only - Green</option>
+                      <option value="2770">Diesel pump repairing and servicing (complete mechanical dry process) - White</option>
+                      <option value="2617">Digital Printing on flex /vinyl, PVC etc. (more than 5 machines) - Green</option>
+                      <option value="1189">Digital printing on PVC clothes - Green</option>
+                      <option value="1190">Dismantling of rolling stocks (  wagons/coaches)                                                                                                                                                                                    - Orange</option>
+                      <option value="1065">Distilled water ( without boiler) with electricity as source of heat  - Green</option>
+                      <option value="2528">Distilled Water (without boiler) with electricity as source of heat - Green</option>
+                      <option value="2773">DISTILLERIES AND FERMENTATION INDUSTRIES-Breweries and malteries industry (with fermentation)- Wastewater generation = 100 KLD - Red</option>
+                      <option value="2772">DISTILLERIES AND FERMENTATION INDUSTRIES-Breweries and malteries industry (with fermentation)-Wastewater generation &lt; 100 KLD - Orange</option>
+                      <option value="2776">DISTILLERIES AND FERMENTATION INDUSTRIES-Distillery (Grain based) - Red</option>
+                      <option value="2775">DISTILLERIES AND FERMENTATION INDUSTRIES-Distillery (Grain based) with Distiller's Dried Grains with Soluble (DDGS) as byproduct - Red</option>
+                      <option value="2777">DISTILLERIES AND FERMENTATION INDUSTRIES-Distillery (Molasses based) - Red</option>
+                      <option value="2771">DISTILLERIES AND FERMENTATION INDUSTRIES-Potable alcohol by blending, bottling of alcohol products - Green</option>
+                      <option value="2774">DISTILLERIES AND FERMENTATION INDUSTRIES-Standalone yeast manufacturing units - Red</option>
+                      <option value="1014">Distillery ( molasses / grain /yeast based) - Red</option>
+                      <option value="1016">Dry   coal        processing,       mineral processing,    industries      involving ore         sintering,           pelletisating,  Grinding and Pulverisation - Orange</option>
+                      <option value="1191">Dry Cell Battery (excluding manufacturing of electrodes) and assembling  &amp; Changing of acid lead battery on micro scale - Orange</option>
+                      <option value="1015">Dyes and Dye- Intermediates - Red</option>
+                      <option value="2784">DYES, DYE INTERMEDIATES AND PIGMENT PRODUCTIONS-Dyes, Dye Intermediates and Pigments produced by chemical synthesis - Red</option>
+                      <option value="2782">DYES, DYE INTERMEDIATES AND PIGMENT PRODUCTIONS-Natural Dye and Pigments not require acidic/ alkaline/ solvent extraction - Orange</option>
+                      <option value="2783">DYES, DYE INTERMEDIATES AND PIGMENT PRODUCTIONS-Natural Dye and Pigments requiring acidic/ alkaline/ solvent extraction - Red</option>
+                      <option value="2584">E-WASTE DISMANTLING / RECYCLING-E-waste refurbishing centres - Green</option>
+                      <option value="2585">E-WASTE DISMANTLING / RECYCLING-Industry engaged in dismantling (only) of ewaste, generated from the electrical and electronic equipment (EEE) listed in the E-Waste (Management) Rules 2022 - Green</option>
+                      <option value="2582">E-WASTE DISMANTLING / RECYCLING-Industry engaged in recycling of e-waste generated from the electrical and electronic equipment (EEE) listed in the E-Waste (Management) Rules 2022 (PCB processing limited to only mechanical processing and separation without pyro/ hydro/ electro-metallurgical processing), production of Al, Cu, and other metals from non-PCB sources and/or recycling of plastic separated from Waste EEE. - Orange</option>
+                      <option value="2583">E-WASTE DISMANTLING / RECYCLING-Industry engaged in recycling of e-waste generated from the electrical and electronic Equipment (EEE) listed in the E-Waste (Management) Rules 2022 using pyro/ hydro/ electrometallurgical processing and recycling of plastic separated from Waste EEE - Red</option>
+                      <option value="2658">EDIBLE OIL MILLS-Oil mills Ghani and extraction without boiler (no refining/ hydrogenation) - Green</option>
+                      <option value="2659">EDIBLE OIL MILLS-Vegetable oil manufacturing including solvent extraction and refinery /hydrogenated oils - Orange</option>
+                      <option value="2523">Effluent conveyance projects - Red</option>
+                      <option value="1066">Electric lamp ( bulb) and GE manufacturing by assembling only - White</option>
+                      <option value="2766">Electric lamp (bulb) and CFL manufacturing by assembling only - White</option>
+                      <option value="1067">Electrical and electronic item assembling ( completely dry process) - White</option>
+                      <option value="2765">Electrical and electronic item assembling (completely dry process) - White</option>
+                      <option value="1192">Emery powder ( fine dust of sand) manufacturing - Green</option>
+                      <option value="2767">Emery powder (fine dust of sand) manufacturing - Green</option>
+                      <option value="2764">Engineering and fabrication units (dry process without any heat treatment / metal surface finishing operations / painting) - White</option>
+                      <option value="1193">Engineering and fabrication units (dry process without any heat treatment / metal surface finishing operations / painting) - White</option>
+                      <option value="2357">Engineering with Painting Activity - Orange</option>
+                      <option value="1353">Engineering without Painting Activity - Green</option>
+                      <option value="1195">Facility of handling, storage and transportation of food grains in bulk - Green</option>
+                      <option value="2494">Facility of handling, storage, and transportation of food grains in bulk - Green</option>
+                      <option value="2395">Fermentation industry including manufacture of yeast, beer, distillation of alcohol (Extra Neutral Alcohol) waste water generation 100 KLD and above. - Red</option>
+                      <option value="1018">Fermentation Industry including water        polluting manufacture    of      yeast,        beer, distillation      of    alcohol      (Extra Neutral Alcohol)                                                                                                                                                        - Orange</option>
+                      <option value="1022">Ferrous    and  Non-  ferrous    metal    extraction     involving        different     furnaces through melting, refining, re-processing,  casting  and  alloy-making                                                                                                                                                                               - Orange</option>
+                      <option value="2682">Ferrous and Non-ferrous metal (excluding lead, nickel, and manganese) secondary processing/reprocessing units involving different furnaces through melting, refining, casting, alloy-making (using cleaner fuels/electricity)  - Orange</option>
+                      <option value="1021">Fertilizer (basic) (excludingformulation) - Red</option>
+                      <option value="1196">Fertilizer (granulation/ formulation/ Blending only) - Orange</option>
+                      <option value="2753">FERTILIZERS PRODUCTION-Fertilizer (granulation /formulation / blending) generating wastewater through floor washings, cooling towers etc. - Orange</option>
+                      <option value="2752">FERTILIZERS PRODUCTION-Fertilizer (granulation /formulation / blending) not generating wastewater - Orange</option>
+                      <option value="2756">FERTILIZERS PRODUCTION-Fertilizers (Calcium Ammonium Nitrate/Ammonium Nitrate) - Red</option>
+                      <option value="2755">FERTILIZERS PRODUCTION-Fertilizers (NPK) - Red</option>
+                      <option value="2754">FERTILIZERS PRODUCTION-Fertilizers (Straight Phosphatic Fertilizers) - Red</option>
+                      <option value="2757">FERTILIZERS PRODUCTION-Fertilizers (Urea) - Red</option>
+                      <option value="2763">FIBRE GLASS (FIBRE REINFORCED PLASTIC) PRODUCTION-Fibre glass (containing lead) production and processing (excluding moulding) - Orange</option>
+                      <option value="2762">FIBRE GLASS (FIBRE REINFORCED PLASTIC) PRODUCTION-Fibre glass (without lead) production and processing (excluding moulding) - Orange</option>
+                      <option value="1023">Fibre glass production andprocessing (excluding moulding) - Red</option>
+                      <option value="1024">Fire crackers manufacturing and bulk storage facilities - Red</option>
+                      <option value="1197">Fish feed, poultry feed and cattle feed         - Orange</option>
+                      <option value="2749">FISH FEED, POULTRY FEED AND CATTLE FEED-Fish feed, poultry feed and cattle feed (with boiler) - Orange</option>
+                      <option value="2748">FISH FEED, POULTRY FEED AND CATTLE FEED-Fish feed, poultry feed and cattle feed (without boiler) - Green</option>
+                      <option value="1198">Fish processing and packing (excluding chilling of fishes)                                                                                                                                                                 - Orange</option>
+                      <option value="1026">Flakes  from  rejected PET bottle              - Orange</option>
+                      <option value="1068">Flavoured betel nuts production/ grinding ( completely dry mechanical operations) - White</option>
+                      <option value="2833">Flavoured Betel nuts production/ grinding (completely dry mechanical operations) - White</option>
+                      <option value="1324">Flim Shooting - White</option>
+                      <option value="1069">Flour mills (dry process) - Green</option>
+                      <option value="2743">Flour mills (dry process) - Green</option>
+                      <option value="2845">FLY ASH BRICKS / BLOCK MANUFACTURING-Fly ash bricks/ block manufacturing (with boiler) - Orange</option>
+                      <option value="2844">FLY ASH BRICKS / BLOCK MANUFACTURING-Fly ash bricks/ block manufacturing (without boiler) - Green</option>
+                      <option value="1070">Fly ash bricks/ block manufacturing - White</option>
+                      <option value="2493">Flyash export o r disposal operations - Green</option>
+                      <option value="1027">Flyash export, transport &amp; disposal facilities - Green</option>
+                      <option value="1199">Foam manufacturing                                       - Orange</option>
+                      <option value="2744">Foam manufacturing - Green</option>
+                      <option value="2360">Food and food processing including fruits and vegetable processing - Orange</option>
+                      <option value="2750">FOOD AND FOOD PROCESSING INCLUDING FRUITS AND VEGETABLE PROCESSING-Wastewater generation &lt; 10 KLD (without boiler) - Green</option>
+                      <option value="2751">FOOD AND FOOD PROCESSING INCLUDING FRUITS AND VEGETABLE PROCESSING-Wastewater generation &gt;= 10 KLD - Orange</option>
+                      <option value="1201">Forging of ferrous and non- ferrous metals  ( using oil  and  gas fired furnaces) - Orange</option>
+                      <option value="2470">FORGING OF FERROUS AND NON- FERROUS METALS-Forging of ferrous and nonferrous metals (cold forging, without any heat treatment) - Green</option>
+                      <option value="2471">FORGING OF FERROUS AND NON- FERROUS METALS-Forging of ferrous and nonferrous metals using electricity - Orange</option>
+                      <option value="2472">FORGING OF FERROUS AND NON- FERROUS METALS-Forging of ferrous and nonferrous metals using gaseous fuel - Orange</option>
+                      <option value="2473">FORGING OF FERROUS AND NON- FERROUS METALS-Forging of ferrous and nonferrous metals using liquid fuel - Orange</option>
+                      <option value="2664">Formulation/palletisation of camphor tablets, Naphthalene balls from camphor/ naphthalene powders. - Orange</option>
+                      <option value="1250">Formulation/palletization of camphor tablets,naphthalene balls from camphor/ naphthalene powders - Orange</option>
+                      <option value="1202">Formulation/petletization of camphor tablets,naphthalene balls camphor/ naphthalene powders - Orange</option>
+                      <option value="2672">FOUNDRY OPERATIONS-Cupola furnace - Orange</option>
+                      <option value="2671">FOUNDRY OPERATIONS-Induction furnace/arc furnace - Orange</option>
+                      <option value="2605">Fountain Pen manufacturing by assembling only - White</option>
+                      <option value="1071">Fountain pen manufacturing by assembling only - White</option>
+                      <option value="1344">Gaushalas (Wastewater generation &lt; 100 KLD) - Green</option>
+                      <option value="1333">Gaushalas with overall wastewater generation of 100 KLD or more - Orange</option>
+                      <option value="2433">Gaushalas with overall wastewater generation of 100 KLD or more - Orange</option>
+                      <option value="1318">General Wire Industries like wire drawing, barbed wire, Chain
+                  links, making units without wet process. - White</option>
+                      <option value="1074">Glass , ceramic, earthen potteries, tile and tile manufacturing using electrical kiln or not Involving fossil fuel kiln - Green</option>
+                      <option value="1072">Glass ampules and vials making from glass tubes - White</option>
+                      <option value="2725">Glass and ampules and vials making from Glass tubes - White</option>
+                      <option value="1203">Glass ceramics, earthen potteries and  fired kilns, coating on glasses usingcerium    fluorides    and magnesiumfluoride etc - Orange</option>
+                      <option value="1073">Glass putty and sealant ( by mixing with machine only) - White</option>
+                      <option value="2604">Glass Putty and sealant (by mixing with machine only) - White</option>
+                      <option value="1251">Glass, Ceramic, Earthen Potteries and Tile manufacturing, using oil or gas fired Kiln, Coating on glasses using Cerium Fluoride, Magnesium Fluoride etc - Orange</option>
+                      <option value="1204">Glue from starch (physical mixing) with gas / electrically operated oven /boiler - Green</option>
+                      <option value="2728">Glue from starch (physical mixing) with Gas/ electrically operated oven /boiler. - Green</option>
+                      <option value="2359">Gold / Silver Refining, Melting &amp; Testing Units (using more than 1 litre of sulphuric acid/ nitric acid per month) - Orange</option>
+                      <option value="2426">Gold / Silver Refining, Melting &amp; Testing Units (using more than 1 litre of sulphuric acid/ nitric acid per month) - Orange</option>
+                      <option value="2727">Gold and silver smithy (purification with acid smelting operation and sulphuric acid polishing operation) (using less or equal to 1 litre of sulphuric acid/ nitric acid per month) - Green</option>
+                      <option value="1075">Gold and silver smithy (purification with acid, smelting operating and sulfuric acidpolishing operation) (using less than or equal to 1 litre of Sulphuric Acid / Nitric Acid permonth. - Green</option>
+                      <option value="1354">Gold Assaying &amp; Hallmarking Centres - Orange</option>
+                      <option value="2495">Gold Assaying &amp; Hallmarking centres - Green</option>
+                      <option value="1351">Granite / Stone Cutting and Polishing - Green</option>
+                      <option value="1205">Gravure printing, digital printing on flex, vinyl                                                                                                                                                                             - Orange</option>
+                      <option value="1076">Ground nut decorticating - White</option>
+                      <option value="2724">Ground nut decorticating - White</option>
+                      <option value="2719">Handloom/ carpet weaving ( without dying and bleaching operation) - White</option>
+                      <option value="1077">Handloom/ carpet weaving ( without dying and bleaching operation) - White</option>
+                      <option value="2720">Hazardous waste pre- processing/processing facility including spent acid processing, spent solvent recovery, etc. - Red</option>
+                      <option value="2512">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-11 to 50 bedded HCFs - Green</option>
+                      <option value="2514">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-201 to 500 bedded HCFs - Orange</option>
+                      <option value="2515">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-501 to 1,000 bedded HCFs - Red</option>
+                      <option value="2513">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-51 to 200 bedded HCFs - Orange</option>
+                      <option value="2517">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-HCFs with captive incinerator, irrespective of number of beds - Red</option>
+                      <option value="2516">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-more than 1000 bedded HCFs - Red</option>
+                      <option value="2510">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-Non-bedded HCFs - Green</option>
+                      <option value="2511">HEALTH CARE FACILITIES (HCFS) (AS DEFINED UNDER BIO-MEDICAL WASTE MANAGEMENT RULES, 2016)(Sectors generates bio-medical waste. As per methodology scores assigned to H.)-Up to 10 bedded HCFs - Green</option>
+                      <option value="1028">Health-care Establishment ( as defined in BMW Rules) - Red</option>
+                      <option value="2429">Health-care Establishment (as defined in BMW Rules) having total waste water generation less than 100 KLD - Orange</option>
+                      <option value="1206">Heat treatment using oil fired furnace   ( without cyaniding)                                                                                                                                                         - Orange</option>
+                      <option value="1311">Heat treatment with any of the new technology like ultrasound probe, induction hardening, Ionization beam, gas carburizing etc - Green</option>
+                      <option value="1352">Herbal Products without using solvent - Green</option>
+                      <option value="1031">Hot mix plants                                          - Orange</option>
+                      <option value="2721">HOT MIX PLANTS-Hot mix plants using gaseous as fuel - Orange</option>
+                      <option value="2722">HOT MIX PLANTS-Hot mix plants using oil as fuel - Orange</option>
+                      <option value="1320">Hotels (&lt; 3 star) or hotels having &gt; 20 rooms and less than 100 rooms or having waste water generation &gt; 10 KLD and less than 100 KLD and having a coal/Oil fired Boiler - Orange</option>
+                      <option value="1321">Hotels (up to 20 rooms and without boilers) and having waste water generation &lt; 10 KLD and no hazardous waste generation - Green</option>
+                      <option value="1319">Hotels having overall waste water generation @ 100 KLD and more (or) having rooms 100 and above - Red</option>
+                      <option value="2430">Hotels having overall waste water generation less than 100 KLD and Hotels (&lt; 3 star) or hotels having &gt; 20rooms and less than 100 rooms. - Orange</option>
+                      <option value="2509">HOTELS/BANQUET HALLS HAVING ROOM FACILITY-Hotels (above 3 star) or having 100 &amp; above rooms - Red</option>
+                      <option value="2508">HOTELS/BANQUET HALLS HAVING ROOM FACILITY-Hotels (above 3 star) or having 100 &amp; above rooms (based on cleaner /gaseous fuel) - Orange</option>
+                      <option value="2507">HOTELS/BANQUET HALLS HAVING ROOM FACILITY-Hotels (up to 3 star) or having more than 20 rooms but less than 100 rooms. - Orange</option>
+                      <option value="2506">HOTELS/BANQUET HALLS HAVING ROOM FACILITY-Up to 20 rooms - Green</option>
+                      <option value="2491">Household bio-digesters/gobar-gas (cow-dung) plants based on biodegradable wastes, etc. - White</option>
+                      <option value="2490">HYDEL POWER PLANTS INCLUDING PUMPED STORAGE PROJECTS-Hydel power plants (Capacity &gt; 50 MW) - Red</option>
+                      <option value="2488">HYDEL POWER PLANTS INCLUDING PUMPED STORAGE PROJECTS-Mini Hydel power plants (Capacity = 25 MW) - White</option>
+                      <option value="2489">HYDEL POWER PLANTS INCLUDING PUMPED STORAGE PROJECTS-Mini Hydel power plants (Capacity from more than 25 MVA and up to 50 MW) - Orange</option>
+                      <option value="1208">Ice cream - Orange</option>
+                      <option value="2718">Ice cream manufacturing units - Orange</option>
+                      <option value="1037">Industrial carbon including electrodes and graphite blocks,activated carbon, carbon black - Red</option>
+                      <option value="1317">Industrial estates/ parks/ complexes/ areas, Export Processing Zones (EPZs), Special Economic Zones (SEZs), Biotech parks, Leather complexes - Red</option>
+                      <option value="1298">Industries    engaged   in    recycling / reprocessing/       recovery/reuse    of   Hazardous Waste under schedule  iv of HW ( M, H&amp; TBM) rules, 2008 - Items namely Used Oil - As per specifications prescribed from time  to time. - Orange</option>
+                      <option value="1299">Industries    engaged   in    recycling / reprocessing/       recovery/reuse    of  Hazardous Waste under schedule iv of  HW( M, H&amp; TBM) rules, 2008 - Items namelyWaste  Oil  ---As  per specifications from time to time - Orange</option>
+                      <option value="1293">Industries  engaged in  recycling/ reprocessing/      recovery/reuse of Hazardous Waste under schedule iv HW( M, H&amp; TBM) rules, 2008 - Items namely -Paint and ink Sludge/residues - Orange</option>
+                      <option value="1294">Industries engaged  in recycling/reprocessing/    recovery/ reuse of Hazardous Waste under schedule iv of HW( M, H&amp; TBM) rules, 2008 -  Items  namely  - Brass  Dross,Copper  Dross,Copper Oxide  Mill Scale,Copper Reverts, Cake &amp; Residues, Waste Copper and copper  alloys in dispersible form, Slags   from  copper processing for further  processing or  refining, Insulated Copper Wire Scrap/copper with PVC sheathing including ISRI-code material  namely "Druid" Jelly filled Copper  cables "Zinc  Dross-Hot dip  GalvanizersSLAB, Zinc  Dross-Bottom Dross, Zinc   ash/Skimming  arising   from galvanizing     and     die        casting operations, Zinc     ash/Skimming/ other zinc bearing    wastes   arising         from smelting and refining, Zinc  ash and  residues including zinc alloy   residues in  dispersible from, - Orange</option>
+                      <option value="1300">Industries engaged in recycling / reprocessing/ recovery/reuse of Hazardous Waste underschedule iv of HAY( Nil, Htlz TBM) rules, 2008 - Items namely - Spent catalyst containing nickel, cadmium, Zinc, copper, arsenic, vanadium and cobalt, - Red</option>
+                      <option value="1301">Industries engaged in recycling / reprocessing/ recovery/reuse of Hazardous Waste underschedule iv of HW( M, H&amp; TBM) rules, 2008 - Items namely -Dismantlers RecyclingylantsComponents of waste electricaland electronic assemblescomprising accumulators andother batteries included on listA, mercury-switches, activated glass cuilets from cathode-ray tubes and other activated glass and PCB-capacitors, or any other component contaminated withSchedule 2 constituents (e.g.cadmium, mercury, lead,polychlorinated biphenyl) to an extent that they exhibit hazard characteristics indicated in partC of this Schedule. - Red</option>
+                      <option value="1042">Industries engaged in recycling / reprocessing/ recovery/reuse of Hazardous Waste underschedule iv of HW( M, H&amp; TBM) rules, 2008 - Items namely -Spent cleared metal catalystcontaining copper„Spent cleared metal catalystcontaining zinc„ - Red</option>
+                      <option value="1305">Industries engaged in recycling /reprocessing/ recovery/reuse ofHazardous Waste under schedule iv of HW( M, H&amp; TBM) rules, 2008 -Items namely -Integrated Recycling Plants -Components of waste electrical and electronic assembles comprisingaccumulators and other batteriesincluded on list A, mercury-switches, activated glass cutletsfrom cathode-ray tubes and other activated glass and PCB-capacitors,or any other componentcontaminated with Schedule 2constituents (e,g, cadmium,mercury, lead, polychlorinatedbiphenyl) to an extent that theyexhibit hazard characteristicsindicated in part C of this Schedule. - Red</option>
+                      <option value="1304">Industries engaged in recycling /reprocessing/ recovery/reuse ofHazardous Waste under schedule iv of HW{ M, H&amp; TBM) rules, 2008 -items namely -Lead acid battery plates and otherlead scrap/ashes/residues notcovered under Batteries  (Management and Handling) Rules, 2001. [ * Battery scrap, namely:Lead battery plates covered by ISRI, Code word "Rails" Battery lugscovered by ISR1, Code word "Rakes". Scrap drained/dry while intact, lead batteries covered by ISRI, Code word "rains". - Red</option>
+                      <option value="2458">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Industries engaged in recycling / reprocessing/ recovery/reuse of Hazardous Waste, excluding lead, paint, and ink sludge - Orange</option>
+                      <option value="2460">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Isolated storages (as defined under Manufacture, Storage, and Import of Hazardous Chemicals Rules, 1989 as amended) - Orange</option>
+                      <option value="2461">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Lead Recycling ( Drained Lead Acid Batteries; Lead Scrap Recycling) Rotary Furnace/Mandir Bhatti on Cleaner Fuel - Red</option>
+                      <option value="2462">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Lead Recycling ( Lead Acid Batteries with Acids; Lead Scrap Recycling) Rotary Furnace/ Pit Furnace (Mandir/Canopy Bhatti) - Red</option>
+                      <option value="2459">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Paint and ink sludge / residues recycling - Orange</option>
+                      <option value="2455">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Recycling / reprocessing of waste oil - Orange</option>
+                      <option value="2457">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Refining of used oil by hydro-treating/using solvent extraction - Orange</option>
+                      <option value="2456">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE (Items as per Schedule IV of H&amp;OW( M &amp; TBM) Rules, 2016.)-Refining of used oil by using thin film evaporation/vacuum distillation with clay treatment - Orange</option>
+                      <option value="2467">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE UNDER SCHEDULE IV OF H&amp;OW(M &amp; TBM) RULES, 2016 - ITEMS, NAMELY, SPENT CATALYSTS CONTAINING NICKEL, CADMIUM, ZINC, COPPER, ARSENIC, VANADIUM, AND COBALT, INCLUDING DRY BATTERY (EXCEPT LEAD), AND CLEARED METAL CATALYST.-Hydro &amp; pyro metallurgy - Red</option>
+                      <option value="2466">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE UNDER SCHEDULE IV OF H&amp;OW(M &amp; TBM) RULES, 2016 - ITEMS, NAMELY, SPENT CATALYSTS CONTAINING NICKEL, CADMIUM, ZINC, COPPER, ARSENIC, VANADIUM, AND COBALT, INCLUDING DRY BATTERY (EXCEPT LEAD), AND CLEARED METAL CATALYST.-Hydro &amp; pyro metallurgy (using cleaner/gaseous fuels &amp; without crushing of materials) - Red</option>
+                      <option value="2463">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE UNDER SCHEDULE IV OF H&amp;OW(M &amp; TBM) RULES, 2016 - ITEMS, NAMELY, SPENT CATALYSTS CONTAINING NICKEL, CADMIUM, ZINC, COPPER, ARSENIC, VANADIUM, AND COBALT, INCLUDING DRY BATTERY (EXCEPT LEAD), AND CLEARED METAL CATALYST.-Hydro metallurgy - Orange</option>
+                      <option value="2464">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE UNDER SCHEDULE IV OF H&amp;OW(M &amp; TBM) RULES, 2016 - ITEMS, NAMELY, SPENT CATALYSTS CONTAINING NICKEL, CADMIUM, ZINC, COPPER, ARSENIC, VANADIUM, AND COBALT, INCLUDING DRY BATTERY (EXCEPT LEAD), AND CLEARED METAL CATALYST.-Pyro metallurgy (using cleaner/gaseous fuels) - Orange</option>
+                      <option value="2465">INDUSTRIES ENGAGED IN RECYCLING/REPROCESSING/ RECOVERY/REUSE OF HAZARDOUS WASTE UNDER SCHEDULE IV OF H&amp;OW(M &amp; TBM) RULES, 2016 - ITEMS, NAMELY, SPENT CATALYSTS CONTAINING NICKEL, CADMIUM, ZINC, COPPER, ARSENIC, VANADIUM, AND COBALT, INCLUDING DRY BATTERY (EXCEPT LEAD), AND CLEARED METAL CATALYST.-Pyro metallurgy (using coal/liquid fuels) - Red</option>
+                      <option value="1087">Industry   or      processes   involving   foundry operations                                                                                                                                            - Orange</option>
+                      <option value="2678">INDUSTRY OR PROCESS INVOLVING -Heat treatment using furnace ( without cyaniding) - Green</option>
+                      <option value="2677">INDUSTRY OR PROCESS INVOLVING -Heat treatment with any of the new technology like ultrasound probe, induction hardening, ionization beam, gas carburizing etc - Green</option>
+                      <option value="1122">Industry or process involving metal surface treatment or process such as pickling/ electroplating/paint stripping/ heat treatment using cyanide bath/ phosphating or finishing and anodizing / enamellings/ galvanizing - Red</option>
+                      <option value="2680">INDUSTRY OR PROCESS INVOLVING METAL SURFACE TREATMENT OR PROCESS/HEAT TREATMENT-Industry or process involving metal surface treatment or process such as pickling/ electroplating/paint stripping/ heat treatment using cyanide bath/ phosphating or finishing and anodizing / enamellings/ galvanizing - Red</option>
+                      <option value="2679">INDUSTRY OR PROCESS INVOLVING METAL SURFACE TREATMENT-Plasma electrolytic polishing (electroplating) - Orange</option>
+                      <option value="2828">INORGANIC CHEMICALS-Basic inorganic chemicals and electro chemicals and its derivatives including manufacturing of acid - Red</option>
+                      <option value="2826">INORGANIC CHEMICALS-Chlorates, per-chlorates &amp; peroxides - Red</option>
+                      <option value="2825">INORGANIC CHEMICALS-Chlorine, fluorine, bromine, iodine, and their compounds - Red</option>
+                      <option value="2827">INORGANIC CHEMICALS-Phosphorous and its compounds, including phosphorous rock processing - Red</option>
+                      <option value="2422">Instant Coffee production with waste water generation less than 100 KLD and fuel consumption less than 12 TPD - Orange</option>
+                      <option value="2387">Instant Coffee production with waste water generation more than 100 KLD and fuel consumption more than 12 TPD - Red</option>
+                      <option value="1079">Insulation and other coated papers (excluding paper or pipe manufacturing)  - Green</option>
+                      <option value="2611">Insulation and other coated Papers (excluding paper or pipe manufacturing) - Green</option>
+                      <option value="1123">Iron &amp; Steel (involving processing from ore/ integrated steel plants) and or Sponge Iron units - Red</option>
+                      <option value="2692">IRON &amp; STEEL (PRIMARY PROCESSING FROM ORE, INTEGRATED STEEL PLANTS AND SPONGE IRON UNITS)-Integrated iron and steel plants - Red</option>
+                      <option value="2690">IRON &amp; STEEL (PRIMARY PROCESSING FROM ORE, INTEGRATED STEEL PLANTS AND SPONGE IRON UNITS)-Sponge iron with CPP (Captive Power Plant) - Red</option>
+                      <option value="2689">IRON &amp; STEEL (PRIMARY PROCESSING FROM ORE, INTEGRATED STEEL PLANTS AND SPONGE IRON UNITS)-Sponge iron without CPP - Red</option>
+                      <option value="2688">IRON &amp; STEEL (PRIMARY PROCESSING FROM ORE, INTEGRATED STEEL PLANTS AND SPONGE IRON UNITS)-Stand-alone coke oven gas plants - Red</option>
+                      <option value="2691">IRON &amp; STEEL (PRIMARY PROCESSING FROM ORE, INTEGRATED STEEL PLANTS AND SPONGE IRON UNITS)-Stand-alone sintering/palletisation - Red</option>
+                      <option value="1210">Jute processing without dyeing - Orange</option>
+                      <option value="2715">JUTE PROCESSING-Jute processing (with dyeing / with boiler) - Orange</option>
+                      <option value="2714">JUTE PROCESSING-Jute processing (without dyeing / without boiler) - Green</option>
+                      <option value="2713">JUTE PROCESSING-Manufacturing of products from jute (without dyeing/ without boiler) - White</option>
+                      <option value="1125">Lead acid batterymanufacturing(excluding assembling and charging of lead- acid battery in micro scale)' - Red</option>
+                      <option value="1081">Leather cutting and stitching (more than 10 machine and using motor) - White</option>
+                      <option value="2709">Leather cutting and stitching (more than 10 machine and using motor) - White</option>
+                      <option value="1082">Leather foot wear and leather products (excluding tanning and hide processing except cottage scale) - Green</option>
+                      <option value="2711">Leather foot wear and Leather products (excluding tanning and hide processing) - White</option>
+                      <option value="1126">Lime   manufacturing  (using      lime kiln) - Orange</option>
+                      <option value="2712">Lime manufacturing (using lime kiln) - Orange</option>
+                      <option value="1211">Liquid    floor   cleaner,   black  phenyl, liquid   soap,   glycerol     mono-stearate  manufacturing - Orange</option>
+                      <option value="2803">Liquid floor Cleaner, black phenyl, liquid soap, glycerol mono -stearate manufacturing - Orange</option>
+                      <option value="1083">Lubricating oil, greases or petroleum based products (only blending at nomad temperature) - Green</option>
+                      <option value="2696">Malteries (without fermentation) - Orange</option>
+                      <option value="2388">Manufacture of Copper Rods &amp; Bare and Copper Wires - Red</option>
+                      <option value="1349">Manufacture of Egg Trays - Green</option>
+                      <option value="2367">Manufacture of Herbal Products by chemical extraction / Biotechnological process (Amla Dry Powder, Aloevera Powder, Lecithin Powder, Curcuminiods, etc). - Green</option>
+                      <option value="1342">Manufacture of Herbal Products using solvent extraction - Orange</option>
+                      <option value="2443">Manufacture of Herbal Products using solvent extraction - Orange</option>
+                      <option value="1339">Manufacture of Lithium Ion &amp; Lithium Polymer Cell &amp; Battery - Orange</option>
+                      <option value="2389">Manufacture of Monolithic Microwave Integrated circuits - Red</option>
+                      <option value="2365">Manufacture of oil by Plastic Pyrolysis - Red</option>
+                      <option value="2391">Manufacture of oil by Tyre Pyrolysis - Red</option>
+                      <option value="1340">Manufacture of Rubber Tyres with effluent generation less than 100 KLD and fuel consumption less than 24 TPD - Orange</option>
+                      <option value="1330">Manufacture of Rubber Tyres with effluent generation more than 100 KLD and fuel consumption more than 12 TPD - Red</option>
+                      <option value="1341">Manufacture of tubes from butyl rubber - Orange</option>
+                      <option value="2432">Manufactures of Activated Bleaching Earth - Orange</option>
+                      <option value="2399">Manufactures of Chocolate (Waste water generation &lt; 100 KLD and fuel &lt; 12 TPD) - Red</option>
+                      <option value="2419">Manufactures of Chocolate (Waste water generation &gt; 100 KLD and fuel &gt; 12 TPD) - Orange</option>
+                      <option value="2423">Manufactures of Copper Rods &amp; Bare and Copper Wires - Orange</option>
+                      <option value="2424">Manufactures of Epoxide Resin Powder Coating - Orange</option>
+                      <option value="1357">Manufactures of Jointing Mortar, Tile Adhesive, Plaster - Orange</option>
+                      <option value="2370">Manufactures of Plaster of Paris and Allied Products - Green</option>
+                      <option value="2421">Manufactures of PVC Leather Cloth - Orange</option>
+                      <option value="1215">Manufacturing    of  tooth  powder, toothpaste, talcum powder and other cosmetic items - Orange</option>
+                      <option value="2414">Manufacturing of Aluminium Foils - Orange</option>
+                      <option value="2415">Manufacturing of Aluminium Foils - Orange</option>
+                      <option value="2666">Manufacturing of aluminium utensils from aluminium circles pressing/ Brass and bell Metal utensils manufacturing from circles (dry mechanical operation only) - Green</option>
+                      <option value="2847">MANUFACTURING OF AUTOCLAVED AERATED CONCRETE (AAC) BRICKS/BLOCKS-AAC bricks/blocks manufacturing using biomass as fuel - Orange</option>
+                      <option value="2849">MANUFACTURING OF AUTOCLAVED AERATED CONCRETE (AAC) BRICKS/BLOCKS-AAC bricks/blocks manufacturing using coal as fuel (12 TPD and above) - Red</option>
+                      <option value="2848">MANUFACTURING OF AUTOCLAVED AERATED CONCRETE (AAC) BRICKS/BLOCKS-AAC bricks/blocks manufacturing using coal as fuel (less than 12 TPD) - Orange</option>
+                      <option value="2846">MANUFACTURING OF AUTOCLAVED AERATED CONCRETE (AAC) BRICKS/BLOCKS-AAC bricks/blocks manufacturing using gas as fuel - Orange</option>
+                      <option value="2857">Manufacturing of Automobiles (integrated facilities) - Red</option>
+                      <option value="2613">Manufacturing of bi-axially oriented Polypropylene (PP) film along with metalizing operations - Green</option>
+                      <option value="2798">Manufacturing of Candy - Green</option>
+                      <option value="2795">Manufacturing of Ceramic Colour by mixing &amp; blending only (not using boiler and wastewater recycling process) - Green</option>
+                      <option value="2768">Manufacturing of coated Electrode - Green</option>
+                      <option value="1084">Manufacturing of coir items from coconut husks - White</option>
+                      <option value="2811">MANUFACTURING OF COIR/COIR PITH AND COIR PRODUCTS-Coir bleaching and dyeing/printing units - Orange</option>
+                      <option value="2809">MANUFACTURING OF COIR/COIR PITH AND COIR PRODUCTS-Coir fibre/pith processing and/or Manufacturing of coir products from coir (only dry process) - White</option>
+                      <option value="2810">MANUFACTURING OF COIR/COIR PITH AND COIR PRODUCTS-Coir fibre/pith processing units generating effluent - Green</option>
+                      <option value="2812">Manufacturing of Compact disc Computer (CD/DVD) / cassette manufacturing / reel manufacturing - Green</option>
+                      <option value="2769">Manufacturing of Explosives, detonators, fuses, etc. - Red</option>
+                      <option value="1127">Manufacturing of explosives,detonators, fuses includingmanagement and handlingactivities - Red</option>
+                      <option value="2761">Manufacturing of Firecrackers including improved crackers/green crackers, etc. - Orange</option>
+                      <option value="1128">Manufacturing of glass                             - Orange</option>
+                      <option value="2737">MANUFACTURING OF GLASS (INCLUDING PRINTING OR ETCHING OF GLASS SHEET USING HYDROFLUORIC ACID)-Manufacturing of glass (gas fired) - Orange</option>
+                      <option value="2738">MANUFACTURING OF GLASS (INCLUDING PRINTING OR ETCHING OF GLASS SHEET USING HYDROFLUORIC ACID)-Manufacturing of glass (Oil/coal fired) - Orange</option>
+                      <option value="2739">MANUFACTURING OF GLUE AND GELATIN-Manufacturing of glue and gelatin by using biomass/cleaner fuel - Orange</option>
+                      <option value="2740">MANUFACTURING OF GLUE AND GELATIN-Manufacturing of glue and gelatin using coal/liquid fuel - Red</option>
+                      <option value="1129">Manufacturing of glue andgelatin - Red</option>
+                      <option value="2371">Manufacturing of Graphite based lubricants - Green</option>
+                      <option value="2829">MANUFACTURING OF INDUSTRIAL CARBON INCLUDING ELECTRODES AND GRAPHITE BLOCKS, ACTIVATED CARBON, CARBON BLACK-Activated carbon manufacturing (with steam activation) - Orange</option>
+                      <option value="2831">MANUFACTURING OF INDUSTRIAL CARBON INCLUDING ELECTRODES AND GRAPHITE BLOCKS, ACTIVATED CARBON, CARBON BLACK-Carbon black manufacturing - Red</option>
+                      <option value="2830">MANUFACTURING OF INDUSTRIAL CARBON INCLUDING ELECTRODES AND GRAPHITE BLOCKS, ACTIVATED CARBON, CARBON BLACK-Industrial carbon including electrodes &amp; graphite blocks and calcined pet coke - Red</option>
+                      <option value="2571">Manufacturing of Iodized Salt from Crude / Raw Salt - Orange</option>
+                      <option value="1213">Manufacturing of iodized salt fromcrude/ raw salt - Orange</option>
+                      <option value="1130">Manufacturing of lubricating oils ,grease and petroleum based products - Red</option>
+                      <option value="2628">MANUFACTURING OF LUBRICATING OILS, GREASE AND PETROLEUM-BASED PRODUCTS-Manufacturing of lubricating oils, grease, and petroleumbased products (only blending) - Green</option>
+                      <option value="2629">Manufacturing of lubricating oils, grease, and petroleumbased products - Orange</option>
+                      <option value="2665">Manufacturing of Metal caps containers etc - White</option>
+                      <option value="1085">Manufacturing of metal caps containers etc - White</option>
+                      <option value="1212">Manufacturing of mirror from sheet glass                                                                                                                                                                          - Orange</option>
+                      <option value="2698">Manufacturing of Mirror from sheet glass - Orange</option>
+                      <option value="2469">MANUFACTURING OF MODULAR WOODEN FURNITURE-Modular wooden furniture from particle board, MDF, swan timber etc, Ceiling tiles/ partition board from saw dust, wood chips etc., and other agricultural waste using synthetic adhesive resin, wooden box making (With boiler) - Orange</option>
+                      <option value="2468">MANUFACTURING OF MODULAR WOODEN FURNITURE-Modular wooden furniture from particle board, MDF, swan timber etc, Ceiling tiles/ partition board from saw dust, wood chips etc., and other agricultural waste using synthetic adhesive resin, wooden box making (Without boiler) - Green</option>
+                      <option value="2695">Manufacturing of Mosquito repellent &amp; coil - Orange</option>
+                      <option value="1214">Manufacturing of mosquito repellent coil                                                                                                                                                                                 - Orange</option>
+                      <option value="2842">MANUFACTURING OF NON-ALCOHOLIC BEVERAGES-Wastewater generation &lt; 100 KLD - Orange</option>
+                      <option value="2843">MANUFACTURING OF NON-ALCOHOLIC BEVERAGES-Wastewater generation = 100 KLD - Red</option>
+                      <option value="1086">Manufacturing of optical lenses (using electrical furnace) - Green</option>
+                      <option value="2710">Manufacturing of optical Lenses (using electrical furnace) - Green</option>
+                      <option value="2642">MANUFACTURING OF PAINTS, VARNISHES (The process may cause considerable emissions of volatile organic compounds (VOC).)-Manufacturing of paint and varnishes (only blending and mixing) - Orange</option>
+                      <option value="2643">MANUFACTURING OF PAINTS, VARNISHES (The process may cause considerable emissions of volatile organic compounds (VOC).)-Manufacturing of powder coatings - Red</option>
+                      <option value="2645">MANUFACTURING OF PAINTS, VARNISHES (The process may cause considerable emissions of volatile organic compounds (VOC).)-Manufacturing of solventbased paints/varnish - Red</option>
+                      <option value="2644">MANUFACTURING OF PAINTS, VARNISHES (The process may cause considerable emissions of volatile organic compounds (VOC).)-Manufacturing of waterbased paints - Red</option>
+                      <option value="1131">Manufacturing of paintsvarnishes, pigments andintermediate (excludingblending/ mixing) - Red</option>
+                      <option value="2603">Manufacturing of Paper Pins, U-clips, etc. - White</option>
+                      <option value="1088">Manufacturing of pasted veneers using gas fired boiler or thermic fluid heater and by sun drying - Green</option>
+                      <option value="2587">Manufacturing of plastic or cotton Rope - White</option>
+                      <option value="2796">Manufacturing of precast Cement products (without using asbestos/ boiler / steam curing) like pipe ,pillar, jafri, well ring, block/tiles etc.(should be done in closed covered shed to control fugitive emissions) - Green</option>
+                      <option value="2716">Manufacturing of scientific and mathematical Instrument (assembling only) - White</option>
+                      <option value="1089">Manufacturing of shoe brush and wire brush - White</option>
+                      <option value="2832">Manufacturing of shoe Brush and wire Brush - White</option>
+                      <option value="1090">Manufacturing of Silica Gel - Orange</option>
+                      <option value="2572">Manufacturing of Silica gel - Orange</option>
+                      <option value="2561">Manufacturing of Solar module/ non-conventional energy apparatus - White</option>
+                      <option value="2570">Manufacturing of Starch / Sago / Sorbitol - Orange</option>
+                      <option value="1132">Manufacturing of Starch/Sago                - Orange</option>
+                      <option value="2567">MANUFACTURING OF SURGICAL AND MEDICAL PRODUCTS-Manufacturing of Surgical and medical products - Orange</option>
+                      <option value="2566">MANUFACTURING OF SURGICAL AND MEDICAL PRODUCTS-Surgical and medical products assembled only (with effluent-generating processes) - Green</option>
+                      <option value="2565">MANUFACTURING OF SURGICAL AND MEDICAL PRODUCTS-Surgical and medical products assembled only (without effluent-generating processes) - White</option>
+                      <option value="2552">Manufacturing of Teflonbased products - Orange</option>
+                      <option value="2550">MANUFACTURING OF TOBACCO PRODUCTS INCLUDING CIGARETTES AN D TOBACCO PROCESSES-Manufacturing of tobacco products including cigarettes and tobacco processes (with boiler) - Orange</option>
+                      <option value="2549">MANUFACTURING OF TOBACCO PRODUCTS INCLUDING CIGARETTES AN D TOBACCO PROCESSES-Manufacturing of tobacco products including cigarettes and tobacco processes (without boiler) - Green</option>
+                      <option value="2555">MANUFACTURING OF TOOTH POWDER, TOOTHPASTE, TALCUM POWDER AND OTHER COSMETIC ITEMS-Manufacturing of tooth powder, talcum powder - Green</option>
+                      <option value="2556">MANUFACTURING OF TOOTH POWDER, TOOTHPASTE, TALCUM POWDER AND OTHER COSMETIC ITEMS-Manufacturing of toothpaste and other cosmetic items - Orange</option>
+                      <option value="1216">Mechanized  laundry  using oil firedboiler - Orange</option>
+                      <option value="1091">Medical oxygen - White</option>
+                      <option value="2723">Medical Oxygen - White</option>
+                      <option value="1348">Metal Injection Moulding using Electrical heater - Green</option>
+                      <option value="1337">Metal Injection Moulding with fuel burning more than 12 TPD - Orange</option>
+                      <option value="2438">Metal Injection Moulding with fuel burning more than 12 TPD. - Orange</option>
+                      <option value="2705">MILK PROCESSES AND DAIRY PRODUCTS-Dairy and dairy products (Small scale units), using coal/biomass as fuel (Wastewater generation &lt; 100 KLD) - Orange</option>
+                      <option value="2706">MILK PROCESSES AND DAIRY PRODUCTS-Dairy and dairy products (Small scale units), using coal/biomass as fuel (Wastewater generation = 100 KLD) - Red</option>
+                      <option value="2704">MILK PROCESSES AND DAIRY PRODUCTS-Dairy and dairy products, (Small scale units), using PNG as fuel - Orange</option>
+                      <option value="2707">MILK PROCESSES AND DAIRY PRODUCTS-Milk processes and dairy products (integrated project) - Red</option>
+                      <option value="1133">Milk processes and dairyproducts(integrated project) - Red</option>
+                      <option value="2697">Mineral processing, industries involving ore sintering, pelletisating, grinding &amp; pulverization - Orange</option>
+                      <option value="1092">Mineralized water - Green</option>
+                      <option value="2699">MINING AND ORE BENEFICIATION-Grinding, processing, and screening of minor minerals - Orange</option>
+                      <option value="2701">MINING AND ORE BENEFICIATION-Mining of major minerals and ore beneficiation - Red</option>
+                      <option value="2700">MINING AND ORE BENEFICIATION-Mining of minor minerals (except Sand/riverbed material mining) - Orange</option>
+                      <option value="2703">MINING AND ORE BENEFICIATION-Open-cast coal mining - Red</option>
+                      <option value="2702">MINING AND ORE BENEFICIATION-Underground coal mining - Red</option>
+                      <option value="2446">Miscellaneous (RED} - Red</option>
+                      <option value="2418">Mixing of Chemicals - Orange</option>
+                      <option value="2708">Mobile towers using genset(s) - Green</option>
+                      <option value="1217">Modular    wooden    furniture  from particle board, MDF&lt; swan timber etc, Ceiling tiles/ partition board from saw dust,  wood  chips etc.,  and  other   agricultural     waste   using synthetic adhesive resin, wooden box making ( With boiler) - Orange</option>
+                      <option value="2372">Modular wooden furniture from particle board, MDF &lt; swan timber etc, Ceiling tiles/ partition board from sawdust, wood chips etc., and other agricultural waste using synthetic adhesive resin, wooden box making (Without boiler) - Green</option>
+                      <option value="1323">Multiplex Screening - White</option>
+                      <option value="2361">Municipal Solid Waste (MSW) processing facility / sanitary landfill - Red</option>
+                      <option value="2412">Municipal Solid Waste (MSW) processing facility / sanitary landfill - Red</option>
+                      <option value="2485">MUNICIPAL SOLID WASTE MANAGEMENT FACILITY-Bio-mining of legacy waste projects - Red</option>
+                      <option value="2484">MUNICIPAL SOLID WASTE MANAGEMENT FACILITY-Municipal Solid Waste Biomethanation plant (Quantity of MSW &gt;= 5 TPD) - Red</option>
+                      <option value="2483">MUNICIPAL SOLID WASTE MANAGEMENT FACILITY-Municipal Solid Waste Composting Facility (Quantity of MSW &gt;= 5 TPD) - Orange</option>
+                      <option value="2487">MUNICIPAL SOLID WASTE MANAGEMENT FACILITY-Municipal Solid Waste Management Facility (Sanitary landfill/ Integrated Sanitary landfill with material recycling facility/ refused derived fuel, etc.) - Red</option>
+                      <option value="2482">MUNICIPAL SOLID WASTE MANAGEMENT FACILITY-Municipal Solid Waste Material Recovery Facility (Quantity of MSW &gt;=5 TPD) - Orange</option>
+                      <option value="2486">MUNICIPAL SOLID WASTE MANAGEMENT FACILITY-Waste to energy power plants - Red</option>
+                      <option value="1295">New highway construction project         - Orange</option>
+                      <option value="1136">Non-alcoholic              beverages(soft drink)  &amp;  bottling  of  alcohol/ non alcoholic products                                                                                                                                                    - Orange</option>
+                      <option value="2396">Non-alcoholic beverages (soft drink) &amp; bottling of alcohol/nonalcoholic products having waste water generation 100 KLD and above. - Red</option>
+                      <option value="1137">Nuclear power plant - Red</option>
+                      <option value="1138">Oil &amp;  Gas  extraction including  CBM (offshore  &amp; onshore extraction through drilling wells) - Red</option>
+                      <option value="2660">Oil and gas extraction (offshore &amp; onshore extraction through drilling wells), Coal Bed Methane (CBM) drilling and shale gas, including group gathering stations (GGS), etc. - Red</option>
+                      <option value="2492">Oil and gas transportation pipeline (excluding pipeline covered under definition of isolated storage of hazardous chemicals, as per Manufacture, Storage, and Import of Hazardous Chemicals Rules, 1989) - Green</option>
+                      <option value="1093">Oil mill ghani &amp; extraction ( no hydrogenation / refining) - Green</option>
+                      <option value="1140">Oil Refinery (mineral Oil or Petro Refineries) - Red</option>
+                      <option value="1094">Organic and inorganic nutrients ( by physical mixing) - White</option>
+                      <option value="2663">Organic and inorganic Nutrients by physical mixing (without boiler and without any reactor) - White</option>
+                      <option value="2661">ORGANIC CHEMICALS INCLUDING HALOGENATED HYDROCARBONS-Organic chemicals including halogenated hydrocarbons (using cleaner fuel) - Red</option>
+                      <option value="2662">ORGANIC CHEMICALS INCLUDING HALOGENATED HYDROCARBONS-Organic chemicals including halogenated hydrocarbons (using solid/liquid fuel) - Red</option>
+                      <option value="1141">Organic Chemicalsmanufacturing - Red</option>
+                      <option value="1095">Organic manure (manual mixing) - White</option>
+                      <option value="2694">Organic Manure (physical mixing) - White</option>
+                      <option value="2610">Packaging materials manufacturing from nonasbestos fibre, vegetable fibre yarn - Green</option>
+                      <option value="1218">Packing materials manufacturing from non asbestos fibre vegetable fibre yarn - Green</option>
+                      <option value="1309">Packing of powdered milk - White</option>
+                      <option value="2693">Packing of powdered Milk - White</option>
+                      <option value="1097">Packing of powdered mill - White</option>
+                      <option value="1219">Paint blending-and mixing (Ball mill) - Orange</option>
+                      <option value="1096">Paints and varnishes (mixing andblending) - Orange</option>
+                      <option value="1098">Paper pins and u clips - White</option>
+                      <option value="1142">Parboiled Rice Mills - Orange</option>
+                      <option value="2398">Parboiled Rice Mills having waste water generation &gt; 100 KLD and fuel consumption &gt; 12 TPD. - Red</option>
+                      <option value="2362">Parboiled Rice Mills having waste water generation &gt; 100 KLD and fuel consumption &gt; 12 TPD. - Red</option>
+                      <option value="2636">PESTICIDE INDUSTRIES-Pesticide formulation industries (having both liquid and dry formulation or dry formulation only) having boiler / thermopack - Red</option>
+                      <option value="2637">PESTICIDE INDUSTRIES-Pesticide formulation industries (having both liquid and dry formulation or dry formulation only) without having boiler / thermopack - Red</option>
+                      <option value="2639">PESTICIDE INDUSTRIES-Pesticide formulation industries (Liquid formulation only) having boiler/thermopack - Red</option>
+                      <option value="2638">PESTICIDE INDUSTRIES-Pesticide formulation industries (Liquid formulation only) without having boiler/thermopack - Orange</option>
+                      <option value="2640">PESTICIDE INDUSTRIES-Pesticide technical (inorganic chemicals based like Zinc Phosphide and Aluminium Phosphide) - Red</option>
+                      <option value="2641">PESTICIDE INDUSTRIES-Pesticide technical (organic chemicals based) - Red</option>
+                      <option value="1143">Pesticides (technical} (excludingformulation) - Red</option>
+                      <option value="1144">Petrochemicals (Manufacture of and not merely use of as raw material) - Red</option>
+                      <option value="1307">Petrochemicals Manufacturing (including processing ofEmulsions of oil and water ) - Red</option>
+                      <option value="2632">PETROCHEMICALS-Petrochemicals (Gas cracker) - Red</option>
+                      <option value="2633">PETROCHEMICALS-Petrochemicals (Naphtha cracker.) - Red</option>
+                      <option value="2630">PETROCHEMICALS-Petrochemicals (without cracker and using cleaner/gaseous fuel) - Red</option>
+                      <option value="2631">PETROCHEMICALS-Petrochemicals (without cracker) - Red</option>
+                      <option value="2634">Petroleum oil refineries - Red</option>
+                      <option value="1220">Pharmaceutical Formulation and for R &amp; D purpose (for sustained release/extended release of drugs only and not for commercial purpose)  - Orange</option>
+                      <option value="2620">PHARMACEUTICAL INDUSTRY-Ayurvedic or Unani medicines manufacturing - Orange</option>
+                      <option value="2618">PHARMACEUTICAL INDUSTRY-Ayurvedic or unani medicines manufacturing (Without boiler ) - Green</option>
+                      <option value="2619">PHARMACEUTICAL INDUSTRY-Ayurvedic or unani medicines manufacturing using cleaner fuel - Orange</option>
+                      <option value="2621">PHARMACEUTICAL INDUSTRY-Pharmaceutical R&amp;D facilities - Orange</option>
+                      <option value="2625">PHARMACEUTICAL INDUSTRY-Pharmaceuticals (Formulation) - Orange</option>
+                      <option value="2624">PHARMACEUTICAL INDUSTRY-Pharmaceuticals (Formulation) using cleaner/gaseous fuel - Orange</option>
+                      <option value="2627">PHARMACEUTICAL INDUSTRY-Pharmaceuticals manufacturing - Red</option>
+                      <option value="2626">PHARMACEUTICAL INDUSTRY-Pharmaceuticals manufacturing using cleaner/gaseous fuel - Red</option>
+                      <option value="2623">PHARMACEUTICAL INDUSTRY-Vaccine manufacturing - Orange</option>
+                      <option value="2622">PHARMACEUTICAL INDUSTRY-Vaccine manufacturing using cleaner/gaseous fuel - Orange</option>
+                      <option value="1145">Pharmaceuticals - Red</option>
+                      <option value="1099">Phenyl/toilet cleaner formulation and bottling - Green</option>
+                      <option value="2802">Phenyl/toilet Cleaner formulation and bottling - Green</option>
+                      <option value="1147">Phosphate rock processing plant. - Red</option>
+                      <option value="1148">Phosphorous and its compounds - Red</option>
+                      <option value="2635">Photographic film and its chemicals - Orange</option>
+                      <option value="1149">Photographic film and itschemicals - Red</option>
+                      <option value="1221">Ply-board  manufacturing (includingVeneer and laminate) with oil firedboiler/ thermlc   fluid    heater(withoutresin plant) - Orange</option>
+                      <option value="2615">Plywood/board manufacturing ( including Veneer and laminate) with biomass fired boiler / thermic fluid heater (without resin plant) - Orange</option>
+                      <option value="2609">Polythene and plastic processed products manufacturing (virgin/compostable plastic) - Green</option>
+                      <option value="2498">PORTS AND HARBOURS-Ports and harbours (only containers handling)/ Captive jetties - Orange</option>
+                      <option value="2499">PORTS AND HARBOURS-Ports and harbours, jetties and dredging operations - Red</option>
+                      <option value="1222">Potable alcohol ( IMFL) by blending,bottling of alcohol products - Orange</option>
+                      <option value="1312">Power generation plant [exceptWind and Solar renewablepower plants of all capacities and Mini Hyde! power plant of capacity &lt;25MW[ - White</option>
+                      <option value="2655">POWER GENERATION PLANTS-Biomass-based power plants - Red</option>
+                      <option value="2652">POWER GENERATION PLANTS-Gas-based power plants - Orange</option>
+                      <option value="2654">POWER GENERATION PLANTS-Nuclear energy-based power plants (&gt; 220 MW) - Red</option>
+                      <option value="2653">POWER GENERATION PLANTS-Nuclear energy-based power plants (up to 220 MW) - Orange</option>
+                      <option value="2657">POWER GENERATION PLANTS-Power plants based on coal - Red</option>
+                      <option value="2656">POWER GENERATION PLANTS-Power plants based on liquid fuels - Red</option>
+                      <option value="2534">Power looms (without dye and bleaching) - Green</option>
+                      <option value="1103">Power looms (without dye and bleaching) - Green</option>
+                      <option value="2384">Printed circuit Boards - Red</option>
+                      <option value="1224">Printing ink manufacturing - Orange</option>
+                      <option value="2717">Printing Ink Manufacturing - Orange</option>
+                      <option value="1225">Printing or etching of glass sheet usinghydrofluoric acid - Orange</option>
+                      <option value="1104">Printing press                                              - Orange</option>
+                      <option value="2614">Printing press (newspaper, books, magazines, etc./ Gravure printing - Orange</option>
+                      <option value="1152">Processes involving chlorinatedhydrocarbons - Red</option>
+                      <option value="1226">Producer gas plant using conventional   up drift coal gasification (  linked to  rolling mills glass and ceramic industry  refectories for dedicated fuel supply) - Orange</option>
+                      <option value="2736">Producer Gas plant using conventional coal Gasification - Orange</option>
+                      <option value="1105">Puffed rice (muri) (using gas or electrical heating system) - Green</option>
+                      <option value="2607">Puffed rice (muri) (using gas) - Green</option>
+                      <option value="1308">Pulp &amp; Paper ( Large-Agro + wood) , Small Pulp &amp;Paper ( agro based-wheatstraw/rice husk) - Red</option>
+                      <option value="1306">Pulp &amp; Paper ( waste paper based units with bleaching process tomanufacture writing &amp; printingpaper) - Red</option>
+                      <option value="1302">Pulp &amp; Paper ( waste paper based without bleaching process tomanufacture Kraft paper) - Red</option>
+                      <option value="2649">PULP &amp; PAPER (AGRO &amp; WOOD)-Bleached grades of chemical pulp, paper, and paperboard having Totally Chlorine Free (TCF) bleaching - Red</option>
+                      <option value="2651">PULP &amp; PAPER (AGRO &amp; WOOD)-Manufacturing of bleached chemical pulp, papers, and paperboards - Red</option>
+                      <option value="2650">PULP &amp; PAPER (AGRO &amp; WOOD)-Unbleached or Totally Chlorine Free (TCF) bleaching for manufacturing of chemical pulp, papers, and paperboards - Red</option>
+                      <option value="2648">PULP AND PAPER (RECYCLED FIBRE/WASTE PAPER BASED)-Pulp &amp; Paper (With bleaching) - Red</option>
+                      <option value="2647">PULP AND PAPER (RECYCLED FIBRE/WASTE PAPER BASED)-Pulp &amp; Paper (Without bleaching, capacity = 15 TPD) - Red</option>
+                      <option value="2646">PULP AND PAPER (RECYCLED FIBRE/WASTE PAPER BASED)-Pulp &amp; Paper (Without bleaching; plant capacity - Orange</option>
+                      <option value="2612">Pulse/Dal Mills - Green</option>
+                      <option value="2529">Pulverization of bamboo and scrap Wood - Green</option>
+                      <option value="1227">Pulverization of bamboo and scrap wood  - Green</option>
+                      <option value="2527">Purification of Water and packaging (mineralized/nonmineralized water) - Green</option>
+                      <option value="2444">Railway Bogie Manufacturing with painting activity but without any metal surface treatment or process such as pickling / electroplating / paint stripping / heat treatment using cyanide bath / phosphating or finishing and anodizing / enamellings / gal - Orange</option>
+                      <option value="1343">Railway Bogie Manufacturing with painting activity but without any metal surface treatment or process such as pickling / electroplating / paint stripping / heat treatment using cyanide bath / phosphating or finishing and anodizing / enamellings / galvanizing - Orange</option>
+                      <option value="2504">RAILWAY LOCOMOTIVE WORK SHOP/ INTEGRATED ROAD TRANSPORT WORKSHOP/ AUTHORIZED SERVICE CENTERS-Railway locomotive work shop/ Integrated road transport workshop/ Authorized service centers (wastewater generation - Orange</option>
+                      <option value="2505">RAILWAY LOCOMOTIVE WORK SHOP/ INTEGRATED ROAD TRANSPORT WORKSHOP/ AUTHORIZED SERVICE CENTERS-Railway locomotive work shop/ Integrated road transport workshop/ Authorized service centers (wastewater generation = 10 KLD) - Red</option>
+                      <option value="2431">Railway locomotive workshop/Integrated road transport Workshop / Authorized service centers having waste water generation less than 100 KLD. - Orange</option>
+                      <option value="1153">Railway locomotive workshop/Integrated road transportworkshop/Authoried servicecenters - Red</option>
+                      <option value="2501">RAILWAY SIDINGS(Fugitive emissions due to loading, unloading, storage and transportation of the minerals.)-Railway sidings / Mineral stock yard - Green</option>
+                      <option value="2500">RAILWAY SIDINGS(Fugitive emissions due to loading, unloading, storage and transportation of the minerals.)-Railway sidings only for defence purpose - White</option>
+                      <option value="2502">RAILWAY STATIONS-Railway Stations (Wastewater Generation = 100 KLD, but &lt; 5 MLD) - Green</option>
+                      <option value="2503">RAILWAY STATIONS-Railway Stations (Wastewater Generation = 5 MLD) - Orange</option>
+                      <option value="2790">Ready mix Cement Concrete - Green</option>
+                      <option value="1329">Recovery of Organics from Mother Liquors including Piperazine - Red</option>
+                      <option value="2581">RECYCLING OF PLASTIC WASTE-Manufacturing of flakes/staple fibre/strip from the recycling of PET bottles - Orange</option>
+                      <option value="2580">RECYCLING OF PLASTIC WASTE-Plastic waste processing (manufacturing of flakes/granules) - Orange</option>
+                      <option value="2386">Refilling of Hazardous Industrial gases - Red</option>
+                      <option value="2368">Refilling of Non-Hazardous Industrial gases - Green</option>
+                      <option value="2598">REFRACTORIES-Refractories based on cleaner fuels - Orange</option>
+                      <option value="2600">REFRACTORIES-Refractories based on coal/liquid fuel (fuel consumption: 12 TPD and above) - Red</option>
+                      <option value="2599">REFRACTORIES-Refractories based on coal/liquid fuel (fuel consumption: less than 12 TPD) - Orange</option>
+                      <option value="1228">Repairing of electric motors and generators ( dry mechanical process) - White</option>
+                      <option value="2588">Repairing of electric motors and generators (dry mechanical process) - White</option>
+                      <option value="1154">Reprocessing of used oils and waste oils - Red</option>
+                      <option value="1107">Reprocessing of waste cotton - Green</option>
+                      <option value="1229">Reprocessing of waste plastic Including PVC - Orange</option>
+                      <option value="2533">REPROCESSING OF WASTE TEXTILE FABRIC-Integrated facility for reprocessing of waste textile fabric (including washing, bleaching, dyeing etc.) - Red</option>
+                      <option value="2532">REPROCESSING OF WASTE TEXTILE FABRIC-Reprocessing of waste textile fabric (dry process) - Green</option>
+                      <option value="1230">Rice mill (Rice hullers only) - Green</option>
+                      <option value="2590">RICE MILLS-Parboiled rice mill (with soaking and steam/drier) - Orange</option>
+                      <option value="2589">RICE MILLS-Raw rice mill (Without soaking and steam/drier)/ hullers) - Green</option>
+                      <option value="1231">Rolling mill ( gas fired) and cold rolling mill  - Green</option>
+                      <option value="1296">Rolling mill (oil or coal fired) and cold         rolling mill                                                                                                                                                                              - Orange</option>
+                      <option value="2673">ROLLING MILLS-Cold rolling mill (without heat treatment) - White</option>
+                      <option value="2676">ROLLING MILLS-Rolling and pickling - Red</option>
+                      <option value="2674">ROLLING MILLS-Rolling mills (gas fired) - Green</option>
+                      <option value="2675">ROLLING MILLS-Rolling mills (oil and coal fired) - Orange</option>
+                      <option value="1108">Rope (plastic and cotton) - White</option>
+                      <option value="1109">Rubber goods industry (with gas operated baby boiler) - Green</option>
+                      <option value="2594">RUBBER PRODUCTS MANUFACTURING-Rubber goods industry (with gas-based boiler) - Green</option>
+                      <option value="2595">RUBBER PRODUCTS MANUFACTURING-Rubber goods industry (with solid fuel/oil-based boiler) - Orange</option>
+                      <option value="2597">RUBBER PRODUCTS MANUFACTURING-Tyre and tube manufacturing - Orange</option>
+                      <option value="2596">RUBBER PRODUCTS MANUFACTURING-Tyres and tubes vulcanization/ hot retreading - Orange</option>
+                      <option value="2452">SAND / RIVERBED MATERIAL MINING FROM RIVERBED AND ITS FLOODPLAINS (excluding manual excavation) ( i. Sand / riverbed material mining from riverbed and its floodplains may cause ecological disturbances, erosion of riverbed, change in hydro-geological conditions &amp; river ecosystem, etc. ii. Cluster mining means that the distance of mining lease area is less than 500 m from periphery of another lease area. iii. This categorization is made considering the ecological damages and not based on pollution potential/index. iv. Cluster mining as defined in 'Enforcement &amp; Monitoring Guidelines for Sand Mining, 2020', issued by MoEF&amp;CC.)-Mining lease area more than 5 hectares or Mining lease area up to 5 hectares which is part of cluster mining - Red</option>
+                      <option value="2451">SAND / RIVERBED MATERIAL MINING FROM RIVERBED AND ITS FLOODPLAINS (excluding manual excavation) ( i. Sand / riverbed material mining from riverbed and its floodplains may cause ecological disturbances, erosion of riverbed, change in hydro-geological conditions &amp; river ecosystem, etc. ii. Cluster mining means that the distance of mining lease area is less than 500 m from periphery of another lease area. iii. This categorization is made considering the ecological damages and not based on pollution potential/index. iv. Cluster mining as defined in 'Enforcement &amp; Monitoring Guidelines for Sand Mining, 2020', issued by MoEF&amp;CC.)-Standalone mining lease area up to five hectares in areas (not a part of any cluster mining) - Orange</option>
+                      <option value="2537">SAREE/FABRIC PRINTING BY SCREEN / WOODEN BLOCK /HAND BLOCK-Hand block printing without effluent generation - Green</option>
+                      <option value="2538">SAREE/FABRIC PRINTING BY SCREEN / WOODEN BLOCK /HAND BLOCK-Saree/fabric printing by screen / wooden block/hand block - Orange</option>
+                      <option value="2564">Saw mills - Green</option>
+                      <option value="1232">Saw mills - Green</option>
+                      <option value="1110">Scientific and mathematical instrument manufacturing - White</option>
+                      <option value="2576">SCRAPING FACILITIES FOR RECYCLING END-OF-LIFE VEHICLES, WAGONS, AND COACHES-Collection Centers (Without depollution, dismantling and shredding) - White</option>
+                      <option value="2579">SCRAPING FACILITIES FOR RECYCLING END-OF-LIFE VEHICLES, WAGONS, AND COACHES-Collection, Depollution and Dismantling Centers (Without shredding) - Orange</option>
+                      <option value="2578">SCRAPING FACILITIES FOR RECYCLING END-OF-LIFE VEHICLES, WAGONS, AND COACHES-Collection, Depollution, Dismantling and shredding Centers - Orange</option>
+                      <option value="2577">SCRAPING FACILITIES FOR RECYCLING END-OF-LIFE VEHICLES, WAGONS, AND COACHES-Common Shredders (Standalone) - Green</option>
+                      <option value="2366">Scrapping Centres (For End of Life of Vehicles and other scraps such as Plant and Machineries, Structural material, railway coaches and wagons etc) (a: Collection, De-pollution, Dismantling Centres and shredding centres / b: Collection, De-pollution - Orange</option>
+                      <option value="1233">Seasoning of wood in steam heated chamber - Green</option>
+                      <option value="2530">Seasoning of Wood in steam heated chamber - Green</option>
+                      <option value="1335">Seed processing – drying with fuel - Orange</option>
+                      <option value="1346">Seed processing by Solar drying - Green</option>
+                      <option value="2402">Seed processing with isolated storage of LPG of atleast 50 T - Red</option>
+                      <option value="1327">Seed processing with isolated storage of LPG of atleast 50 T - Red</option>
+                      <option value="2449">SEMICONDUCTOR MANUFACTURING INDUSTRIES i. Toxic wastewater is generated due to presence of Hydrofluoric acid (HF), Mixed Nitric HF (HF + HNO3), Phosphoric acid, Sulphuric acid (H2SO4), Hydrogen Peroxide, Isopropyl alcohol (IPA) / Methanol (Methanol Only), Stripper EKC-265 /ACT N396 (ACT N396 Only), BHF – 63 U, Choline etchant, etc. ii. The air pollutants which are being emitted during the manufacturing process are SiH4, PH3, B2H6, HF, HBr, DCS, NF3, SF6, BCl3, Cl2, HCL, NH3, C2F6, CHF3, CF4, C4F8, C2F6 etc. iii. Process waste, used oil etc. are generated as hazardous waste.)-Display fabs manufacturing - Red</option>
+                      <option value="2447">SEMICONDUCTOR MANUFACTURING INDUSTRIES i. Toxic wastewater is generated due to presence of Hydrofluoric acid (HF), Mixed Nitric HF (HF + HNO3), Phosphoric acid, Sulphuric acid (H2SO4), Hydrogen Peroxide, Isopropyl alcohol (IPA) / Methanol (Methanol Only), Stripper EKC-265 /ACT N396 (ACT N396 Only), BHF – 63 U, Choline etchant, etc. ii. The air pollutants which are being emitted during the manufacturing process are SiH4, PH3, B2H6, HF, HBr, DCS, NF3, SF6, BCl3, Cl2, HCL, NH3, C2F6, CHF3, CF4, C4F8, C2F6 etc. iii. Process waste, used oil etc. are generated as hazardous waste.)-Semiconductor Assembly, Testing, Marking and Packaging Facility (ATMP) - Green</option>
+                      <option value="2450">SEMICONDUCTOR MANUFACTURING INDUSTRIES i. Toxic wastewater is generated due to presence of Hydrofluoric acid (HF), Mixed Nitric HF (HF + HNO3), Phosphoric acid, Sulphuric acid (H2SO4), Hydrogen Peroxide, Isopropyl alcohol (IPA) / Methanol (Methanol Only), Stripper EKC-265 /ACT N396 (ACT N396 Only), BHF – 63 U, Choline etchant, etc. ii. The air pollutants which are being emitted during the manufacturing process are SiH4, PH3, B2H6, HF, HBr, DCS, NF3, SF6, BCl3, Cl2, HCL, NH3, C2F6, CHF3, CF4, C4F8, C2F6 etc. iii. Process waste, used oil etc. are generated as hazardous waste.)-Semiconductor fabs manufacturing - Red</option>
+                      <option value="2448">SEMICONDUCTOR MANUFACTURING INDUSTRIES i. Toxic wastewater is generated due to presence of Hydrofluoric acid (HF), Mixed Nitric HF (HF + HNO3), Phosphoric acid, Sulphuric acid (H2SO4), Hydrogen Peroxide, Isopropyl alcohol (IPA) / Methanol (Methanol Only), Stripper EKC-265 /ACT N396 (ACT N396 Only), BHF – 63 U, Choline etchant, etc. ii. The air pollutants which are being emitted during the manufacturing process are SiH4, PH3, B2H6, HF, HBr, DCS, NF3, SF6, BCl3, Cl2, HCL, NH3, C2F6, CHF3, CF4, C4F8, C2F6 etc. iii. Process waste, used oil etc. are generated as hazardous waste.)-Sensor fabs manufacturing/ Compound semiconductors/ silicon photonics - Red</option>
+                      <option value="2480">SEWAGE TREATMENT PLANT-Sewage Treatment Plant (5 MLD and above) - Orange</option>
+                      <option value="2479">SEWAGE TREATMENT PLANT-Sewage Treatment Plant (less than 5 MLD) - Green</option>
+                      <option value="2574">Ship breaking industries - Orange</option>
+                      <option value="1155">Ship Breaking Industries - Red</option>
+                      <option value="1234">Silk screen printing, sari printing by wooden blocks - Orange</option>
+                      <option value="1156">Slaughter house (as pernotification S.O.270(E)dated26.03.2001)and meat processingindustries, bone mill, processing of animal horn, hoofs and other body parts - Red</option>
+                      <option value="2573">Slaughterhouse / Slaughterhouse (with rendering plant)/ integrated slaughtering unit, meat processing units, bone mill, processing of animal horns, hoofs and other body parts - Red</option>
+                      <option value="1111">Soap manufacturing (hand made,without steam boiling / boiler)  - Green</option>
+                      <option value="1112">Solar module non conventional energy apparatus manufacturing unit - White</option>
+                      <option value="2602">Solar Power generation through solar photovoltaic cell and wind power - White</option>
+                      <option value="1113">Solar power generation through solar photovoltaic cell, wind power and mini hydel power (less than 25 MW)  - White</option>
+                      <option value="1313">Solar power generation through solar photovoltaic cell, wind power and mini hydel power more than 25 MW - White</option>
+                      <option value="1328">Solvent recovery through Distillation - Red</option>
+                      <option value="2563">Spice grinding - Green</option>
+                      <option value="1235">Spice grinding (&gt;20 hp motor) - Green</option>
+                      <option value="1114">Spice grinding (upto-20 HP motor) - Green</option>
+                      <option value="1236">Spray  painting,  paint  baking, paint shipping                                                                                                                                                                                 - Orange</option>
+                      <option value="2616">Spray Painting, Paint baking, Paint shipping - Green</option>
+                      <option value="2369">Standalone Cement Packing - Green</option>
+                      <option value="2453">STANDALONE GENERATOR SET (Genset) ( i. Standalone genset(s) of total capacity less than 1000 KVA may not require additional classification. The used oil/waste oil generated during repair and maintenance need to be disposed through authorized hazardous waste recycler by service provider/OEM. ii. Projects such data centers etc. having pollution potential due to gensets only, may be classified based on the capacity and fuel used.)-Genset(s) of total capacity &gt;= 1 MVA, using cleaner/gaseous fuel - Green</option>
+                      <option value="2454">STANDALONE GENERATOR SET (Genset) ( i. Standalone genset(s) of total capacity less than 1000 KVA may not require additional classification. The used oil/waste oil generated during repair and maintenance need to be disposed through authorized hazardous waste recycler by service provider/OEM. ii. Projects such data centers etc. having pollution potential due to gensets only, may be classified based on the capacity and fuel used.)-Genset(s) of total capacity &gt;=1 MVA, using liquid fuel - Orange</option>
+                      <option value="2786">Standalone manufacturing of Concrete admixtures up to 1000 MT per Month capacity by physical mixing (without boiler and reactor and no generation of wastewater) - White</option>
+                      <option value="2496">Standalone mechanized laundry (using boiler) - Orange</option>
+                      <option value="2729">STANDALONE PRODUCTION OF HYDROGEN AND/OR AMMONIA (WITHOUT CAPTIVE POWER PLANT USING FOSSIL FUEL)-Hydrogen production through electrolysis (using renewable energy) on BOO/BOOT/BOT, mode etc., located in the premises of end user industry and directly using de-mineralized water &amp; other utilities (cooling tower, ETP, etc.) sourced from end user industry - White</option>
+                      <option value="2730">STANDALONE PRODUCTION OF HYDROGEN AND/OR AMMONIA (WITHOUT CAPTIVE POWER PLANT USING FOSSIL FUEL)-Hydrogen production through electrolysis using raw/sea water and renewable energy (capacity &lt; 2.5 TPD) - Green</option>
+                      <option value="2731">STANDALONE PRODUCTION OF HYDROGEN AND/OR AMMONIA (WITHOUT CAPTIVE POWER PLANT USING FOSSIL FUEL)-Hydrogen production through electrolysis using raw/seawater and renewable energy (capacity = 2.5 TPD) - Orange</option>
+                      <option value="2732">STANDALONE PRODUCTION OF HYDROGEN AND/OR AMMONIA (WITHOUT CAPTIVE POWER PLANT USING FOSSIL FUEL)-Hydrogen production through pyrolysis/gasification - Red</option>
+                      <option value="2733">STANDALONE PRODUCTION OF HYDROGEN AND/OR AMMONIA (WITHOUT CAPTIVE POWER PLANT USING FOSSIL FUEL)-Integrated unit for production of Ammonia through hydrogen generated by electrolysis using renewable energy (Capacity &lt; 15 TPD) - Orange</option>
+                      <option value="2734">STANDALONE PRODUCTION OF HYDROGEN AND/OR AMMONIA (WITHOUT CAPTIVE POWER PLANT USING FOSSIL FUEL)-Integrated unit for production of ammonia through Hydrogen generated by electrolysis using renewable energy (capacity = 15 TPD) - Red</option>
+                      <option value="2735">STANDALONE PRODUCTION OF HYDROGEN AND/OR AMMONIA (WITHOUT CAPTIVE POWER PLANT USING FOSSIL FUEL)-Integrated unit for production of Ammonia through Hydrogen generated by pyrolysis/gasification - Red</option>
+                      <option value="1157">Steel  and  steel products  using various furnaces like blast furnace  open hearth     furnace/ induction furnace/ arc furnace/ submerged                                                                                                                                                                                        arc furnace /basic oxygen furnace/hot rolling reheated furnace                                                                                                                      - Orange</option>
+                      <option value="2742">STEEL FURNITURE INDUSTRY (Obnoxious gases from welding.)-Steel furniture with spray painting - Green</option>
+                      <option value="2741">STEEL FURNITURE INDUSTRY (Obnoxious gases from welding.)-Steel furniture without spray painting - White</option>
+                      <option value="1115">Steel furniture without spray painting - Green</option>
+                      <option value="1116">Steeping and processing of grains - Green</option>
+                      <option value="1158">Stone crushers                                           - Orange</option>
+                      <option value="2569">Stone crushers - Orange</option>
+                      <option value="2568">Stone crushing/grinding/washing &amp; screening of riverbed material(s) - Orange</option>
+                      <option value="1159">Sugar ( excluding Khandsari) - Red</option>
+                      <option value="2575">Sugar (excluding khandsari/jaggery) - Red</option>
+                      <option value="1160">Surgical  and   medical     products  including prophylactics and latex - Orange</option>
+                      <option value="1310">Surgical and medical products assembling only (not involving effluent / emission generating processes) - White</option>
+                      <option value="1117">Surgical and medical products not involving effluent / emission generating processes. - White</option>
+                      <option value="1164">Synthetic        rubber       excluding molding                                                                                                                                                                                           - Orange</option>
+                      <option value="2778">SYNTHETIC DETERGENT AND SOAPS-Soap manufacturing (handmade -without steam boiling / boiler) - White</option>
+                      <option value="2779">SYNTHETIC DETERGENT AND SOAPS-Synthetic detergents and soaps (only formulation) - Green</option>
+                      <option value="2780">SYNTHETIC DETERGENT AND SOAPS-Synthetic detergents and soaps (wastewater generation &lt; 100 KLD) - Orange</option>
+                      <option value="2781">SYNTHETIC DETERGENT AND SOAPS-Synthetic detergents and soaps (wastewater generation = 100 KLD) - Red</option>
+                      <option value="1118">Synthetic detergent formulation - Green</option>
+                      <option value="1161">Synthetic detergents and soaps/excluding formulation)                                                                                                                                              - Orange</option>
+                      <option value="1162">Synthetic fibers including rayon ,tyre cord, polyester filamentyarn - Red</option>
+                      <option value="2759">SYNTHETIC FIBRES MANUFACTURING-Synthetic fibres including rayon, tyre cord, viscose filament yarn/staple fibre, acrylic fibres - Red</option>
+                      <option value="2758">SYNTHETIC FIBRES MANUFACTURING-Synthetic fibres including rayon, tyre cord, viscose filament yarn/staple fibre, acrylic fibres using cleaner/gaseous fuel - Red</option>
+                      <option value="2760">SYNTHETIC FIBRES MANUFACTURING-Synthetic fibres-PSF &amp; PFY, generated from petrochemical - Red</option>
+                      <option value="1163">Synthetic resins                                            - Orange</option>
+                      <option value="2593">SYNTHETIC RESINS-Synthetic resins manufacturing - Red</option>
+                      <option value="2592">SYNTHETIC RESINS-Synthetic resins manufacturing (using only gaseous fuel) - Orange</option>
+                      <option value="2601">Synthetic Rubber excluding molding - Orange</option>
+                      <option value="2546">Tamarind powder manufacturing - Green</option>
+                      <option value="1237">Tamarind powder manufacturing - Green</option>
+                      <option value="1165">Tanneries - Red</option>
+                      <option value="2560">TANNERIES-Tanneries (Raw to finish) - Red</option>
+                      <option value="2559">TANNERIES-Tanneries (Raw to wet blue) - Red</option>
+                      <option value="2558">TANNERIES-Tanneries (Wet blue to finish) - Red</option>
+                      <option value="2557">TANNERIES-Vegetable tanning - Orange</option>
+                      <option value="1238">Tea processing ( with boiler)  - Green</option>
+                      <option value="2543">TEA PROCESSING AND BLENDING-Blending and packing of tea - White</option>
+                      <option value="2545">TEA PROCESSING AND BLENDING-Tea processing (with boiler) - Orange</option>
+                      <option value="2544">TEA PROCESSING AND BLENDING-Tea processing (without boiler) - Green</option>
+                      <option value="1119">Tephlon based products                            - Orange</option>
+                      <option value="2540">TEXTILE INDUSTRY-Garment and apparel manufacturing industry including Doubling / Reeling / TFO-Two for one unit (dry process)-with boiler - Green</option>
+                      <option value="2539">TEXTILE INDUSTRY-Garment and apparel manufacturing industry including Doubling / Reeling / TFO-Two for one unit (dry process)-without boiler - White</option>
+                      <option value="2542">TEXTILE INDUSTRY-Yarn / Textile processing involving any effluent/emission generating processes including bleaching, dyeing, printing, and colouring, including the garment and apparel manufacturing industry - Red</option>
+                      <option value="2541">TEXTILE INDUSTRY-Yarn to grey fabric manufacturing with water jet machines - Orange</option>
+                      <option value="2535">TEXTILE SPINNING, SIZING AND WEAVING MILLS-Textile spinning, sizing and weaving mills (wastewater generation - Green</option>
+                      <option value="2536">TEXTILE SPINNING, SIZING AND WEAVING MILLS-Textile spinning, sizing and weaving mills (wastewater generation &gt;= 10 KLD ) - Orange</option>
+                      <option value="1166">Thermal Power Plants - Red</option>
+                      <option value="1240">Thermo Meter Manufacturing - Orange</option>
+                      <option value="1239">Thermocol  manufacturing  (with boiler) - Orange</option>
+                      <option value="2551">Thermocol manufacturing (with boiler) - Orange</option>
+                      <option value="2553">THERMOMETER MANUFACTURING-Digital thermometer manufacturing - White</option>
+                      <option value="2554">THERMOMETER MANUFACTURING-Glass (mercury based) thermometer manufacturing - Orange</option>
+                      <option value="1167">Tobacco products including cigarettes and tobacco/ opium processes  - Orange</option>
+                      <option value="2548">Transformer repairing/ manufacturing (dry process only) - Green</option>
+                      <option value="1241">Transformer repairing/ manufacturing( dry process only) - Orange</option>
+                      <option value="2410">Treatment, Storage and Disposal Facility (TSDF) / Incinerator for hazardous waste - Red</option>
+                      <option value="2547">Tyre Pyrolysis Oil Industries-Applicable for advanced batch automated process / continuous TPO units - Orange</option>
+                      <option value="2586">Tyre Retraders - White</option>
+                      <option value="1242">Tyres  and  tubes  vulcanization/  hot retreating - Orange</option>
+                      <option value="1120">Tyres and tube retreating (without boilers)  - Green</option>
+                      <option value="2785">Used Cooking oil (UCO) collection centers - White</option>
+                      <option value="1168">Vegetable        oil         manufacturing  solvent   extraction    and  refinery /hydrogenated  oils                                                                                                                                                    - Orange</option>
+                      <option value="2397">Vegetable oil manufacturing including solvent extraction and refinery / hydrogenated oils having waste water generation 100 KLD and above. - Red</option>
+                      <option value="1292">Wire drawing and wire netting                      - Orange</option>
+                      <option value="2670">WIRE DRAWING AND WIRE NETTING-Wire drawing and wire netting (with pickling) - Red</option>
+                      <option value="2669">WIRE DRAWING AND WIRE NETTING-Wire drawing and wire netting (without pickling and with heat treatment) - Green</option>
+                      <option value="2668">WIRE DRAWING AND WIRE NETTING-Wire drawing and wire netting (without pickling and without heat treatment) - White</option>
+                      <option value="1169">Yarn / Textile processinginvolving any effluent/emission generating processes includingbleaching, dyeing, printing andcolouring - Red</option>
+                      <option value="1170">Zinc Smelter - Red</option>
+                      <option value="2685">Zinc smelter - Red</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a valid.</div>
+                  </div>
+                  <div class="col-md-4">
+                      <label for="validationCustom16" class="form-label">Pollution Category of Enterprise</label>
+                    <div class="col-12">
+                      <label class="form-label mt-2" style="color: #399f62; margin-left: 20px;"><b>Green</b></label>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                        <label for="validationCustom17" class="form-label">16. Project Cost</label>
+                        <div class="col-md-12">
+                         <select class="form-select">
+                              <option selected="">Select</option>
+                              <option value="">Crores</option>
+                              <option value="">Lakhs</option>
+                              <option value="">Thousands</option>
+                              <option value="">Hundreds</option>
+                              <option value="">In Rs</option>
+                            </select>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="card overflow-hidden">
+                          
+                          <div class="card-body p-0">
+                            <div class="table-responsive">
+                              <table class="table table-striped table-border-bottom-0 mb-0">
+                                <thead class="table-light">
+                                  <tr>
+                                    <th rowspan="2" class="pe-0"></th>
+                                    <th rowspan="2">Sl.No</th>
+                                    <th rowspan="2">(Mention Zero in case of leased premises)</th>
+                                    <th colspan="2">	Existing Investment</th>
+                                  </tr>
+                                  <tr>
+                                    <th>Amount</th>
+                                    <th>In Rs. Lakhs</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td class="pe-0 sorting_1">
+                                    </td>
+                                    <td>a)</td>
+                                    <td>	Value of Land</td>
+                                    <td><input type="number" class="form-control" value=""></td>
+                                    <td><input type="number" class="form-control" value=""></td>
+                                  </tr>
+                                  <tr>
+                                    <td class="pe-0 sorting_1">
+                                    </td>
+                                    <td>b)</td>
+                                    <td>Value of Building</td>
+                                    <td><input type="number" class="form-control" id="validationCustom03" required=""></td>
+                                    <td><input type="number" class="form-control" id="validationCustom03" required=""></td>
+                                  </tr>
+                                  <tr>
+                                    <td class="pe-0 sorting_1">
+                                    </td>
+                                    <td>c)</td>
+                                    
+                                    <td>Value of Plant & Machinery or Service Equipment</td>
+                                    <td><input type="number" class="form-control" id="validationCustom03" required=""></td>
+                                    <td><input type="number" class="form-control" id="validationCustom03" required=""></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td></td>
+                                    <td colspan="1">Total Project Cost (in Lakhs)</td>
+                                    <td><input type="number" class="form-control" value=""></td>
+                                    <td><input type="number" class="form-control" value=""></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td></td>
+                                    <td colspan="1">	Your enterprise is</td>
+                                    <td><label class="form-label mt-2" style="margin-left: 20px;"><b>Small</b></label></td>
+                                    <td></td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+
+
+                  <div class="col-12 d-flex" style="justify-content: center; gap:10px;">
+                    <button type="button" class="btn btn-warning waves-effect waves-light">Clear All</button>
+                    <button class="btn btn-primary" type="submit">Save</button>
+                    <a href="RenewalDashboardList.html"><button="" class="btn btn-primary" type="submit">Next</button></a>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+      </div>
+
+    </main>
+
+    <!-- begin::UrbanHub Footer -->
+    <footer class="footer-wrapper">
+      <div class="container-fluid">
+        <div class="row g-3">
+          <div class="col-md-8 text-center text-md-start">
+            <p class="mb-0">© Government of Telangana | TG-iPASS Portal
+Last Updated: May 2026.</p>
+          </div>
+          <div class="col-md-4">
+            <ul class="d-flex list-inline mb-0 gap-4 flex-wrap justify-content-center justify-content-md-end">
+              <li>
+                <a class="text-body" href="index.html.htm">Home</a>
+              </li>
+              <li>
+                <a class="text-body" href="pages/faq.html.htm">Faq's</a>
+              </li>
+              <li>
+                <a class="text-body" href="pages/faq.html.htm">Support</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end::UrbanHub Footer -->
+
+  </div>
+  <!-- begin::UrbanHub Page Scripts -->
+  <script src="assets/libs/global/global.min.js"></script>
+  <script src="assets/libs/jsvectormap/jsvectormap.min.js"></script>
+  <script src="assets/libs/jsvectormap/maps/world.js"></script>
+  <script src="assets/js/jsvectormap.js"></script>
+  <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/js/apexchart.js"></script>
+  <script src="assets/js/appSettings.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+
+ <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- end::UrbanHub Page Scripts -->
+   <script>
+    function toggleMenu() {
+  document.querySelector(".menu").classList.toggle("active");
+}
+
+/* Load icons */
+lucide.createIcons();
+   </script>
+</body>
+
+</html>

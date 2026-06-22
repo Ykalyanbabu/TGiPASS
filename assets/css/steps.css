@@ -1,0 +1,196 @@
+
+        /* :root {
+            --bg-color: #f4f7f6;
+            --text-gray: #888;
+            --line-color: #ddd;
+            --transition-speed: 0.3s;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 80px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+        } */
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Top Header Line */
+        .header-line {
+            border-top: 1px solid var(--line-color);
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .header-line h1 {
+            position: absolute;
+            top: -22px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--bg-color);
+            padding: 0 40px;
+            color: #999;
+            font-weight: 300;
+            font-size: 36px;
+            letter-spacing: 1px;
+        }
+
+        .infographic {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 0; /* Keeps circles touching */
+        }
+
+        .step {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            cursor: pointer;
+            transition: transform var(--transition-speed);
+        }
+
+        /* Ring Container */
+        .ring {
+            width: 100px;
+            height: 100px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+            transition: all var(--transition-speed) ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        /* The Overlap/Interlocking Effect */
+        /* .step:not(:last-child) .ring::after {
+            content: "";
+            position: absolute;
+            right: -25px;
+            width: 50px;
+            height: 150px;
+            background-color: var(--accent-color);
+            z-index: -1;
+            clip-path: circle(50% at 50% 50%);
+        } */
+
+        .inner-white {
+            width: 80px;
+            height: 80px;
+            background-color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all var(--transition-speed);
+        }
+
+        .inner-white i {
+            font-size: 35px;
+            color: var(--accent-color);
+            transition: transform var(--transition-speed) cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* Dotted Line & Node */
+        .node-connector {
+            height: 70px;
+            width: 0;
+            border-left: 2px dotted #bbb;
+            margin: 20px 0;
+            position: relative;
+            transition: border-color var(--transition-speed);
+        }
+
+        .node-connector::after {
+            content: "";
+            position: absolute;
+            bottom: -6px;
+            left: -8px;
+            width: 12px;
+            height: 12px;
+            background: #ccc;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 1px #ccc;
+            transition: all var(--transition-speed);
+        }
+
+        /* Text Styling */
+        .content {
+            padding: 0 15px;
+            transition: transform var(--transition-speed);
+        }
+
+        .content h3 {
+            color: var(--accent-color);
+            font-size: 15px;
+            margin-bottom: 10px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        .content p {
+            font-size: 16px;
+            color: #000000;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* --- HOVER EFFECTS --- */
+        .step:hover {
+            transform: translateY(-5px);
+        }
+
+        .step:hover .ring {
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            filter: brightness(1.05);
+        }
+
+        .step:hover .inner-white i {
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        .step:hover .node-connector {
+            border-left-color: var(--accent-color);
+        }
+
+        .step:hover .node-connector::after {
+            background: var(--accent-color);
+            box-shadow: 0 0 0 1px var(--accent-color), 0 0 10px var(--accent-color);
+        }
+
+        .step:hover .content h3 {
+            text-decoration: underline;
+        }
+
+        /* Colors as per original image */
+        .s1 { --accent-color: #0084a1; } /* Dark Teal */
+        .s2 { --accent-color: #43b0c7; } /* Light Blue */
+        .s3 { --accent-color: #92c83e; } /* Green */
+        .s4 { --accent-color: #f7b217; } /* Orange */
+        .s5 { --accent-color: #e63935; } /* Red */
+        .s6 { --accent-color: #9c2770; } /* Magenta */
+        .s7 { --accent-color: #9c6527; } /* Magenta */
+
+        /* Responsive Breakpoints */
+        @media (max-width: 1024px) {
+            .infographic { flex-wrap: wrap; gap: 30px; }
+            .step { flex: 0 0 30%; }
+            .step:not(:last-child) .ring::after { display: none; }
+        }
+
+        @media (max-width: 600px) {
+            .step { flex: 0 0 100%; }
+            .header-line h1 { font-size: 24px; width: 80%; }
+        }

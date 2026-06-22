@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="theme-color" content="#0D919C">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Dynamic UI — TGiPASS V4.0</title>
+
+
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+  <link href="../css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+
+  <link rel="stylesheet" href="assets/libs/flaticon/css/all/all.css">
+
+  <link rel="stylesheet" href="assets/libs/lucide/lucide.css">
+
+  <link rel="stylesheet" href="assets/libs/fontawesome/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/libs/simplebar/simplebar.css">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <link rel="stylesheet" href="assets/css/menu.css">
+
+  <link rel="stylesheet" href="assets/css/custom.css">
+
+  <link rel="stylesheet" href="assets/css/dynamicui.css">
+
+
+
+  <style>
+
+    .dynamicui-page .app-menubar { display: none; }
+
+    .dynamicui-page .app-wrapper { margin-left: 0 !important; }
+
+  </style>
+
+</head>
+
+
+
+<body class="dynamicui-page">
+
+  <div class="page-layout">
+
+
+
+   <!-- begin::UrbanHub Page Header -->
+    <header class="app-header">
+      <div class="app-header-inner">
+        <div class="app-header-start">
+          <button class="app-toggler" type="button">
+            <i class="fi fi-br-angle-small-left"></i>
+          </button>
+          <div class="app-header-brand">
+            <a class="navbar-brand-logo" href="index.html">
+              <img src="assets/images/logo1.jpg" alt="">
+            </a>
+            
+          </div>
+          <form class="d-none d-xl-flex align-items-center h-100 w-lg-450px w-xxl-300px position-relative" action="#">
+            <a class="navbar-brand-logo ml-5 mr-5" href="index.html">
+              <img src="assets/images/logo1.jpg" alt=""> 
+            </a>
+             <!-- <img src="assets/images/logo1.jpg" alt="UrbanHub Admin Dashboard"> -->
+            <input type="text" class="form-control px-sm-3 bg-light" placeholder="Search anything">
+            <button type="button" class="btn btn-sm text-primary border-0 position-absolute end-0 me-3 p-0">
+              <i class="fi fi-rr-search"></i>
+            </button>
+            
+          </form>
+          <h6 class="mt-2 fw-bold"><i class="icon-phone-call"></i> Helpdesk :: 040-23441636</h6>
+          
+        </div>
+        <div class="app-header-end">
+          <div class="d-flex align-items-center gap-sm-1 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="javascript:void(0);" class="btn btn-icon btn-action-gray" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <i class="icon-bell">
+                  <span class="visually-hidden">New alerts</span>
+                </i>
+              </a>
+              <div class="dropdown-menu dropdown-menu-lg-end p-0 w-300px mt-2">
+                <div class="px-3 py-3 border-bottom d-flex justify-content-between align-items-center">
+                  <h6 class="mb-0">Notifications <span class="badge badge-sm rounded-pill bg-primary ms-1">9</span>
+                  </h6>
+                  <i class="bi bi-x-lg cursor-pointer"></i>
+                </div>
+                <div class="p-2" style="height: 300px;" data-simplebar="">
+                  <ul class="list-group list-group-hover list-group-smooth list-group-unlined">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar2.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">Need to update the details.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">7 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-success rounded-circle text-white">D</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Design Team</h6>
+                        <small class="text-body d-block">Check your shared folder.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">6 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-dark rounded-circle text-white">
+                        <i class="fi fi-rr-lock"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Security Update</h6>
+                        <small class="text-body d-block">Password successfully set.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-info rounded-circle text-white">
+                        <i class="fi fi-rr-shopping-cart"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Invoice #1432</h6>
+                        <small class="text-body d-block">has been paid Amount: $899.00</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-danger rounded-circle text-white">R</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">added you to Dashboard Analytics</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar3.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Olivia Clark</h6>
+                        <small class="text-body d-block">You can now view the “Report”.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">4 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-danger rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar5.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Isabella Walker</h6>
+                        <small class="text-body d-block">@Isabella please review.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">2 hr ago</small>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="p-2">
+                  <a href="javascript:void(0);" class="btn w-100 btn-primary">View all notifications</a>
+                </div>
+              </div>
+            </div>
+            <a href="email/inbox.html.htm" class="btn btn-md btn-icon btn-action-gray">
+              <i class="icon-message-square-text"></i>
+              <span class="visually-hidden">Inbox</span>
+            </a>
+            <a href="calendar.html.htm" class="btn btn-md btn-icon btn-action-gray d-none d-sm-flex">
+              <i class="icon-calendar"></i>
+              <span class="visually-hidden">Calendar</span>
+            </a>
+            <a href="javascript:void(0);" class="btn btn-md btn-icon btn-action-gray theme-btn">
+              <i class="icon-sun-medium icon-light"></i>
+              <i class="icon-moon icon-dark"></i>
+            </a>
+          </div>
+          <div class="d-flex align-items-center gap-sm-2 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="#" class="d-flex align-items-center py-2" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <div class="text-end me-2 d-none d-lg-inline-block">
+                  <div class="fw-bold text-dark">Y Kalyanbabu</div>
+                  <small class="text-body d-block lh-sm">
+                    <i class="fi fi-rr-angle-down text-3xs me-1"></i> Manager
+                  </small>
+                </div>
+                <div class="avatar avatar-sm rounded-circle avatar-status-success">
+                  <img src="assets/images/avatar/avatar1.webp" alt="">
+                </div>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end w-225px mt-1">
+                <li class="d-flex align-items-center p-2">
+                  <div class="avatar avatar-sm rounded-circle">
+                    <img src="assets/images/avatar/avatar1.webp" alt="">
+                  </div>
+                  <div class="ms-2">
+                    <div class="fw-bold text-dark">Y Kalyanbabu </div>
+                    <small class="text-body d-block lh-sm">kalyan_y@gamil.com</small>
+                  </div>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-user scale-1x"></i> View Profile
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/faq.html.htm">
+                    <i class="fi fi-rs-interrogation scale-1x"></i> Help Center
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-settings scale-1x"></i> Account Settings
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/pricing.html.htm">
+                    <i class="fi fi-rr-usd-circle scale-1x"></i> Upgrade Plan
+                  </a>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2 text-danger" href="authentication/login.html.htm">
+                    <i class="fi fi-sr-exit scale-1x"></i> Log Out
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end::UrbanHub Page Header -->
+
+
+
+    <header class="uh-topnav">
+
+      <div class="uh-left">
+
+        <ul class="uh-menu">
+
+          <li><a href="index.html"><i data-lucide="home"></i> Dashboard</a></li>
+
+          <li><a class="active" href="dynamicui.html"><i data-lucide="palette"></i> Dynamic UI</a></li>
+
+        </ul>
+
+      </div>
+
+    </header>
+
+
+
+    <main class="app-wrapper">
+
+      <div class="container-fluid">
+
+
+
+        <div class="du-hero">
+
+          <h1 class="app-page-title text-white mb-2">Dynamic UI Theme Manager</h1>
+
+          <p>Select a page first — we <strong>scan that page's HTML</strong> and load only the buttons, fonts, and UI classes it actually uses.</p>
+
+        </div>
+
+
+
+        <!-- Scope Selector -->
+
+        <div class="card mb-4 du-scope-card">
+
+          <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+
+            <h6 class="card-title mb-0">1. Select scope &amp; load page components</h6>
+
+            <span class="du-scope-badge" id="du-scope-badge">Total Project</span>
+
+          </div>
+
+          <div class="card-body">
+
+            <div class="row g-3 align-items-end">
+
+              <div class="col-lg-4 col-md-6">
+
+                <label class="form-label" for="du-scope-type">Apply To</label>
+
+                <select class="form-select" id="du-scope-type">
+
+                  <option value="global">Total Project (all pages)</option>
+
+                  <option value="specific" selected>Specific Module / Page</option>
+
+                </select>
+
+              </div>
+
+              <div class="col-lg-8 col-md-6" id="du-scope-specific">
+
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+
+                    <label class="form-label" for="du-scope-module">Module</label>
+
+                    <select class="form-select" id="du-scope-module"></select>
+
+                  </div>
+
+                  <div class="col-md-6">
+
+                    <label class="form-label" for="du-scope-page">Page</label>
+
+                    <select class="form-select" id="du-scope-page"></select>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <p class="du-scope-hint mb-0 mt-3" id="du-scope-hint">Select a page to load its UI components.</p>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- Loader -->
+
+        <div class="du-components-loader text-center py-5 d-none" id="du-components-loader">
+
+          <div class="spinner-border text-primary" role="status"></div>
+
+          <p class="mt-3 text-body mb-0">Scanning page HTML for buttons, fonts &amp; UI components…</p>
+
+        </div>
+
+
+
+        <div id="du-components-body">
+
+
+
+          <!-- Inventory Summary -->
+
+          <div class="card mb-4 du-inventory-card" id="du-inventory-summary"></div>
+
+
+
+          <!-- Font Family -->
+
+          <div class="card mb-4 d-none" id="du-font-section">
+
+            <div class="card-header"><h6 class="card-title mb-0">Fonts <span class="du-section-count">on this page</span></h6></div>
+
+            <div class="card-body">
+
+              <p class="du-font-hint small text-body mb-3" id="du-font-hint"></p>
+
+              <div class="row g-4 align-items-start">
+
+                <div class="col-md-4">
+
+                  <label class="form-label" for="du-font-body">Body Font <code>--tgipass-body-font-family</code></label>
+
+                  <select class="form-select" id="du-font-body"></select>
+
+                </div>
+
+                <div class="col-md-4" id="du-font-nav-col">
+
+                  <label class="form-label" for="du-font-nav">Navigation Font <code>--tgipass-nav-font-family</code></label>
+
+                  <select class="form-select" id="du-font-nav"></select>
+
+                </div>
+
+                <div class="col-md-4">
+
+                  <div class="du-font-preview" id="du-font-preview">
+
+                    <h5>Sample Heading Text</h5>
+
+                    <p class="mb-2">Body font preview from this page scope.</p>
+
+                    <span class="du-nav-sample fw-semibold">Navigation menu preview</span>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <!-- Live button combos from page -->
+
+          <div class="d-none" id="du-live-section">
+
+            <h6 class="du-section-title">Live Buttons from Page <span class="du-section-count" id="du-live-count"></span></h6>
+
+            <p class="text-body mb-3 small">Exact class combinations found in the selected page HTML — with real button labels.</p>
+
+            <div class="row g-3 mb-4" id="du-live-grid"></div>
+
+          </div>
+
+
+
+          <!-- Solid Buttons -->
+
+          <div class="d-none" id="du-solid-section">
+
+            <h6 class="du-section-title">Solid Buttons <span class="du-section-count" id="du-solid-count"></span></h6>
+
+            <p class="text-body mb-3 small">Only solid button types used on this page. Edit colours below — CSS: <code>--tgipass-btn-{name}-{bg|color|border}</code></p>
+
+            <div class="row g-3 mb-4" id="du-button-grid"></div>
+
+          </div>
+
+
+
+          <!-- Subtle Buttons -->
+
+          <div class="d-none" id="du-subtle-section">
+
+            <h6 class="du-section-title">Subtle &amp; Status Buttons <span class="du-section-count" id="du-subtle-count"></span></h6>
+
+            <div class="row g-3 mb-4" id="du-subtle-grid"></div>
+
+          </div>
+
+
+
+          <!-- Outline Buttons -->
+
+          <div class="d-none" id="du-outline-section">
+
+            <h6 class="du-section-title">Outline Buttons <span class="du-section-count" id="du-outline-count"></span></h6>
+
+            <div class="row g-3 mb-4" id="du-outline-grid"></div>
+
+          </div>
+
+
+
+          <!-- Utility -->
+
+          <div class="d-none" id="du-utility-section">
+
+            <h6 class="du-section-title">Button Utilities &amp; Actions</h6>
+
+            <div class="card mb-4"><div class="card-body" id="du-utility-content"></div></div>
+
+          </div>
+
+
+
+          <!-- Typography -->
+
+          <div class="d-none" id="du-typo-section">
+
+            <h6 class="du-section-title">Typography &amp; Text Classes</h6>
+
+            <div class="row g-3 mb-4" id="du-typo-grid"></div>
+
+          </div>
+
+
+
+          <!-- Sticky actions -->
+
+          <div class="du-actions d-flex flex-wrap gap-2 align-items-center justify-content-between">
+
+            <span class="text-body small">Components loaded from selected page. Changes auto-save for that scope.</span>
+
+            <div class="d-flex gap-2">
+
+              <button type="button" class="btn btn-warning" id="du-reset-btn">Reset Scope</button>
+
+              <button type="button" class="btn btn-primary" id="du-save-btn">Save Theme</button>
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      </div>
+
+    </main>
+
+
+
+    <footer class="footer-wrapper">
+
+      <div class="container-fluid">
+
+        <div class="row g-3">
+
+          <div class="col-md-8 text-center text-md-start">
+
+            <p class="mb-0">© Government of Telangana | TG-iPASS Portal</p>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <ul class="d-flex list-inline mb-0 gap-4 flex-wrap justify-content-center justify-content-md-end">
+
+              <li><a class="text-body" href="index.html">Home</a></li>
+
+              <li><a class="text-body" href="dynamicui.html">Dynamic UI</a></li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+
+
+  </div>
+
+
+
+  <div class="du-toast" id="du-toast" role="status"></div>
+
+
+
+  <script src="assets/libs/global/global.min.js"></script>
+
+  <script src="assets/js/tgipass-modules.js"></script>
+
+  <script src="assets/js/tgipass-page-scanner.js"></script>
+
+  <script src="assets/js/tgipassTheme.js"></script>
+
+  <script src="assets/js/appSettings.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script src="assets/js/dynamicui.js"></script>
+
+</body>
+
+</html>
+
+
