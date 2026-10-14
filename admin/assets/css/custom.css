@@ -1,5 +1,26 @@
 @import url('tgipass-theme.css');
 
+/* Keep readable text at any browser zoom / window size (minimum 14px) */
+html {
+  font-size: 16px;
+}
+
+body {
+  font-size: 14px;
+}
+
+.btn,
+.form-control,
+.form-select,
+.form-label,
+.uh-menu a,
+.uh-submenu a,
+.breadcrumb,
+.breadcrumb a,
+.breadcrumb .btn {
+  font-size: 14px;
+}
+
 /* Target the generated Lucide SVG */
 .row.maindashboardcard{
 .btn svg {

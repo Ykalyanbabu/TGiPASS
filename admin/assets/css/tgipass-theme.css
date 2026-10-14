@@ -8,6 +8,10 @@
   --tgipass-body-font-family: "Inter Tight", sans-serif;
   --tgipass-nav-font-family: "Inter", "Segoe UI", sans-serif;
 
+  --tgipass-topnav-bg: #0D919C;
+  --tgipass-topnav-bg-end: #034C52;
+  --tgipass-menubar-bg: #ffffff;
+
   --tgipass-btn-primary-bg: #0D919C;
   --tgipass-btn-primary-color: #ffffff;
   --tgipass-btn-primary-border: #0D919C;
@@ -39,6 +43,20 @@
   --tgipass-btn-light-bg: #EBF3F4;
   --tgipass-btn-light-color: #000000;
   --tgipass-btn-light-border: #EBF3F4;
+
+  --tgipass-form-input-bg: #ffffff;
+  --tgipass-form-input-color: #6a717e;
+  --tgipass-form-input-border: #757575;
+  --tgipass-form-input-focusBorder: #0D919C;
+
+  --tgipass-form-select-bg: #ffffff;
+  --tgipass-form-select-color: #6a717e;
+  --tgipass-form-select-border: #757575;
+  --tgipass-form-select-focusBorder: #0D919C;
+
+  --tgipass-form-check-bg: #ffffff;
+  --tgipass-form-check-border: #e5e7eb;
+  --tgipass-form-check-checkedBg: #0D919C;
 }
 
 /* Typography */
@@ -50,6 +68,21 @@ body,
 .uh-topnav,
 .uh-menu {
   font-family: var(--tgipass-nav-font-family);
+}
+
+header.uh-topnav,
+.uh-topnav {
+  background: linear-gradient(
+    101.72deg,
+    var(--tgipass-topnav-bg) 14.51%,
+    var(--tgipass-topnav-bg-end) 95.93%
+  ) !important;
+}
+
+aside.app-menubar,
+.app-menubar,
+.app-menubar#menubar {
+  background-color: var(--tgipass-menubar-bg) !important;
 }
 
 /* Solid buttons */
@@ -184,4 +217,49 @@ body,
   --bs-dark: var(--tgipass-btn-dark-bg);
   --bs-light: var(--tgipass-btn-light-bg);
   --bs-body-font-family: var(--tgipass-body-font-family);
+}
+
+/* Form controls — input, textarea, dropdown, checkbox, radio */
+.form-control,
+textarea.form-control {
+  background-color: var(--tgipass-form-input-bg) !important;
+  color: var(--tgipass-form-input-color) !important;
+  border-color: var(--tgipass-form-input-border) !important;
+}
+
+.form-control:focus,
+textarea.form-control:focus {
+  border-color: var(--tgipass-form-input-focusBorder) !important;
+  box-shadow: 0 0 0 1px var(--tgipass-form-input-focusBorder) !important;
+}
+
+.form-select {
+  background-color: var(--tgipass-form-select-bg) !important;
+  color: var(--tgipass-form-select-color) !important;
+  border-color: var(--tgipass-form-select-border) !important;
+}
+
+.form-select:focus {
+  border-color: var(--tgipass-form-select-focusBorder) !important;
+  box-shadow: 0 0 0 1px var(--tgipass-form-select-focusBorder) !important;
+}
+
+.bootstrap-select > .dropdown-toggle {
+  background-color: var(--tgipass-form-select-bg) !important;
+  color: var(--tgipass-form-select-color) !important;
+  border-color: var(--tgipass-form-select-border) !important;
+}
+
+.form-check-input {
+  background-color: var(--tgipass-form-check-bg) !important;
+  border-color: var(--tgipass-form-check-border) !important;
+}
+
+.form-check-input:checked {
+  background-color: var(--tgipass-form-check-checkedBg) !important;
+  border-color: var(--tgipass-form-check-checkedBg) !important;
+}
+
+.form-check-input:focus {
+  border-color: var(--tgipass-form-input-focusBorder) !important;
 }

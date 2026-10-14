@@ -1,9 +1,15 @@
 (function loadTGiPassThemeScripts() {
 	function injectThemeScript() {
-		if (window.TGiPassTheme) return;
+		if (window.TGiPassTheme) {
+			TGiPassTheme.applyThemeForCurrentPage();
+			return;
+		}
 		var themeScript = document.createElement("script");
 		themeScript.src = "assets/js/tgipassTheme.js";
 		themeScript.async = false;
+		themeScript.onload = function () {
+			if (window.TGiPassTheme) TGiPassTheme.applyThemeForCurrentPage();
+		};
 		document.head.appendChild(themeScript);
 	}
 	if (!window.TGiPassModules) {

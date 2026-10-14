@@ -7,14 +7,22 @@
     margin-top: 45px;
 }
 div#header-sticky {
-   border: 2px solid #076fc3;
+   /* border: 2px solid #076fc3;
     border-radius: 10px 10px 0px 0px;
     margin-left: 0px;
     margin-right: 0px !important;
     width: 100%;
     background: #00315e;
     color: #fff;
+    border-bottom: none; */
+    border-radius: 10px 10px 0px 0px;
+    margin-left: 0px;
+    margin-right: 0px !important;
+    width: 100%;
+    background: linear-gradient(119.54deg, #5727f3 0, #1cb5e0 100%);
+    color: #fff;
     border-bottom: none;
+    padding: 0px 25px;
 }
 .main-menu-2.main-menu-10 ul li {
     margin-inline-end: 10px !important;
@@ -472,13 +480,13 @@ section.suppor-10__area.section-space-top {
     cursor: pointer;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     z-index: 1000;
-    width: 6%;
+    width:5.6%;
 }
 #chatbot-icon img {
  width: 86px;
     height: 81px;
     border-radius: 50%;
-    padding-right: 6px;
+    padding-right: 0px;
 }
 /* Chatbot Popup */
 #chatbot-popup {

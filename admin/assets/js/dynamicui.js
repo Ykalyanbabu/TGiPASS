@@ -17,12 +17,14 @@ document.addEventListener('DOMContentLoaded', function () {
   var componentsBodyEl = document.getElementById('du-components-body');
   var inventorySummaryEl = document.getElementById('du-inventory-summary');
   var fontSectionEl = document.getElementById('du-font-section');
+  var navBgSectionEl = document.getElementById('du-nav-bg-section');
   var solidSectionEl = document.getElementById('du-solid-section');
   var subtleSectionEl = document.getElementById('du-subtle-section');
   var outlineSectionEl = document.getElementById('du-outline-section');
   var utilitySectionEl = document.getElementById('du-utility-section');
   var liveSectionEl = document.getElementById('du-live-section');
   var typoSectionEl = document.getElementById('du-typo-section');
+  var formSectionEl = document.getElementById('du-form-section');
 
   function showToast(msg) {
     if (!toastEl) return;
@@ -39,7 +41,7 @@ document.addEventListener('DOMContentLoaded', function () {
     scopeBadgeEl.className = 'du-scope-badge' + (hasOverride ? ' has-override' : '');
 
     if (currentScope.type === 'global') {
-      scopeHintEl.textContent = 'Scanning all project pages — components below are used anywhere in TGiPASS.';
+      scopeHintEl.textContent = 'Scanning all project pages — changes saved in Total Project apply across all TGiPASS pages that use these components.';
     } else if (currentScope.type === 'module') {
       scopeHintEl.textContent = 'Scanning all pages in this module — only components found in those pages are shown.';
     } else {
@@ -142,7 +144,8 @@ document.addEventListener('DOMContentLoaded', function () {
       { label: 'Subtle types', value: inv.subtle.length },
       { label: 'Outline types', value: inv.outline.length },
       { label: 'Cards', value: inv.stats.cards },
-      { label: 'Form fields', value: inv.stats.forms }
+      { label: 'Form fields', value: inv.stats.forms },
+      { label: 'Form types', value: (inv.formControls || []).length }
     ];
 
     inventorySummaryEl.innerHTML =
@@ -183,12 +186,118 @@ document.addEventListener('DOMContentLoaded', function () {
     preview.querySelector('.du-nav-sample').style.fontFamily = theme.fonts.nav;
   }
 
+  function ensureNavTheme() {
+    if (!theme.nav) theme.nav = TGiPassTheme.deepClone(TGiPassTheme.DEFAULT_THEME.nav);
+  }
+
+  function updateNavBgPreview() {
+    ensureNavTheme();
+    var topnavSample = document.getElementById('du-topnav-sample');
+    var menubarSample = document.getElementById('du-menubar-sample');
+
+    if (topnavSample) {
+      topnavSample.style.background =
+        'linear-gradient(101.72deg, ' + theme.nav.topnavBg + ' 14.51%, ' + theme.nav.topnavBgEnd + ' 95.93%)';
+    }
+    if (menubarSample) {
+      menubarSample.style.backgroundColor = theme.nav.menubarBg;
+    }
+  }
+
+  function renderNavBgSection() {
+    ensureNavTheme();
+    document.getElementById('du-nav-bg-hint').textContent =
+      'Change menubar background here. These colors apply to all project pages (.uh-topnav and .app-menubar).';
+
+    document.getElementById('du-topnav-bg-controls').innerHTML =
+      controlRow('topnavBg', 'Start', theme.nav.topnavBg) +
+      controlRow('topnavBgEnd', 'End', theme.nav.topnavBgEnd);
+
+    document.getElementById('du-menubar-bg-controls').innerHTML =
+      controlRow('menubarBg', 'Background', theme.nav.menubarBg);
+
+    updateNavBgPreview();
+    navBgSectionEl.classList.remove('d-none');
+  }
+
   function controlRow(prop, label, value) {
     return '<div class="du-control-row">' +
       '<label>' + label + '</label>' +
       '<input type="color" data-prop="' + prop + '" value="' + value + '" aria-label="' + label + '">' +
       '<span class="du-hex">' + value + '</span>' +
     '</div>';
+  }
+
+  function ensureFormsTheme() {
+    if (!theme.forms) theme.forms = TGiPassTheme.deepClone(TGiPassTheme.DEFAULT_THEME.forms);
+  }
+
+  function formControlPreview(key) {
+    if (key === 'select') {
+      return '<select class="form-select"><option>Select option</option><option>Option 2</option></select>';
+    }
+    if (key === 'check') {
+      return '<div class="form-check mb-0">' +
+        '<input class="form-check-input" type="checkbox" checked id="du-check-sample">' +
+        '<label class="form-check-label" for="du-check-sample">Checkbox</label>' +
+        '</div>' +
+        '<div class="form-check mb-0 ms-3">' +
+        '<input class="form-check-input" type="radio" checked name="du-radio-sample">' +
+        '<label class="form-check-label">Radio</label>' +
+        '</div>';
+    }
+    return '<input type="text" class="form-control" value="Sample input">';
+  }
+
+  function formControlRows(key, ctrl) {
+    if (key === 'check') {
+      return controlRow('bg', 'Background', ctrl.bg) +
+        controlRow('border', 'Border', ctrl.border) +
+        controlRow('checkedBg', 'Checked', ctrl.checkedBg);
+    }
+    return controlRow('bg', 'Background', ctrl.bg) +
+      controlRow('color', 'Text', ctrl.color) +
+      controlRow('border', 'Border', ctrl.border) +
+      controlRow('focusBorder', 'Focus border', ctrl.focusBorder);
+  }
+
+  function createFormCard(meta, invItem) {
+    ensureFormsTheme();
+    var ctrl = theme.forms[meta.key] || TGiPassTheme.DEFAULT_THEME.forms[meta.key];
+    var card = document.createElement('div');
+    card.className = 'col-xl-4 col-lg-6';
+    card.innerHTML =
+      '<div class="du-card" data-form-key="' + meta.key + '">' +
+        '<div class="du-card-header">' +
+          '<div><strong>' + meta.label + '</strong>' +
+          '<span class="du-count-badge">' + invItem.count + '× on page</span>' +
+          '<div class="du-usage">' + meta.usage + '</div></div>' +
+          '<code class="du-class-badge">.' + meta.className + '</code>' +
+        '</div>' +
+        '<div class="du-preview du-form-preview">' + formControlPreview(meta.key) + '</div>' +
+        '<div class="du-controls">' + formControlRows(meta.key, ctrl) + '</div>' +
+      '</div>';
+    return card;
+  }
+
+  function renderFormControls() {
+    var grid = document.getElementById('du-form-grid');
+    if (!grid || !formSectionEl) return;
+    grid.innerHTML = '';
+    var items = pageInventory.formControls || [];
+
+    if (!items.length) {
+      formSectionEl.classList.add('d-none');
+      return;
+    }
+
+    formSectionEl.classList.remove('d-none');
+    document.getElementById('du-form-count').textContent = items.length + ' control type(s) found';
+
+    items.forEach(function (invItem) {
+      var meta = TGiPassTheme.FORM_META.find(function (m) { return m.key === invItem.key; });
+      if (meta) grid.appendChild(createFormCard(meta, invItem));
+    });
   }
 
   function createButtonCard(meta, invItem) {
@@ -411,6 +520,8 @@ document.addEventListener('DOMContentLoaded', function () {
   function renderAllFromInventory() {
     renderInventorySummary();
     renderFontSection();
+    renderNavBgSection();
+    renderFormControls();
     renderSolidButtons();
     renderSubtleButtons();
     renderOutlineButtons();
@@ -452,6 +563,47 @@ document.addEventListener('DOMContentLoaded', function () {
       theme = TGiPassTheme.updateFont(currentScope, 'nav', navSelect.value);
       updateFontPreview();
       showToast('Navigation font updated' + scopeToastSuffix());
+    });
+  }
+
+  function initNavBgControls() {
+    navBgSectionEl.addEventListener('input', function (e) {
+      var input = e.target;
+      if (input.type !== 'color') return;
+      var prop = input.getAttribute('data-prop');
+      if (!prop) return;
+      var value = input.value;
+      input.nextElementSibling.textContent = value;
+      theme = TGiPassTheme.updateNav(currentScope, prop, value);
+      updateNavBgPreview();
+      showToast('Menubar background updated — applied to all project pages');
+    });
+
+    document.getElementById('du-reset-nav-btn').addEventListener('click', function () {
+      if (!confirm('Reset menubar and top navigation colors to defaults on all project pages?')) return;
+
+      TGiPassTheme.resetGlobalNav();
+      theme = TGiPassTheme.loadThemeForScope(currentScope);
+      TGiPassTheme.applyTheme(theme);
+      renderNavBgSection();
+      showToast('Menubar colors reset — applied to all project pages');
+    });
+  }
+
+  function initFormGrid() {
+    var grid = document.getElementById('du-form-grid');
+    if (!grid) return;
+    grid.addEventListener('input', function (e) {
+      var input = e.target;
+      if (input.type !== 'color') return;
+      var card = input.closest('[data-form-key]');
+      if (!card) return;
+      var key = card.getAttribute('data-form-key');
+      var prop = input.getAttribute('data-prop');
+      var value = input.value;
+      input.nextElementSibling.textContent = value;
+      theme = TGiPassTheme.updateForm(currentScope, key, prop, value);
+      showToast('.' + (key === 'input' ? 'form-control' : key === 'select' ? 'form-select' : 'form-check-input') + ' updated' + scopeToastSuffix());
     });
   }
 
@@ -524,6 +676,8 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     updateScopeBadge();
     renderFontSection();
+    renderNavBgSection();
+    renderFormControls();
     renderSolidButtons();
     showToast('Theme reset for: ' + TGiPassTheme.scopeLabel(currentScope));
   });
@@ -537,8 +691,11 @@ document.addEventListener('DOMContentLoaded', function () {
   theme = TGiPassTheme.loadThemeForScope(currentScope);
   TGiPassTheme.applyTheme(theme);
   initFontControls();
+  initNavBgControls();
+  initFormGrid();
   initButtonGrid();
   updateScopeBadge();
+  renderNavBgSection();
 
   loadInventoryForScope(currentScope).then(function () {
     renderAllFromInventory();

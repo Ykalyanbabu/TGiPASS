@@ -379,7 +379,7 @@
 
           <div class="card mb-4 d-none" id="du-font-section">
 
-            <div class="card-header"><h6 class="card-title mb-0">Fonts <span class="du-section-count">on this page</span></h6></div>
+            <div class="card-header"><h6 class="card-title mb-0">Fonts <span class="du-section-count">for selected scope</span></h6></div>
 
             <div class="card-body">
 
@@ -420,6 +420,71 @@
               </div>
 
             </div>
+
+          </div>
+
+
+
+          <!-- Menubar & Navigation Background -->
+
+          <div class="card mb-4" id="du-nav-bg-section">
+
+            <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <h6 class="card-title mb-0">Menubar &amp; Navigation Background <span class="du-section-count">all project pages</span></h6>
+              <button type="button" class="btn btn-sm btn-warning" id="du-reset-nav-btn">Reset Menubar Colors</button>
+            </div>
+
+            <div class="card-body">
+
+              <p class="du-font-hint small text-body mb-3" id="du-nav-bg-hint"></p>
+
+              <div class="row g-4 align-items-start">
+
+                <div class="col-md-4" id="du-topnav-bg-col">
+
+                  <label class="form-label">Menubar Background <code>--tgipass-topnav-bg</code></label>
+
+                  <div class="du-controls px-0" id="du-topnav-bg-controls"></div>
+
+                </div>
+
+                <div class="col-md-4" id="du-menubar-bg-col">
+
+                  <label class="form-label">Sidebar Background <code>--tgipass-menubar-bg</code></label>
+
+                  <div class="du-controls px-0" id="du-menubar-bg-controls"></div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                  <div class="du-nav-bg-preview" id="du-nav-bg-preview">
+
+                    <div class="du-topnav-sample" id="du-topnav-sample">Top Menu Bar</div>
+
+                    <div class="du-menubar-sample" id="du-menubar-sample">Sidebar Menubar</div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <!-- Form Controls -->
+
+          <div class="d-none" id="du-form-section">
+
+            <h6 class="du-section-title">Form Controls <span class="du-section-count" id="du-form-count"></span></h6>
+
+            <p class="text-body mb-3 small">Inputs, dropdowns, checkboxes and radios found on this page. Change border, background, text and focus colours — applies to every matching control in the selected scope.</p>
+
+            <div class="row g-3 mb-4" id="du-form-grid"></div>
 
           </div>
 

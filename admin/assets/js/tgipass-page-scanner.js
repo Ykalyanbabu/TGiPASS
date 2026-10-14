@@ -67,10 +67,18 @@
     var badges = {};
     var cards = 0;
     var forms = 0;
+    var formControls = {
+      input: { key: 'input', className: 'form-control', count: 0 },
+      select: { key: 'select', className: 'form-select', count: 0 },
+      check: { key: 'check', className: 'form-check-input', count: 0 }
+    };
 
     classStrings.forEach(function (classStr) {
       if (/\bcard\b/.test(classStr)) cards++;
-      if (/\bform-label\b/.test(classStr) || /\bform-control\b/.test(classStr) || /\bform-select\b/.test(classStr)) forms++;
+      if (/\bform-label\b/.test(classStr) || /\bform-control\b/.test(classStr) || /\bform-select\b/.test(classStr) || /\bform-check-input\b/.test(classStr)) forms++;
+      if (/\bform-control\b/.test(classStr)) formControls.input.count++;
+      if (/\bform-select\b/.test(classStr) || /\bselectpicker\b/.test(classStr) || /\bbootstrap-select\b/.test(classStr)) formControls.select.count++;
+      if (/\bform-check-input\b/.test(classStr)) formControls.check.count++;
 
       TYPOGRAPHY_CLASSES.forEach(function (tc) {
         if (new RegExp('\\b' + tc + '\\b').test(classStr)) {
@@ -156,6 +164,7 @@
         hasSidebar: hasSidebar,
         inlineFont: inlineFont ? inlineFont[1].trim() : null
       },
+      formControls: Object.keys(formControls).map(function (k) { return formControls[k]; }).filter(function (item) { return item.count > 0; }),
       stats: {
         cards: cards,
         forms: forms,
@@ -175,6 +184,7 @@
       combos: {},
       typography: {},
       badges: {},
+      formControls: {},
       fonts: { hasBody: true, hasNav: false, hasHeader: false, hasSidebar: false, inlineFont: null },
       stats: { cards: 0, forms: 0, totalButtons: 0 }
     };
@@ -196,6 +206,10 @@
           if (!merged[type][id]) merged[type][id] = Object.assign({}, item);
           else merged[type][id].count += item.count;
         });
+      });
+      (inv.formControls || []).forEach(function (item) {
+        if (!merged.formControls[item.key]) merged.formControls[item.key] = Object.assign({}, item);
+        else merged.formControls[item.key].count += item.count;
       });
       inv.combos.forEach(function (c) {
         if (!merged.combos[c.key]) merged.combos[c.key] = Object.assign({}, c);
@@ -220,6 +234,7 @@
       combos: Object.keys(merged.combos).map(function (k) { return merged.combos[k]; }).sort(function (a, b) { return b.count - a.count; }),
       typography: Object.keys(merged.typography).map(function (k) { return merged.typography[k]; }),
       badges: Object.keys(merged.badges).map(function (k) { return merged.badges[k]; }),
+      formControls: Object.keys(merged.formControls).map(function (k) { return merged.formControls[k]; }),
       fonts: merged.fonts,
       stats: merged.stats
     };
@@ -286,6 +301,7 @@
       combos: [],
       typography: [],
       badges: [],
+      formControls: [],
       fonts: { hasBody: true, hasNav: false, hasHeader: false, hasSidebar: false, inlineFont: null },
       stats: { cards: 0, forms: 0, totalButtons: 0 }
     };
