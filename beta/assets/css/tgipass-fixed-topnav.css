@@ -1,0 +1,63 @@
+/**
+ * Fixed primary menu bar (uh-topnav) under the app header — all pages.
+ * Vertical desktop: left sidebar stays fixed (unchanged). Vertical ≤991px: top bar fixed.
+ */
+
+:root {
+  --tgipass-uh-topnav-height: 56px;
+}
+
+/* Horizontal: top menu fixed below header */
+html[data-tgipass-menu-layout="horizontal"] header.uh-topnav,
+html[data-tgipass-menu-layout="horizontal"] .uh-topnav {
+  position: fixed !important;
+  top: var(--app-header-height, 70px) !important;
+  left: 0;
+  right: 0;
+  width: 100% !important;
+  margin-top: 0 !important;
+  z-index: 8;
+}
+
+html[data-tgipass-menu-layout="horizontal"] .page-layout {
+  padding-top: calc(var(--app-header-height, 70px) + var(--tgipass-uh-topnav-height, 56px));
+}
+
+html[data-tgipass-menu-layout="horizontal"] nav.breadcrumb {
+  margin-top: 0;
+}
+
+html[data-tgipass-menu-layout="horizontal"] main.app-wrapper,
+html[data-tgipass-menu-layout="horizontal"] .app-wrapper {
+  margin-top: 0 !important;
+}
+
+/* Vertical desktop: header padding only (sidebar is fixed on the left) */
+@media (min-width: 992px) {
+  html[data-tgipass-menu-layout="vertical"] .page-layout {
+    padding-top: var(--app-header-height, 70px);
+  }
+}
+
+/* Vertical tablet/mobile: horizontal menu strip fixed under header */
+@media (max-width: 991.98px) {
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav {
+    position: fixed !important;
+    top: var(--app-header-height, 70px) !important;
+    left: 0;
+    right: 0;
+    width: 100% !important;
+    margin-top: 0 !important;
+    z-index: 8;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .page-layout {
+    padding-top: calc(var(--app-header-height, 70px) + var(--tgipass-uh-topnav-height, 56px));
+  }
+
+  html[data-tgipass-menu-layout="vertical"] main.app-wrapper,
+  html[data-tgipass-menu-layout="vertical"] .app-wrapper {
+    margin-top: 0 !important;
+  }
+}

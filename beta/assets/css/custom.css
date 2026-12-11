@@ -1,0 +1,29 @@
+@import url('tgipass-theme.css');
+@import url('tgipass-fixed-topnav.css');
+@import url('tgipass-app-themes.css');
+@import url('tgipass-page-builder.css');
+@import url('tgipass-dashboard.css');
+@import url('tgipass-form-layout.css');
+@import url('tgipass-form-responsive.css');
+@import url('tgipass-mobile-global.css');
+@import url('uh-vertical-sidebar.css');
+@import url('dynamicui.css');
+@import url('dynamicui-panel.css');
+
+/* Root rem scale; dashboard text size is driven by --tgipass-base-font-size (Dynamic UI) */
+html {
+  font-size: 16px;
+}
+
+/* Target the generated Lucide SVG */
+.row.maindashboardcard .btn svg {
+  display: inline-block;
+  margin-left: 4px;
+  animation: arrowSlide 0.9s ease-in-out infinite;
+}
+
+@keyframes arrowSlide {
+  0%   { transform: translateX(0); opacity: 1; }
+  50%  { transform: translateX(8px); opacity: 0.6; }
+  100% { transform: translateX(0); opacity: 1; }
+}

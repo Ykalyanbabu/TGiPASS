@@ -1,0 +1,318 @@
+/**
+ * Application theme surfaces + Dynamic UI preview cards.
+ */
+
+:root {
+  --tgipass-app-body-bg: #EBF3F4;
+  --tgipass-app-card-bg: #ffffff;
+  --tgipass-app-card-border: #d1d5db;
+  --tgipass-app-text: #1f2937;
+  --tgipass-app-muted: #6b7280;
+  --tgipass-app-link: #0D919C;
+  --tgipass-app-header-bg: #ffffff;
+  --tgipass-app-table-stripe: #f3f4f6;
+  --tgipass-app-icon: #374151;
+  --tgipass-menu-hover-text: #0f766e;
+  --tgipass-menu-active-text: #0f766e;
+}
+
+body {
+  background-color: var(--tgipass-app-body-bg) !important;
+  color: var(--tgipass-app-text);
+}
+
+body,
+.maindashboardcard .card,
+.card:not(.du-app-theme-card),
+.table,
+.form-control,
+.form-select {
+  color: var(--tgipass-app-text);
+}
+
+.app-wrapper {
+  background-color: transparent;
+}
+
+header.app-header,
+.app-header {
+  background-color: var(--tgipass-app-header-bg) !important;
+}
+
+.card:not(.du-inventory-card) {
+  background-color: var(--tgipass-app-card-bg);
+  border-color: var(--tgipass-app-card-border);
+}
+
+.table > :not(caption) > * > * {
+  border-color: var(--tgipass-app-card-border);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-bg-type: var(--tgipass-app-table-stripe);
+  background-color: var(--tgipass-app-table-stripe);
+}
+
+a:not(.btn):not(.uh-menu a):not(.uh-submenu a) {
+  color: var(--tgipass-app-link);
+}
+
+.text-muted,
+.text-body-secondary {
+  color: var(--tgipass-app-muted) !important;
+}
+
+.uh-menu a svg,
+.uh-menu a i {
+  color: currentColor;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .uh-menu a:hover {
+    background: var(--tgipass-menu-hover-bg, #e6fffa);
+    color: var(--tgipass-menu-hover-text, #0f766e);
+  }
+
+  .uh-submenu a:hover {
+    background: var(--tgipass-menu-hover-bg, #f1f5f9);
+    color: var(--tgipass-menu-hover-text, #0f766e);
+  }
+}
+
+.uh-menu a.active {
+  color: var(--tgipass-menu-active-text, #0f766e);
+}
+
+.uh-submenu a.active {
+  background: var(--tgipass-menu-active-bg, #ccfbf1);
+  color: var(--tgipass-menu-active-text, #0f766e);
+}
+
+/* Classic Theme — burgundy gradient (replaces bright red stops #dc2626 / #f87171) */
+html[data-tgipass-app-theme="classic"] {
+  --tw-gradient-from: #7f1d1d;
+  --tw-gradient-via: #991b1b;
+  --tw-gradient-to: #450a0a;
+}
+
+html[data-tgipass-app-theme="classic"] .dynamicui-page .du-hero {
+  background: linear-gradient(
+    135deg,
+    var(--tw-gradient-from) 0%,
+    var(--tw-gradient-via) 52%,
+    var(--tw-gradient-to) 100%
+  );
+}
+
+html[data-tgipass-app-theme="classic"] .dpb-hero {
+  background: linear-gradient(
+    135deg,
+    var(--tw-gradient-from) 0%,
+    var(--tw-gradient-via) 52%,
+    var(--tw-gradient-to) 100%
+  );
+}
+
+html[data-tgipass-app-theme="classic"] .tgipass-chatbot-header {
+  background: linear-gradient(
+    115deg,
+    var(--tw-gradient-from) 10%,
+    var(--tw-gradient-via) 55%,
+    var(--tw-gradient-to) 100%
+  );
+}
+
+html[data-tgipass-app-theme="galaxy"] .form-control,
+html[data-tgipass-app-theme="galaxy"] .form-select {
+  color-scheme: dark;
+}
+
+html[data-tgipass-color-scheme="dark"] .form-control,
+html[data-tgipass-color-scheme="dark"] .form-select {
+  color-scheme: dark;
+}
+
+html[data-tgipass-color-scheme="dark"] .form-control:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+html[data-tgipass-color-scheme="dark"] .form-select,
+html[data-tgipass-color-scheme="dark"] textarea.form-control {
+  background-color: var(--tgipass-app-card-bg);
+  color: var(--tgipass-app-text);
+  border-color: var(--tgipass-app-card-border);
+}
+
+html[data-tgipass-color-scheme="dark"] .form-control::placeholder,
+html[data-tgipass-color-scheme="dark"] textarea.form-control::placeholder {
+  color: var(--tgipass-app-muted);
+  opacity: 1;
+}
+
+html[data-tgipass-color-scheme="dark"] .tgipass-du-panel,
+html[data-tgipass-color-scheme="dark"] .du-panel-root .card {
+  color: var(--tgipass-app-text);
+}
+
+/* ——— Light / Dark mode toggle ——— */
+.du-color-scheme-segment {
+  display: inline-flex;
+  width: 100%;
+  max-width: 360px;
+  padding: 4px;
+  gap: 4px;
+  border-radius: 12px;
+  background: var(--tgipass-app-table-stripe, #f3f4f6);
+  border: 1px solid var(--tgipass-app-card-border, #d1d5db);
+}
+
+.du-color-scheme-btn {
+  flex: 1 1 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--tgipass-app-muted, #6b7280);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.du-color-scheme-btn__icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.du-color-scheme-btn:hover {
+  color: var(--tgipass-app-text, inherit);
+}
+
+.du-color-scheme-btn.is-active {
+  background: var(--tgipass-app-card-bg, #fff);
+  color: var(--tgipass-app-text, #1f2937);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ——— Dynamic UI theme cards ——— */
+.du-app-theme-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (min-width: 576px) {
+  .du-app-theme-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .du-app-theme-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.du-app-theme-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 2px solid var(--bs-border-color, #dee2e6);
+  border-radius: 12px;
+  background: var(--bs-body-bg, #fff);
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.du-app-theme-card:hover {
+  border-color: var(--tgipass-btn-primary-bg, #0D919C);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.du-app-theme-card.is-selected {
+  border-color: var(--tgipass-btn-primary-bg, #0D919C);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--tgipass-btn-primary-bg, #0D919C) 35%, transparent);
+}
+
+.du-app-theme-card__check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--tgipass-btn-primary-bg, #0D919C);
+  color: #fff;
+  font-size: 12px;
+  line-height: 22px;
+  text-align: center;
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.du-app-theme-card.is-selected .du-app-theme-card__check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.du-app-theme-card__preview {
+  display: block;
+  height: 52px;
+  width: 100%;
+}
+
+.du-app-theme-card__body {
+  padding: 0.65rem 0.75rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.du-app-theme-card__title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--tgipass-app-text, inherit);
+}
+
+.du-app-theme-card__tag {
+  font-size: 0.7rem;
+  color: var(--tgipass-app-muted, #6b7280);
+  line-height: 1.2;
+}
+
+.du-app-theme-card__swatches {
+  display: flex;
+  gap: 4px;
+  margin-top: 0.25rem;
+}
+
+.du-app-theme-card__swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+/* Mobile-only refinements (desktop grids unchanged above) */
+@media (max-width: 575.98px) {
+  #du-app-theme-section .card-body,
+  .tgipass-du-panel #du-app-theme-section .card-body {
+    overflow-x: hidden;
+  }
+
+  .du-color-scheme-row {
+    width: 100%;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,306 @@
+/**
+ * Shell layout modes, sidebar visibility, semi-box, scrollable chrome.
+ */
+
+/* Sidebar profile block */
+.tgipass-sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin: 0.5rem 0.75rem 0.75rem;
+  border-radius: 12px;
+  background: rgba(13, 145, 156, 0.08);
+  border: 1px solid rgba(13, 145, 156, 0.12);
+}
+
+.tgipass-sidebar-profile__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0d919c;
+  flex-shrink: 0;
+}
+
+.tgipass-sidebar-profile__meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tgipass-sidebar-profile__name {
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
+
+html[data-tgipass-sidebar-visible="hide"] .app-menubar {
+  visibility: hidden !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+html[data-tgipass-sidebar-visible="hide"] {
+  --app-sidebar-width: 0px !important;
+}
+
+/* Two-column & semi-box: show UrbanHub sidebar */
+html[data-tgipass-shell-layout="two-column"] .app-menubar,
+html[data-tgipass-shell-layout="semi-box"] .app-menubar {
+  visibility: visible;
+  pointer-events: auto;
+}
+
+html[data-tgipass-shell-layout="horizontal"] .app-menubar,
+html[data-tgipass-shell-layout="vertical"] .app-menubar {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+html[data-tgipass-shell-layout="horizontal"],
+html[data-tgipass-shell-layout="vertical"] {
+  --app-sidebar-width: 0px;
+}
+
+html[data-tgipass-shell-layout="two-column"][data-tgipass-sidebar-visible="show"],
+html[data-tgipass-shell-layout="semi-box"][data-tgipass-sidebar-visible="show"] {
+  --app-sidebar-width: 260px;
+}
+
+/* Semi-box content container */
+html[data-tgipass-shell-layout="semi-box"] main.app-wrapper > .container-fluid,
+html[data-tgipass-shell-layout="semi-box"] main.app-wrapper > .container {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.25rem 1.5rem;
+  border-radius: 16px;
+  background: var(--bs-body-bg);
+  box-shadow:
+    0 4px 24px rgba(8, 54, 58, 0.08),
+    inset 0 0 0 1px rgba(13, 145, 156, 0.08);
+}
+
+/* Two-column: nav column + content emphasis */
+html[data-tgipass-shell-layout="two-column"] .page-layout {
+  display: block;
+}
+
+/* Scrollable layout chrome */
+html[data-tgipass-layout-position="scrollable"] header.app-header {
+  position: relative;
+  width: 100%;
+}
+
+html[data-tgipass-layout-position="scrollable"] header.uh-topnav,
+html[data-tgipass-layout-position="scrollable"] .uh-topnav {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+
+html[data-tgipass-layout-position="scrollable"] main.app-wrapper {
+  margin-top: 0;
+}
+
+html[data-tgipass-layout-position="scrollable"] .app-menubar {
+  position: relative;
+  height: auto;
+  min-height: 100vh;
+}
+
+@media (max-width: 991.98px) {
+  html[data-tgipass-shell-layout="two-column"],
+  html[data-tgipass-shell-layout="semi-box"] {
+    --app-sidebar-width: 0px;
+  }
+
+  html[data-tgipass-shell-layout="two-column"] .app-menubar.open,
+  html[data-tgipass-shell-layout="semi-box"] .app-menubar.open {
+    --app-sidebar-width: 260px;
+  }
+}
+
+/* Dynamic UI layout thumbnails */
+.du-shell-layout-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (min-width: 480px) {
+  .du-shell-layout-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.du-shell-layout-option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+  padding: 0.5rem;
+  border: 2px solid rgba(13, 145, 156, 0.15);
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.du-shell-layout-option:hover {
+  border-color: rgba(13, 145, 156, 0.45);
+}
+
+.du-shell-layout-option.is-selected {
+  border-color: #0d919c;
+  box-shadow: 0 0 0 1px #0d919c;
+}
+
+.du-shell-layout-option__check {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: #0d919c;
+  color: #fff;
+  font-size: 0.7rem;
+  line-height: 1.25rem;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.du-shell-layout-option.is-selected .du-shell-layout-option__check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.du-shell-layout-option__label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #08363a;
+  line-height: 1.2;
+}
+
+.du-shell-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+  background: #e8f6f7;
+  border: 1px solid rgba(13, 145, 156, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.du-shell-thumb--vertical::before,
+.du-shell-thumb--vertical::after {
+  content: "";
+  position: absolute;
+  background: #0d919c;
+  border-radius: 2px;
+}
+
+.du-shell-thumb--vertical::before {
+  left: 0;
+  top: 0;
+  width: 28%;
+  height: 100%;
+  opacity: 0.85;
+}
+
+.du-shell-thumb--vertical::after {
+  right: 8%;
+  top: 18%;
+  width: 55%;
+  height: 64%;
+  background: #fff;
+  opacity: 0.95;
+}
+
+.du-shell-thumb--horizontal::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 22%;
+  background: #0d919c;
+  opacity: 0.85;
+}
+
+.du-shell-thumb--horizontal::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  top: 30%;
+  width: 84%;
+  height: 58%;
+  background: #fff;
+  border-radius: 2px;
+}
+
+.du-shell-thumb--two-column::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 32%;
+  height: 100%;
+  background: #034c52;
+  opacity: 0.9;
+}
+
+.du-shell-thumb--two-column::after {
+  content: "";
+  position: absolute;
+  right: 6%;
+  top: 12%;
+  width: 56%;
+  height: 76%;
+  background: #fff;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+.du-shell-thumb--semi-box::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 26%;
+  height: 100%;
+  background: #056770;
+  opacity: 0.88;
+}
+
+.du-shell-thumb--semi-box::after {
+  content: "";
+  position: absolute;
+  right: 10%;
+  top: 20%;
+  width: 50%;
+  height: 55%;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(8, 54, 58, 0.15);
+}
+
+.du-profile-avatar-preview {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0d919c;
+}

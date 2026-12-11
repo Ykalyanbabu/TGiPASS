@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0D919C">
+  <title>Dynamic Page Builder — TGiPASS</title>
+  <link rel="stylesheet" href="assets/libs/flaticon/css/all/all.css">
+  <link rel="stylesheet" href="assets/libs/lucide/lucide.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <link rel="stylesheet" href="assets/css/tgipass-page-builder.css">
+</head>
+<body class="dynamic-page-builder-page">
+  <div class="page-layout">
+    <header class="uh-topnav">
+      <div class="uh-left">
+        <ul class="uh-menu">
+          <li><a href="index.html"><i data-lucide="home"></i> Dashboard</a></li>
+          <li><a href="dynamicui.html"><i data-lucide="palette"></i> Dynamic UI</a></li>
+          <li><a class="active" href="dynamic-page-builder.html"><i data-lucide="layout-template"></i> Page Builder</a></li>
+        </ul>
+      </div>
+    </header>
+    <main class="app-wrapper">
+      <div class="container-fluid py-3">
+        <div class="dpb-page-header">
+          <h1 class="h4 mb-1">Dynamic Page Builder</h1>
+          <p class="mb-0 small opacity-90">Create configuration-driven pages for any module — select controls, edit labels, preview, and publish to navigation.</p>
+        </div>
+
+        <div class="card mb-3">
+          <div class="card-body">
+            <div class="row g-3 align-items-end">
+              <div class="col-md-4">
+                <label class="form-label" for="dpb-module">Module</label>
+                <select class="form-select" id="dpb-module"></select>
+                <p class="small text-muted mb-0 mt-1" id="dpb-module-pages"></p>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label" for="dpb-title">Page title</label>
+                <input type="text" class="form-control" id="dpb-title" placeholder="e.g. New Policy Application">
+              </div>
+              <div class="col-md-2">
+                <label class="form-label" for="dpb-columns">Columns</label>
+                <select class="form-select" id="dpb-columns">
+                  <option value="1">1 column</option>
+                  <option value="2">2 columns</option>
+                  <option value="3" selected>3 columns (default)</option>
+                  <option value="4">4 columns</option>
+                  <option value="5">5 columns</option>
+                </select>
+              </div>
+              <div class="col-md-2 d-flex gap-2 flex-wrap">
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="dpb-new-page">New</button>
+                <button type="button" class="btn btn-warning btn-sm" id="dpb-save-draft">Save draft</button>
+                <button type="button" class="btn btn-primary btn-sm" id="dpb-publish">Publish</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dpb-layout">
+          <aside class="dpb-panel">
+            <div class="dpb-panel__head">UI Kit controls</div>
+            <div class="dpb-panel__body">
+              <div class="dpb-catalog" id="dpb-catalog"></div>
+            </div>
+          </aside>
+
+          <section class="dpb-panel dpb-canvas-wrap">
+            <div class="dpb-panel__head">Page canvas &amp; field list</div>
+            <div class="dpb-panel__body">
+              <div id="dpb-field-list" class="mb-3"></div>
+              <div class="dpb-canvas" id="dpb-canvas" aria-label="Drop zone"></div>
+            </div>
+          </section>
+
+          <aside class="dpb-panel">
+            <div class="dpb-panel__head">Field properties</div>
+            <div class="dpb-panel__body" id="dpb-properties"></div>
+            <div class="dpb-panel__head mt-2">Live preview</div>
+            <div class="dpb-panel__body dpb-preview-card" id="dpb-preview"></div>
+          </aside>
+        </div>
+
+        <div class="card mt-3">
+          <div class="card-header"><h6 class="mb-0">Saved pages</h6></div>
+          <div class="card-body" id="dpb-saved-list"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="dpb-toast" id="dpb-toast" role="status"></div>
+
+  <script src="assets/libs/global/global.min.js"></script>
+  <script src="assets/js/tgipass-modules.js"></script>
+  <script src="assets/js/tgipass-dynamic-pages-store.js"></script>
+  <script src="assets/js/tgipass-page-builder-catalog.js"></script>
+  <script src="assets/js/tgipass-dynamic-page-render.js"></script>
+  <script src="assets/js/tgipass-dynamic-nav.js"></script>
+  <script src="assets/js/tgipass-form-layout.js"></script>
+  <script src="assets/js/tgipass-page-builder.js"></script>
+  <script src="assets/js/appSettings.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+</html>

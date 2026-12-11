@@ -1,0 +1,277 @@
+/**
+ * Mobile / tablet responsiveness — all application forms (main.app-wrapper).
+ * Scoped with data-tgipass-form-layout on <html> (set by tgipass-form-layout.js).
+ */
+
+html[data-tgipass-form-layout="true"] {
+  overflow-x: clip;
+}
+
+html[data-tgipass-form-layout="true"] .page-layout {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+  box-sizing: border-box;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper > .row,
+html[data-tgipass-form-layout="true"] main.app-wrapper .container,
+html[data-tgipass-form-layout="true"] main.app-wrapper .container-fluid {
+  max-width: 100%;
+  min-width: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card {
+  max-width: 100%;
+  min-width: 0;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card-body {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: none;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Primary application form grids */
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row:not(.tgipass-built-form),
+html[data-tgipass-form-layout="true"] main.app-wrapper .card form.row:not(.tgipass-built-form),
+html[data-tgipass-form-layout="true"] main.app-wrapper .card .card-body form.row:not(.tgipass-built-form) {
+  display: grid !important;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin-left: 0;
+  margin-right: 0;
+  grid-template-columns: repeat(var(--tgipass-form-cols, 3), minmax(0, 1fr));
+  column-gap: var(--bs-gutter-x, 1rem);
+  row-gap: var(--bs-gutter-y, 0.75rem);
+  --bs-gutter-x: 1rem;
+  --bs-gutter-y: 0.75rem;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > [class*="col-"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > .col {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  flex: none !important;
+  padding-left: calc(var(--bs-gutter-x, 1rem) * 0.5);
+  padding-right: calc(var(--bs-gutter-x, 1rem) * 0.5);
+  box-sizing: border-box;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row:not(.tgipass-built-form) > :not([class*="col-"]):not(.col) {
+  grid-column: 1 / -1;
+  max-width: 100%;
+  min-width: 0;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > [class*="col-12"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > .col-12 {
+  grid-column: 1 / -1;
+}
+
+/* Nested rows inside form columns (e.g. radio groups) */
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row [class*="col-"] > .row {
+  margin-left: 0;
+  margin-right: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row [class*="col-"] > .row > [class*="col-"] {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Fields & labels */
+html[data-tgipass-form-layout="true"] main.app-wrapper form .form-label,
+html[data-tgipass-form-layout="true"] main.app-wrapper form label.form-label {
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  max-width: 100%;
+  line-height: 1.35;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form .form-control,
+html[data-tgipass-form-layout="true"] main.app-wrapper form .form-select,
+html[data-tgipass-form-layout="true"] main.app-wrapper form textarea.form-control,
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="file"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="date"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="datetime-local"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="time"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="number"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="email"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="tel"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form input[type="url"] {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form .input-group {
+  flex-wrap: wrap;
+  max-width: 100%;
+  width: 100%;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form .input-group > .form-control,
+html[data-tgipass-form-layout="true"] main.app-wrapper form .input-group > .form-select {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Validation */
+html[data-tgipass-form-layout="true"] main.app-wrapper form .valid-feedback,
+html[data-tgipass-form-layout="true"] main.app-wrapper form .invalid-feedback {
+  display: block;
+  max-width: 100%;
+  font-size: 0.8125rem;
+  word-wrap: break-word;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form.was-validated .form-control:invalid,
+html[data-tgipass-form-layout="true"] main.app-wrapper form.was-validated .form-select:invalid {
+  margin-bottom: 0.25rem;
+}
+
+/* Checkboxes / radios */
+html[data-tgipass-form-layout="true"] main.app-wrapper form .form-check {
+  max-width: 100%;
+  padding-left: 1.75em;
+}
+
+/* Page Builder / built pages: inline Yes–No radios stay horizontal */
+html[data-tgipass-form-layout="true"] main.app-wrapper form.tgipass-built-form .tgipass-dyn-radio-group .form-check {
+  padding-left: 0;
+  max-width: none;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form.tgipass-built-form .tgipass-dyn-radio-group .form-check-input {
+  float: none;
+  margin-left: 0;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper form .form-check-label {
+  word-wrap: break-word;
+}
+
+/* Action rows */
+html[data-tgipass-form-layout="true"] main.app-wrapper form .d-flex,
+html[data-tgipass-form-layout="true"] main.app-wrapper form .btn-group,
+html[data-tgipass-form-layout="true"] main.app-wrapper .card-footer .d-flex {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  max-width: 100%;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card-footer .btn,
+html[data-tgipass-form-layout="true"] main.app-wrapper form .btn {
+  max-width: 100%;
+}
+
+/* Tables inside form cards */
+html[data-tgipass-form-layout="true"] main.app-wrapper .card-body table {
+  width: 100%;
+  max-width: 100%;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card-body .table-responsive {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Section headings inside forms */
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > h1,
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > h2,
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > h3,
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > h4,
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > h5,
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > h6,
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > p {
+  grid-column: 1 / -1;
+  margin-bottom: 0.5rem;
+}
+
+/* Tablet: 2 columns max */
+@media (max-width: 991.98px) {
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.row {
+    grid-template-columns: repeat(min(var(--tgipass-form-cols, 3), 2), minmax(0, 1fr));
+  }
+}
+
+/* Mobile: single column */
+@media (max-width: 575.98px) {
+  html[data-tgipass-form-layout="true"] main.app-wrapper {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.tgipass-built-form .form-control,
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.tgipass-built-form .form-select,
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.tgipass-built-form textarea.form-control {
+    font-size: max(16px, 1rem);
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.tgipass-built-form .btn:not(.btn-sm):not(.btn-link) {
+    min-height: 2.5rem;
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.row {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.65rem;
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.row > [class*="col-"],
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.row > .col {
+    grid-column: 1 / -1;
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.row [class*="col-"] > .row > [class*="col-"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper form .form-control,
+  html[data-tgipass-form-layout="true"] main.app-wrapper form .form-select {
+    font-size: max(16px, 1rem);
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper form .btn:not(.btn-sm):not(.btn-link) {
+    min-height: 2.5rem;
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper .card-header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
+
+/* Small phones in landscape */
+@media (max-width: 767.98px) {
+  html[data-tgipass-form-layout="true"] nav.breadcrumb {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  html[data-tgipass-form-layout="true"] nav.breadcrumb .btn {
+    white-space: normal;
+    text-align: center;
+  }
+}

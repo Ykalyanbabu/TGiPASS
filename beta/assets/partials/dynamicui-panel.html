@@ -1,0 +1,272 @@
+<div class="du-panel-root">
+  <div class="du-current-page-banner" id="du-current-page-banner" role="status">
+    <i data-lucide="scan-search" aria-hidden="true"></i>
+    <span>Scanned: <strong id="du-current-page-scan">—</strong></span>
+  </div>
+
+  <nav class="du-section-nav" aria-label="Jump to section">
+    <button type="button" data-du-scroll="du-app-theme-section">Themes</button>
+    <button type="button" data-du-scroll="du-menu-layout-section">Menu</button>
+    <button type="button" data-du-scroll="du-scope-card">Scope</button>
+    <button type="button" data-du-scroll="du-dashboard-layout-section">Dashboard</button>
+    <button type="button" data-du-scroll="du-project-customization-section">All pages</button>
+    <button type="button" data-du-scroll="du-nav-bg-section">Colors</button>
+  </nav>
+
+  <div class="card mb-3" id="du-app-theme-section">
+    <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <h6 class="card-title mb-0">Application theme</h6>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="du-reset-app-theme-btn">Reset to Default</button>
+    </div>
+    <div class="card-body">
+      <div class="du-color-scheme-row mb-3">
+        <span class="form-label d-block mb-2">Color mode</span>
+        <div class="du-color-scheme-segment" id="du-color-scheme-group" role="group" aria-label="Light or dark color mode">
+          <button type="button" class="du-color-scheme-btn" id="du-color-scheme-light" data-color-scheme="light" aria-pressed="false">
+            <span class="du-color-scheme-btn__icon" aria-hidden="true">☀</span>
+            Light Mode
+          </button>
+          <button type="button" class="du-color-scheme-btn" id="du-color-scheme-dark" data-color-scheme="dark" aria-pressed="false">
+            <span class="du-color-scheme-btn__icon" aria-hidden="true">☾</span>
+            Dark Mode
+          </button>
+        </div>
+        <p class="small text-body-secondary mb-0 mt-2">Works with any application theme below. Saved across all portal pages.</p>
+      </div>
+      <p class="small text-body-secondary mb-3">Choose a full application palette. Updates navigation, dashboard, forms, tables, and buttons instantly on every page.</p>
+      <div class="du-app-theme-grid" id="du-app-theme-grid" role="group" aria-label="Application themes"></div>
+    </div>
+  </div>
+
+  <div class="card mb-3" id="du-menu-layout-section">
+    <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <h6 class="card-title mb-0">Navigation Menu Layout</h6>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="du-reset-menu-layout-btn">Reset</button>
+    </div>
+    <div class="card-body">
+      <label class="form-label" for="du-menu-layout">Layout style</label>
+      <select class="form-select" id="du-menu-layout"></select>
+      <div class="du-nav-layout-preview mt-3" id="du-nav-layout-preview">
+        <div class="du-nav-layout-sample horizontal" id="du-nav-layout-sample">
+          <span class="du-nav-layout-header">Header</span>
+          <span class="du-nav-layout-bar" id="du-nav-layout-bar">Menu</span>
+          <span class="du-nav-layout-content">Content</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card mb-3 du-scope-card" id="du-scope-card">
+    <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <h6 class="card-title mb-0">Select scope &amp; load components</h6>
+      <span class="du-scope-badge" id="du-scope-badge">Total Project</span>
+    </div>
+    <div class="card-body">
+      <div class="row g-3 align-items-end">
+        <div class="col-12">
+          <label class="form-label" for="du-scope-type">Apply customization to</label>
+          <select class="form-select" id="du-scope-type">
+            <option value="global">Customization — All Project Pages</option>
+            <option value="specific" selected>Current / selected page or module</option>
+          </select>
+        </div>
+        <div class="col-12" id="du-scope-specific">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label" for="du-scope-module">Module</label>
+              <select class="form-select" id="du-scope-module"></select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="du-scope-page">Page</label>
+              <select class="form-select" id="du-scope-page"></select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="du-scope-hint mb-0 mt-3" id="du-scope-hint">Scanning page HTML for buttons, forms, cards, and tables.</p>
+    </div>
+  </div>
+
+  <div class="du-components-loader text-center py-4 d-none" id="du-components-loader">
+    <div class="spinner-border text-primary" role="status"></div>
+    <p class="mt-2 text-body mb-0 small">Scanning page components…</p>
+  </div>
+
+  <div id="du-components-body">
+    <div class="card mb-3 du-inventory-card" id="du-inventory-summary"></div>
+
+    <div class="card mb-3 d-none" id="du-font-section">
+      <div class="card-header"><h6 class="card-title mb-0">Fonts for selected scope</h6></div>
+      <div class="card-body">
+        <p class="du-font-hint small text-body mb-3" id="du-font-hint"></p>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label" for="du-font-body">Body font</label>
+            <select class="form-select" id="du-font-body"></select>
+          </div>
+          <div class="col-md-6" id="du-font-nav-col">
+            <label class="form-label" for="du-font-nav">Navigation font</label>
+            <select class="form-select" id="du-font-nav"></select>
+          </div>
+          <div class="col-12">
+            <div class="du-font-preview" id="du-font-preview">
+              <h5 class="mb-1">Sample heading</h5>
+              <p class="mb-1">Body preview</p>
+              <span class="du-nav-sample fw-semibold">Menu preview</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3" id="du-dashboard-layout-section">
+      <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <h6 class="card-title mb-0">Dashboard customization</h6>
+        <button type="button" class="btn btn-sm btn-warning" id="du-reset-layout-btn">Reset dashboard</button>
+      </div>
+      <div class="card-body">
+        <p class="du-font-hint small text-body mb-3" id="du-dashboard-layout-hint">Card columns, notification bar, spacing, and preview.</p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <label class="form-label" for="du-card-cols">Dashboard card columns</label>
+            <select class="form-select" id="du-card-cols"></select>
+          </div>
+          <div class="col-sm-6">
+            <label class="form-label" for="du-notify-cols">Notification bar width</label>
+            <select class="form-select" id="du-notify-cols"></select>
+          </div>
+          <div class="col-sm-6">
+            <label class="form-label" for="du-card-gap">Card spacing</label>
+            <select class="form-select" id="du-card-gap"></select>
+          </div>
+        </div>
+        <div class="du-layout-preview du-dashboard-grid-preview mt-3" id="du-dashboard-grid-preview">
+          <div class="du-dash-split-sample">
+            <div class="du-dash-notify-sample">Notify</div>
+            <div class="du-dash-main-sample">
+              <div class="du-dash-cards-sample" id="du-dash-cards-sample">
+                <span class="du-dash-card-sample"></span>
+                <span class="du-dash-card-sample"></span>
+                <span class="du-dash-card-sample"></span>
+              </div>
+            </div>
+          </div>
+          <small class="text-body d-block mt-2" id="du-split-summary"></small>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3" id="du-project-customization-section">
+      <div class="card-header">
+        <h6 class="card-title mb-0">Customization — application forms &amp; UI</h6>
+      </div>
+      <div class="card-body">
+        <p class="du-font-hint small text-body mb-3" id="du-layout-hint">Forms, tables, buttons, typography — applies per scope.</p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <label class="form-label" for="du-font-size">Text &amp; field font size</label>
+            <select class="form-select" id="du-font-size"></select>
+          </div>
+          <div class="col-sm-6">
+            <label class="form-label" for="du-form-cols">Application form columns</label>
+            <select class="form-select" id="du-form-cols"></select>
+          </div>
+          <div class="col-sm-6">
+            <label class="form-label" for="du-btn-height">Button height</label>
+            <select class="form-select" id="du-btn-height"></select>
+          </div>
+          <div class="col-sm-6">
+            <label class="form-label" for="du-btn-width">Button min width</label>
+            <select class="form-select" id="du-btn-width"></select>
+          </div>
+          <div class="col-sm-6">
+            <label class="form-label" for="du-btn-pad-x">Button horizontal padding</label>
+            <select class="form-select" id="du-btn-pad-x"></select>
+          </div>
+        </div>
+        <div class="du-layout-preview mt-3" id="du-layout-preview">
+          <p class="du-layout-preview-text mb-2" id="du-layout-preview-text">Sample body text.</p>
+          <input type="text" class="form-control mb-2 du-layout-preview-field" id="du-layout-preview-field" value="Sample field" aria-label="Preview field">
+          <div class="du-layout-preview-menu d-flex gap-2" id="du-layout-preview-menu">
+            <span class="du-layout-preview-chip horizontal">Dashboard</span>
+            <span class="du-layout-preview-chip horizontal">Reports</span>
+          </div>
+          <button type="button" class="btn btn-primary mt-2" id="du-layout-preview-btn">Preview button</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3" id="du-nav-bg-section">
+      <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <h6 class="card-title mb-0">Menubar &amp; navigation colors</h6>
+        <button type="button" class="btn btn-sm btn-warning" id="du-reset-nav-btn">Reset colors</button>
+      </div>
+      <div class="card-body">
+        <p class="du-font-hint small text-body mb-3" id="du-nav-bg-hint"></p>
+        <div class="row g-3">
+          <div class="col-md-6" id="du-topnav-bg-col">
+            <label class="form-label">Top / horizontal menu</label>
+            <div class="du-controls px-0" id="du-topnav-bg-controls"></div>
+          </div>
+          <div class="col-md-6" id="du-menubar-bg-col">
+            <label class="form-label">Sidebar / vertical menu</label>
+            <div class="du-controls px-0" id="du-menubar-bg-controls"></div>
+          </div>
+          <div class="col-12">
+            <label class="form-label">Menu links &amp; states</label>
+            <div class="du-controls px-0" id="du-menu-state-controls"></div>
+          </div>
+          <div class="col-12">
+            <div class="du-nav-bg-preview" id="du-nav-bg-preview">
+              <div class="du-topnav-sample" id="du-topnav-sample">Top Menu Bar</div>
+              <div class="du-menubar-sample" id="du-menubar-sample">Sidebar Menubar</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-none" id="du-form-section">
+      <h6 class="du-section-title">Form controls <span class="du-section-count" id="du-form-count"></span></h6>
+      <div class="row g-3 mb-3" id="du-form-grid"></div>
+    </div>
+
+    <div class="d-none" id="du-live-section">
+      <h6 class="du-section-title">Live buttons from page <span class="du-section-count" id="du-live-count"></span></h6>
+      <div class="row g-3 mb-3" id="du-live-grid"></div>
+    </div>
+
+    <div class="d-none" id="du-solid-section">
+      <h6 class="du-section-title">Solid buttons <span class="du-section-count" id="du-solid-count"></span></h6>
+      <div class="row g-3 mb-3" id="du-button-grid"></div>
+    </div>
+
+    <div class="d-none" id="du-subtle-section">
+      <h6 class="du-section-title">Subtle buttons <span class="du-section-count" id="du-subtle-count"></span></h6>
+      <div class="row g-3 mb-3" id="du-subtle-grid"></div>
+    </div>
+
+    <div class="d-none" id="du-outline-section">
+      <h6 class="du-section-title">Outline buttons <span class="du-section-count" id="du-outline-count"></span></h6>
+      <div class="row g-3 mb-3" id="du-outline-grid"></div>
+    </div>
+
+    <div class="d-none" id="du-utility-section">
+      <h6 class="du-section-title">Button utilities</h6>
+      <div class="card mb-3"><div class="card-body" id="du-utility-content"></div></div>
+    </div>
+
+    <div class="d-none" id="du-typo-section">
+      <h6 class="du-section-title">Typography &amp; text classes</h6>
+      <div class="row g-3 mb-3" id="du-typo-grid"></div>
+    </div>
+
+    <div class="du-actions d-flex flex-wrap gap-2 align-items-center justify-content-between">
+      <span class="text-body small">Changes apply instantly for the selected scope.</span>
+      <div class="d-flex gap-2">
+        <button type="button" class="btn btn-sm btn-warning" id="du-reset-btn">Reset scope</button>
+        <button type="button" class="btn btn-sm btn-primary" id="du-save-btn">Save theme</button>
+      </div>
+    </div>
+  </div>
+</div>

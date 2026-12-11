@@ -1,0 +1,543 @@
+/**
+ * TGiPASS — mobile & tablet responsiveness only.
+ * All rules live inside max-width media queries; desktop (default) is unchanged.
+ */
+
+/* ── Tablet and below ── */
+@media (max-width: 991.98px) {
+  html {
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  .page-layout {
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+
+  main.app-wrapper {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    width: calc(100% - 16px) !important;
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+    box-sizing: border-box;
+    overflow-x: clip;
+  }
+
+  nav.breadcrumb,
+  nav.breadcrumb.p-3,
+  nav.breadcrumb.mb-0 {
+    max-width: calc(100% - 16px) !important;
+    width: calc(100% - 16px) !important;
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  nav.breadcrumb .breadcrumb {
+    margin-bottom: 0;
+  }
+
+  .footer-wrapper {
+    max-width: 100%;
+    width: calc(100% - 16px) !important;
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+    box-sizing: border-box;
+  }
+
+  .app-header .app-header-inner {
+    padding-left: 8px;
+    padding-right: 8px;
+    min-width: 0;
+  }
+
+  .app-header-start {
+    min-width: 0;
+    flex: 1 1 auto;
+    overflow: hidden;
+  }
+
+  .app-header-end {
+    flex-shrink: 0;
+    gap: 0.35rem;
+  }
+
+  /* App header: logo readable beside action icons (override theme 25px mobile rule) */
+  header.app-header .app-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 0.35rem;
+    width: 100%;
+    min-width: 0;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  header.app-header .app-header-start {
+    display: flex;
+    align-items: center;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: calc(100% - 11rem);
+    overflow: hidden;
+    gap: 0.35rem;
+  }
+
+  header.app-header .app-header-brand {
+    display: flex !important;
+    align-items: center;
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  header.app-header .app-header-brand .navbar-brand-logo,
+  header.app-header .app-header-start form .navbar-brand-logo {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 100%;
+    line-height: 0;
+  }
+
+  header.app-header .app-header-brand .navbar-brand-logo img,
+  header.app-header .app-header-start .navbar-brand-logo img {
+    width: auto !important;
+    height: auto !important;
+    max-height: 40px;
+    max-width: min(168px, 48vw);
+    object-fit: contain;
+    object-position: left center;
+    display: block;
+  }
+
+  header.app-header .app-header-start > h6 {
+    display: none !important;
+  }
+
+  header.app-header .app-header-start form.d-xl-flex .navbar-brand-logo {
+    display: none !important;
+  }
+
+  header.app-header .app-header-end .btn-icon,
+  header.app-header .app-header-end .btn-md.btn-icon {
+    flex-shrink: 0;
+  }
+
+  main.app-wrapper .card,
+  main.app-wrapper .card-body,
+  main.app-wrapper .container-fluid,
+  main.app-wrapper .container {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  main.app-wrapper .card-body {
+    overflow-x: auto;
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  main.app-wrapper .table-responsive,
+  main.app-wrapper .tgipass-table-scroll {
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  main.app-wrapper .modal-dialog {
+    max-width: calc(100vw - 1.5rem);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] nav.breadcrumb,
+  html[data-tgipass-menu-layout="vertical"] main.app-wrapper,
+  html[data-tgipass-menu-layout="vertical"] .footer-wrapper {
+    margin-left: 8px !important;
+    width: calc(100% - 16px) !important;
+    max-width: 100% !important;
+  }
+
+  body.dynamicui-page main.app-wrapper,
+  html[data-tgipass-menu-layout="vertical"] body.dynamicui-page main.app-wrapper {
+    width: calc(100% - 16px) !important;
+    margin-left: 8px !important;
+  }
+
+  body.tgipass-tool-page main.app-wrapper,
+  body.tgipass-tool-page nav.breadcrumb {
+    width: calc(100% - 16px) !important;
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+  }
+
+  /* Breadcrumb: single row, scroll trail + compact Back (tablet & mobile) */
+  nav.breadcrumb,
+  nav.breadcrumb.p-3,
+  nav.breadcrumb.mb-0 {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 0.5rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    padding: 4px 10px !important;
+  }
+
+  nav.breadcrumb > ol.breadcrumb {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto !important;
+    max-width: 100%;
+    margin: 0;
+    padding: 0.4rem 0.65rem !important;
+    font-size: 0.75rem;
+    line-height: 1.35;
+  }
+
+  nav.breadcrumb .breadcrumb-item {
+    display: inline-flex !important;
+    align-items: center;
+    float: none !important;
+    flex-shrink: 0;
+    white-space: nowrap;
+    max-width: 100%;
+  }
+
+  nav.breadcrumb .breadcrumb-item a,
+  nav.breadcrumb .breadcrumb-item.active {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  nav.breadcrumb .breadcrumb-item + .breadcrumb-item {
+    padding-left: 0.35rem;
+  }
+
+  nav.breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+    float: none !important;
+    padding-right: 0.35rem;
+  }
+
+  nav.breadcrumb .breadcrumb-item.active,
+  nav.breadcrumb .breadcrumb-item:last-child {
+    flex-shrink: 1;
+    min-width: 0;
+    max-width: min(12rem, 50vw);
+  }
+
+  nav.breadcrumb .breadcrumb-item.active,
+  nav.breadcrumb .breadcrumb-item.active a,
+  nav.breadcrumb .breadcrumb-item:last-child > a,
+  nav.breadcrumb .breadcrumb-item:last-child.active {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: middle;
+  }
+
+  nav.breadcrumb > ol:last-child:not(:first-child) {
+    flex: 0 0 auto;
+    width: auto !important;
+    max-width: none;
+    flex-shrink: 0;
+    padding: 0;
+  }
+
+  nav.breadcrumb > ol:last-child:not(:first-child) .btn {
+    width: auto !important;
+    max-width: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
+/* ── Phones: tighter trail + ellipsis on current page ── */
+@media (max-width: 767.98px) {
+  nav.breadcrumb .breadcrumb-item.active,
+  nav.breadcrumb .breadcrumb-item:last-child {
+    max-width: min(9.5rem, 42vw);
+  }
+
+  nav.breadcrumb > ol.breadcrumb {
+    padding: 0.35rem 0.5rem !important;
+  }
+}
+
+/* ── Phones ── */
+@media (max-width: 575.98px) {
+  .app-header .app-toggler,
+  .app-header button.app-toggler {
+    display: none !important;
+  }
+
+  main.app-wrapper .container-fluid,
+  main.app-wrapper .container {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  main.app-wrapper .form-control,
+  main.app-wrapper .form-select,
+  main.app-wrapper textarea.form-control,
+  main.app-wrapper input[type="date"],
+  main.app-wrapper input[type="time"],
+  main.app-wrapper input[type="datetime-local"] {
+    font-size: max(16px, 1rem);
+  }
+
+  main.app-wrapper .btn:not(.btn-sm):not(.btn-link):not(.btn-icon) {
+    min-height: 2.5rem;
+  }
+
+  main.app-wrapper .card-header,
+  main.app-wrapper .card-footer {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  main.app-wrapper .card-header .btn-group,
+  main.app-wrapper .card-footer .d-flex {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  main.app-wrapper .input-group {
+    flex-wrap: wrap;
+  }
+
+  main.app-wrapper .input-group > .form-control,
+  main.app-wrapper .input-group > .form-select,
+  main.app-wrapper .input-group > .btn {
+    min-width: 0;
+  }
+
+  main.app-wrapper img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  main.app-wrapper .avatar img {
+    max-width: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  main.app-wrapper pre,
+  main.app-wrapper code {
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* Dashboard: tighter gutters on small screens (Bootstrap order-1 / order-2 on columns) */
+  html[data-tgipass-dashboard-page="true"] .tgipass-dashboard-split {
+    --bs-gutter-x: 0.75rem;
+    --bs-gutter-y: 0.75rem;
+  }
+
+  html[data-tgipass-dashboard-page="true"] .tgipass-notification-bar .card-body {
+    max-height: 280px !important;
+  }
+
+  /* Dynamic UI page */
+  body.dynamicui-page .du-hero {
+    padding: 1rem 1.1rem;
+  }
+
+  body.dynamicui-page .du-card-header {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  body.dynamicui-page .du-class-badge {
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  body.dynamicui-page .du-control-row {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  body.dynamicui-page .du-scope-card .card-header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  body.dynamicui-page .row > [class*="col-"] {
+    max-width: 100%;
+  }
+
+  /* Dynamic UI — Application theme section */
+  body.dynamicui-page #du-app-theme-section .card-header,
+  body.dynamicui-page .tgipass-du-panel #du-app-theme-section .card-header {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  body.dynamicui-page #du-app-theme-section .card-header .btn,
+  body.dynamicui-page .tgipass-du-panel #du-app-theme-section .card-header .btn {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  body.dynamicui-page #du-app-theme-section .card-title,
+  body.dynamicui-page .tgipass-du-panel #du-app-theme-section .card-title {
+    width: 100%;
+    line-height: 1.35;
+  }
+
+  body.dynamicui-page #du-app-theme-section .du-section-count,
+  body.dynamicui-page .tgipass-du-panel #du-app-theme-section .du-section-count {
+    display: inline-block;
+    margin-top: 0.15rem;
+  }
+
+  body.dynamicui-page .du-color-scheme-segment,
+  body.dynamicui-page .tgipass-du-panel .du-color-scheme-segment {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  body.dynamicui-page .du-color-scheme-btn,
+  body.dynamicui-page .tgipass-du-panel .du-color-scheme-btn {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+
+  body.dynamicui-page .du-app-theme-grid,
+  body.dynamicui-page .tgipass-du-panel .du-app-theme-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0.65rem;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  body.dynamicui-page .du-app-theme-card,
+  body.dynamicui-page .tgipass-du-panel .du-app-theme-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  body.dynamicui-page .du-app-theme-card__body,
+  body.dynamicui-page .tgipass-du-panel .du-app-theme-card__body {
+    min-width: 0;
+  }
+
+  body.dynamicui-page .du-app-theme-card__title,
+  body.dynamicui-page .du-app-theme-card__tag {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  header.app-header .app-header-brand .navbar-brand-logo img,
+  header.app-header .app-header-start .navbar-brand-logo img {
+    max-height: 36px;
+    max-width: min(148px, 52vw);
+  }
+
+  header.app-header .app-header-start {
+    max-width: calc(100% - 10.5rem);
+  }
+
+  /* Page Builder */
+  .dpb-page-header {
+    padding: 1rem;
+  }
+
+  .dpb-saved-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dpb-saved-item .btn-group,
+  .dpb-saved-item .d-flex {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .dpb-field-composer__input {
+    min-height: 200px;
+  }
+
+  .dpb-canvas-wrap {
+    min-height: 240px;
+  }
+
+  /* Floating controls — avoid overlapping home indicator */
+  .tgipass-du-fab {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+
+  .tgipass-chatbot-fab {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+}
+
+/* ── Large phones / small tablets ── */
+@media (max-width: 991.98px) and (min-width: 576px) {
+  body.dynamicui-page .du-app-theme-grid,
+  body.dynamicui-page .tgipass-du-panel .du-app-theme-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .dpb-layout {
+    gap: 0.75rem;
+  }
+}
+
+/* Form pages: stack grids when form-layout flag is set (mobile only) */
+@media (max-width: 575.98px) {
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.row > [class*="col-"],
+  html[data-tgipass-form-layout="true"] main.app-wrapper form.row > .col {
+    grid-column: 1 / -1;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  html[data-tgipass-form-layout="true"] main.app-wrapper .row:not(.g-0) > [class*="col-md"],
+  html[data-tgipass-form-layout="true"] main.app-wrapper .row:not(.g-0) > [class*="col-lg"],
+  html[data-tgipass-form-layout="true"] main.app-wrapper .row:not(.g-0) > [class*="col-xl"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+}

@@ -1,0 +1,228 @@
+/**
+ * Vertical sidebar mini (icon-only) mode — desktop ≥992px, layout vertical.
+ */
+
+:root {
+  --tgipass-vertical-menu-width-expanded: 220px;
+  --tgipass-vertical-menu-width-mini: 72px;
+}
+
+html:not([data-tgipass-menu-layout="vertical"]) .uh-sidebar-collapse-toggle {
+  display: none !important;
+}
+
+html[data-tgipass-menu-layout="vertical"] header.uh-topnav,
+html[data-tgipass-menu-layout="vertical"] .uh-topnav,
+html[data-tgipass-menu-layout="vertical"] nav.breadcrumb,
+html[data-tgipass-menu-layout="vertical"] .app-wrapper,
+html[data-tgipass-menu-layout="vertical"] .footer-wrapper {
+  transition:
+    margin-left 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    width 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    padding 0.2s ease;
+}
+
+@media (min-width: 992px) {
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav {
+    transition:
+      width 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      padding 0.2s ease;
+  }
+
+  /* Single logo in header: brand block only (hide duplicate in search row) */
+  html[data-tgipass-menu-layout="vertical"] .app-header .app-header-brand {
+    display: flex !important;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .app-header-start form .navbar-brand-logo {
+    display: none !important;
+  }
+
+  /* Collapse toggle — beside logo in .app-header-brand */
+  html[data-tgipass-menu-layout="vertical"] .app-header-logo-cluster,
+  html[data-tgipass-menu-layout="vertical"] .app-header-brand--with-sidebar-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .app-header .uh-sidebar-collapse-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: rgba(13, 145, 156, 0.12);
+    color: var(--tgipass-btn-primary-bg, #0d919c);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .app-header .uh-sidebar-collapse-toggle:hover {
+    background: rgba(13, 145, 156, 0.22);
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .app-header .uh-sidebar-collapse-toggle:focus-visible {
+    outline: 2px solid var(--tgipass-btn-primary-bg, #0d919c);
+    outline-offset: 2px;
+  }
+
+  .uh-sidebar-collapse-toggle__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.28s ease;
+  }
+
+  .uh-sidebar-collapse-toggle.is-collapsed .uh-sidebar-collapse-toggle__icon {
+    transform: rotate(180deg);
+  }
+
+  /* Mini: icon-only top-level links */
+  html[data-tgipass-sidebar-mini="true"] .uh-menu > li > a {
+    justify-content: center;
+    padding: 10px 8px !important;
+    gap: 0;
+  }
+
+  html[data-tgipass-sidebar-mini="true"] .uh-menu-label {
+    display: none !important;
+  }
+
+  html[data-tgipass-sidebar-mini="true"] .uh-menu-chevron {
+    display: none !important;
+  }
+
+  html[data-tgipass-sidebar-mini="true"] .uh-menu > li:not(.uh-dropdown) > a[title]:hover::after {
+    content: attr(title);
+    position: absolute;
+    left: calc(100% + 10px);
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2000;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #08363a;
+    color: #fff;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    pointer-events: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  }
+
+  html[data-tgipass-sidebar-mini="true"] .uh-menu > li {
+    position: relative;
+  }
+
+  /* Mini: flyout submenus */
+  html[data-tgipass-sidebar-mini="true"] .uh-dropdown > .uh-submenu {
+    position: absolute !important;
+    left: calc(100% + 6px) !important;
+    top: 0 !important;
+    width: min(240px, calc(100vw - 90px)) !important;
+    min-width: 200px;
+    margin: 0 !important;
+    padding: 6px 0 !important;
+    display: none !important;
+    z-index: 1500;
+    background: #fff !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    max-height: min(70vh, 400px);
+    overflow-y: auto;
+  }
+
+  html[data-tgipass-sidebar-mini="true"] .uh-dropdown.uh-submenu-open > .uh-submenu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  html[data-tgipass-sidebar-mini="true"] .uh-submenu a {
+    color: #0f172a !important;
+    padding: 10px 14px !important;
+    white-space: normal;
+  }
+
+  html[data-tgipass-sidebar-mini="true"] .uh-submenu .uh-menu-label {
+    display: inline !important;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .uh-sidebar-collapse-toggle {
+    display: none !important;
+  }
+
+  html[data-tgipass-sidebar-mini="true"] {
+    --tgipass-vertical-menu-width: var(--tgipass-vertical-menu-width-expanded, 220px);
+  }
+
+  html[data-tgipass-sidebar-mini="true"][data-tgipass-menu-layout="vertical"] .uh-menu > li > a[title]:hover::after {
+    display: none;
+  }
+}
+
+/* Vertical nav: no visible scrollbar; scroll only inside .uh-menu when needed */
+@media (min-width: 992px) {
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav {
+    overflow-y: hidden !important;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav::-webkit-scrollbar,
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav .uh-left {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav .uh-menu,
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav .uh-menu {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+html[data-tgipass-menu-layout="vertical"] .uh-topnav .uh-menu,
+html[data-tgipass-menu-layout="vertical"] header.uh-topnav .uh-menu,
+html .uh-topnav.uh-menu-open .uh-menu,
+html .uh-topnav.uh-menu-open .uh-left .uh-menu {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html[data-tgipass-menu-layout="vertical"] .uh-topnav .uh-menu::-webkit-scrollbar,
+html[data-tgipass-menu-layout="vertical"] header.uh-topnav .uh-menu::-webkit-scrollbar,
+html .uh-topnav.uh-menu-open .uh-menu::-webkit-scrollbar,
+html .uh-topnav.uh-menu-open .uh-left .uh-menu::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+  background: transparent;
+}

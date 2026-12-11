@@ -1,0 +1,41 @@
+/**
+ * Application form column grid — scoped via data-tgipass-form-layout.
+ * Mobile/tablet rules live in tgipass-form-responsive.css.
+ */
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card .card-body form.row:not(.tgipass-built-form),
+html[data-tgipass-form-layout="true"] main.app-wrapper .card-body > form.row:not(.tgipass-built-form),
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row.g-3:not(.tgipass-built-form),
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row.g-2:not(.tgipass-built-form),
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row.g-4:not(.tgipass-built-form),
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row.needs-validation:not(.tgipass-built-form) {
+  display: grid;
+  grid-template-columns: repeat(var(--tgipass-form-cols, 3), minmax(0, 1fr));
+  column-gap: var(--bs-gutter-x, 1rem);
+  row-gap: var(--bs-gutter-y, 1rem);
+  margin-left: 0;
+  margin-right: 0;
+  width: 100%;
+  max-width: 100%;
+  --bs-gutter-x: 1rem;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card .card-body form.row > [class*="col-"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > [class*="col-"] {
+  width: 100% !important;
+  max-width: 100%;
+  min-width: 0;
+  flex: none;
+  padding-left: calc(var(--bs-gutter-x, 1rem) * 0.5);
+  padding-right: calc(var(--bs-gutter-x, 1rem) * 0.5);
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card .card-body form.row > :not([class*="col-"]),
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row > :not([class*="col-"]) {
+  grid-column: 1 / -1;
+}
+
+html[data-tgipass-form-layout="true"] main.app-wrapper .card .card-body form.row > [class*="col-12"],
+html[data-tgipass-form-layout="true"] main.app-wrapper form.row:not(.tgipass-built-form) > [class*="col-12"] {
+  grid-column: 1 / -1;
+}

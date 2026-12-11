@@ -1,0 +1,122 @@
+/**
+ * Dashboard page (index.html) only — typography, buttons, grid, card layout
+ */
+
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-main,
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-main .form-control,
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-main .form-select,
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-main .form-label,
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-main .card-title,
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-main .table,
+html[data-tgipass-dashboard-active="true"] .tgipass-notification-bar {
+  font-size: var(--tgipass-dashboard-font-size, 14px);
+}
+
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-main .btn:not(.btn-icon),
+html[data-tgipass-dashboard-active="true"] .tgipass-notification-bar .btn:not(.btn-icon) {
+  min-height: var(--tgipass-dashboard-btn-min-height, 36px);
+  min-width: var(--tgipass-dashboard-btn-min-width, auto);
+  padding-left: var(--tgipass-dashboard-btn-padding-x, 12px);
+  padding-right: var(--tgipass-dashboard-btn-padding-x, 12px);
+}
+
+html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-split {
+  display: grid;
+  grid-template-columns:
+    minmax(0, calc(var(--tgipass-main-cols) * (100% - 1rem) / var(--tgipass-dashboard-grid-cols, 12)))
+    minmax(0, calc(var(--tgipass-notify-cols) * (100% - 1rem) / var(--tgipass-dashboard-grid-cols, 12)));
+  gap: 1rem;
+  align-items: start;
+}
+
+html[data-tgipass-dashboard-active="true"] .maindashboardcard {
+  display: grid;
+  grid-template-columns: repeat(var(--tgipass-card-cols, 3), minmax(0, 1fr));
+  gap: 1rem;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+html[data-tgipass-dashboard-active="true"] .maindashboardcard > [class*="col-"] {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+}
+
+html[data-tgipass-dashboard-active="true"] .tgipass-notification-list .list-group-item {
+  border: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+@media (max-width: 1199.98px) {
+  html[data-tgipass-dashboard-active="true"] .tgipass-dashboard-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html[data-tgipass-dashboard-active="true"] .maindashboardcard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  html[data-tgipass-dashboard-active="true"] .maindashboardcard {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Menu layout — index only */
+html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] header.uh-topnav,
+html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] .uh-topnav {
+  position: fixed;
+  left: 0;
+  top: var(--app-header-height, 70px);
+  width: var(--tgipass-vertical-menu-width, 220px);
+  height: auto;
+  max-height: calc(100vh - var(--app-header-height, 70px));
+  margin-top: 0;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 8px;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  z-index: 9;
+  box-sizing: border-box;
+}
+
+html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] .uh-menu {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] .app-wrapper {
+  margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px);
+  width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px);
+  box-sizing: border-box;
+}
+
+html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] nav.breadcrumb {
+  margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px);
+  width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px);
+}
+
+@media (max-width: 991.98px) {
+  html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] header.uh-topnav,
+  html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] .uh-topnav {
+    position: relative;
+    width: 100%;
+    max-height: none;
+  }
+
+  html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] .uh-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] .app-wrapper,
+  html[data-tgipass-dashboard-active="true"][data-tgipass-menu-layout="vertical"] nav.breadcrumb {
+    margin-left: 8px;
+    width: calc(100% - 16px);
+  }
+}

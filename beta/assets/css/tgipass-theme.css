@@ -1,0 +1,625 @@
+/**
+ * TGiPASS Dynamic Theme Layer
+ * Maps --tgipass-* tokens to Bootstrap button & typography tokens.
+ * Loaded after styles.css — values are set by tgipassTheme.js from localStorage.
+ */
+
+:root {
+  --tgipass-body-font-family: "Inter Tight", sans-serif;
+  --tgipass-nav-font-family: "Inter", "Segoe UI", sans-serif;
+  --tgipass-base-font-size: 14px;
+  --tgipass-vertical-menu-width: 220px;
+  --tgipass-dashboard-grid-cols: 12;
+  --tgipass-card-cols: 3;
+  --tgipass-form-cols: 3;
+  --tgipass-notify-cols: 3;
+  --tgipass-main-cols: 9;
+  --tgipass-btn-min-height: 36px;
+  --tgipass-btn-min-width: auto;
+  --tgipass-btn-padding-x: 12px;
+
+  --tgipass-topnav-bg: #0D919C;
+  --tgipass-topnav-bg-end: #034C52;
+  --tgipass-menubar-bg: #ffffff;
+
+  --tgipass-btn-primary-bg: #0D919C;
+  --tgipass-btn-primary-color: #ffffff;
+  --tgipass-btn-primary-border: #0D919C;
+
+  --tgipass-btn-secondary-bg: #FF815E;
+  --tgipass-btn-secondary-color: #ffffff;
+  --tgipass-btn-secondary-border: #FF815E;
+
+  --tgipass-btn-success-bg: #59C86B;
+  --tgipass-btn-success-color: #ffffff;
+  --tgipass-btn-success-border: #59C86B;
+
+  --tgipass-btn-info-bg: #02B4FA;
+  --tgipass-btn-info-color: #ffffff;
+  --tgipass-btn-info-border: #02B4FA;
+
+  --tgipass-btn-warning-bg: #FEDB33;
+  --tgipass-btn-warning-color: #000000;
+  --tgipass-btn-warning-border: #FEDB33;
+
+  --tgipass-btn-danger-bg: #FF401C;
+  --tgipass-btn-danger-color: #ffffff;
+  --tgipass-btn-danger-border: #FF401C;
+
+  --tgipass-btn-dark-bg: #08363A;
+  --tgipass-btn-dark-color: #ffffff;
+  --tgipass-btn-dark-border: #08363A;
+
+  --tgipass-btn-light-bg: #EBF3F4;
+  --tgipass-btn-light-color: #000000;
+  --tgipass-btn-light-border: #EBF3F4;
+
+  --tgipass-form-input-bg: #ffffff;
+  --tgipass-form-input-color: #6a717e;
+  --tgipass-form-input-border: #757575;
+  --tgipass-form-input-focusBorder: #0D919C;
+
+  --tgipass-form-select-bg: #ffffff;
+  --tgipass-form-select-color: #6a717e;
+  --tgipass-form-select-border: #757575;
+  --tgipass-form-select-focusBorder: #0D919C;
+
+  --tgipass-form-check-bg: #ffffff;
+  --tgipass-form-check-border: #e5e7eb;
+  --tgipass-form-check-checkedBg: #0D919C;
+}
+
+/* Typography */
+body,
+.app-wrapper {
+  font-family: var(--tgipass-body-font-family);
+  font-size: var(--tgipass-base-font-size);
+}
+
+.btn,
+.form-control,
+.form-select,
+.form-label,
+.uh-menu a,
+.uh-submenu a,
+.breadcrumb,
+.breadcrumb a,
+.breadcrumb .btn,
+.app-header-start > h6,
+.card-title,
+.table,
+.form-check-label,
+input.form-control::placeholder,
+textarea.form-control::placeholder {
+  font-size: 12px;
+  /* font-size: var(--tgipass-base-font-size); */
+}
+
+.btn:not(.btn-icon) {
+  min-height: var(--tgipass-btn-min-height);
+  min-width: var(--tgipass-btn-min-width);
+  padding-left: var(--tgipass-btn-padding-x);
+  padding-right: var(--tgipass-btn-padding-x);
+}
+
+.btn.btn-sm {
+  min-height: calc(var(--tgipass-btn-min-height) - 6px);
+}
+
+.btn.btn-lg {
+  min-height: calc(var(--tgipass-btn-min-height) + 6px);
+}
+
+/* Dashboard split: Bootstrap row — col-lg-9 main (left), col-lg-3 notifications (right) */
+.tgipass-dashboard-split {
+  --bs-gutter-x: 1rem;
+  --bs-gutter-y: 1rem;
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.tgipass-notification-bar,
+.tgipass-dashboard-main {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.tgipass-notification-list .list-group-item {
+  border: 0;
+  padding-left: 0;
+  padding-right: 0;
+  font-size: var(--tgipass-base-font-size);
+}
+
+.maindashboardcard {
+  display: grid;
+  grid-template-columns: repeat(var(--tgipass-card-cols, 3), minmax(0, 1fr));
+  gap: var(--tgipass-card-gap, 1rem);
+  --bs-gutter-x: 0;
+  margin-left: 0;
+  margin-right: 0;
+  width: 100%;
+}
+
+.maindashboardcard > [class*="col-"] {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  flex: none;
+  min-width: 0;
+}
+
+@media (max-width: 1199.98px) {
+
+  html:not([data-tgipass-dashboard-page="true"]) .maindashboardcard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .maindashboardcard {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Menu layout — horizontal (default): top bar */
+[data-tgipass-menu-layout="horizontal"] aside#menubar {
+  display: none;
+}
+
+html[data-tgipass-menu-layout="horizontal"] header.uh-topnav,
+html[data-tgipass-menu-layout="horizontal"] .uh-topnav {
+  left: auto;
+  width: 100%;
+  height: auto;
+  min-height: 48px;
+  flex-direction: row;
+}
+
+html[data-tgipass-menu-layout="horizontal"] .uh-left {
+  flex-direction: row;
+  width: 100%;
+}
+
+html[data-tgipass-menu-layout="horizontal"] .uh-menu {
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+html[data-tgipass-menu-layout="horizontal"] nav.breadcrumb,
+html[data-tgipass-menu-layout="horizontal"] .app-wrapper {
+  margin-left: 8px;
+  margin-right: 8px;
+  width: calc(100% - 16px);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+html[data-tgipass-menu-layout="horizontal"] .footer-wrapper {
+  margin-left: 8px !important;
+  margin-right: 8px !important;
+  width: calc(100% - 16px) !important;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+@media (max-width: 991.98px) {
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav {
+    left: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-left {
+    width: 100%;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] nav.breadcrumb,
+  html[data-tgipass-menu-layout="vertical"] .app-wrapper,
+  html[data-tgipass-menu-layout="vertical"] .footer-wrapper {
+    margin-left: 8px;
+    width: calc(100% - 16px);
+  }
+}
+
+/* Vertical submenus: accordion (see menu.css) */
+html[data-tgipass-menu-layout="vertical"] .uh-submenu {
+  position: static;
+  top: auto;
+  left: auto;
+  margin-left: 0;
+}
+
+html[data-tgipass-menu-layout="vertical"] aside#menubar {
+  display: none;
+}
+
+/* Menu layout — vertical: full-height fixed sidebar (desktop only) */
+@media (min-width: 992px) {
+  html[data-tgipass-menu-layout="vertical"] header.uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] .uh-topnav {
+    display: flex;
+    position: fixed;
+    left: 0;
+    top: var(--app-header-height, 70px);
+    width: var(--tgipass-vertical-menu-width, 220px);
+    height: calc(100vh - var(--app-header-height, 70px));
+    min-height: calc(100vh - var(--app-header-height, 70px));
+    max-height: calc(100vh - var(--app-header-height, 70px));
+    margin-top: 0;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 8px;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    z-index: 900;
+    box-sizing: border-box;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-left {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    overflow: visible;
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-menu > li.uh-dropdown {
+    overflow: visible;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-menu {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 2px;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-menu > li {
+    width: 100%;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .uh-menu a {
+    width: 100%;
+    white-space: normal;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] nav.breadcrumb {
+    margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px);
+    width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px);
+    box-sizing: border-box;
+    display: none;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .app-wrapper {
+    margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px);
+    width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px);
+    box-sizing: border-box;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .page-layout > .app-wrapper,
+  html[data-tgipass-menu-layout="vertical"] .page-layout > nav.breadcrumb {
+    position: relative;
+    z-index: 1;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .app-header {
+    margin-left: 0;
+  }
+
+  html[data-tgipass-menu-layout="vertical"] .footer-wrapper {
+    margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px);
+    margin-right: 8px;
+    width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px);
+    max-width: calc(100vw - var(--tgipass-vertical-menu-width, 220px) - 16px);
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+}
+
+.uh-topnav,
+.uh-menu {
+  font-family: var(--tgipass-nav-font-family);
+}
+
+header.uh-topnav,
+.uh-topnav {
+  background: linear-gradient(
+    101.72deg,
+    var(--tgipass-topnav-bg) 14.51%,
+    var(--tgipass-topnav-bg-end) 95.93%
+  ) !important;
+}
+
+html[data-tgipass-topnav-via="1"] header.uh-topnav,
+html[data-tgipass-topnav-via="1"] .uh-topnav {
+  background: linear-gradient(
+    101.72deg,
+    var(--tgipass-topnav-bg) 14.51%,
+    var(--tgipass-topnav-bg-via) 55%,
+    var(--tgipass-topnav-bg-end) 95.93%
+  ) !important;
+}
+
+aside.app-menubar,
+.app-menubar,
+.app-menubar#menubar {
+  background-color: var(--tgipass-menubar-bg) !important;
+}
+
+/* Solid buttons */
+.btn-primary {
+  --bs-btn-bg: var(--tgipass-btn-primary-bg);
+  --bs-btn-border-color: var(--tgipass-btn-primary-border);
+  --bs-btn-color: var(--tgipass-btn-primary-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-primary-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-primary-border);
+  --bs-btn-hover-color: var(--tgipass-btn-primary-color);
+  --bs-btn-active-bg: var(--tgipass-btn-primary-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-primary-border);
+  --bs-btn-active-color: var(--tgipass-btn-primary-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-primary-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-primary-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-primary-color);
+}
+
+.btn-secondary {
+  --bs-btn-bg: var(--tgipass-btn-secondary-bg);
+  --bs-btn-border-color: var(--tgipass-btn-secondary-border);
+  --bs-btn-color: var(--tgipass-btn-secondary-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-secondary-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-secondary-border);
+  --bs-btn-hover-color: var(--tgipass-btn-secondary-color);
+  --bs-btn-active-bg: var(--tgipass-btn-secondary-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-secondary-border);
+  --bs-btn-active-color: var(--tgipass-btn-secondary-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-secondary-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-secondary-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-secondary-color);
+}
+
+.btn-success {
+  --bs-btn-bg: var(--tgipass-btn-success-bg);
+  --bs-btn-border-color: var(--tgipass-btn-success-border);
+  --bs-btn-color: var(--tgipass-btn-success-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-success-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-success-border);
+  --bs-btn-hover-color: var(--tgipass-btn-success-color);
+  --bs-btn-active-bg: var(--tgipass-btn-success-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-success-border);
+  --bs-btn-active-color: var(--tgipass-btn-success-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-success-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-success-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-success-color);
+}
+
+.btn-info {
+  --bs-btn-bg: var(--tgipass-btn-info-bg);
+  --bs-btn-border-color: var(--tgipass-btn-info-border);
+  --bs-btn-color: var(--tgipass-btn-info-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-info-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-info-border);
+  --bs-btn-hover-color: var(--tgipass-btn-info-color);
+  --bs-btn-active-bg: var(--tgipass-btn-info-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-info-border);
+  --bs-btn-active-color: var(--tgipass-btn-info-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-info-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-info-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-info-color);
+}
+
+.btn-warning {
+  --bs-btn-bg: var(--tgipass-btn-warning-bg);
+  --bs-btn-border-color: var(--tgipass-btn-warning-border);
+  --bs-btn-color: var(--tgipass-btn-warning-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-warning-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-warning-border);
+  --bs-btn-hover-color: var(--tgipass-btn-warning-color);
+  --bs-btn-active-bg: var(--tgipass-btn-warning-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-warning-border);
+  --bs-btn-active-color: var(--tgipass-btn-warning-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-warning-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-warning-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-warning-color);
+}
+
+.btn-danger {
+  --bs-btn-bg: var(--tgipass-btn-danger-bg);
+  --bs-btn-border-color: var(--tgipass-btn-danger-border);
+  --bs-btn-color: var(--tgipass-btn-danger-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-danger-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-danger-border);
+  --bs-btn-hover-color: var(--tgipass-btn-danger-color);
+  --bs-btn-active-bg: var(--tgipass-btn-danger-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-danger-border);
+  --bs-btn-active-color: var(--tgipass-btn-danger-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-danger-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-danger-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-danger-color);
+}
+
+.btn-dark {
+  --bs-btn-bg: var(--tgipass-btn-dark-bg);
+  --bs-btn-border-color: var(--tgipass-btn-dark-border);
+  --bs-btn-color: var(--tgipass-btn-dark-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-dark-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-dark-border);
+  --bs-btn-hover-color: var(--tgipass-btn-dark-color);
+  --bs-btn-active-bg: var(--tgipass-btn-dark-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-dark-border);
+  --bs-btn-active-color: var(--tgipass-btn-dark-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-dark-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-dark-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-dark-color);
+}
+
+.btn-light {
+  --bs-btn-bg: var(--tgipass-btn-light-bg);
+  --bs-btn-border-color: var(--tgipass-btn-light-border);
+  --bs-btn-color: var(--tgipass-btn-light-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-light-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-light-border);
+  --bs-btn-hover-color: var(--tgipass-btn-light-color);
+  --bs-btn-active-bg: var(--tgipass-btn-light-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-light-border);
+  --bs-btn-active-color: var(--tgipass-btn-light-color);
+  --bs-btn-disabled-bg: var(--tgipass-btn-light-bg);
+  --bs-btn-disabled-border-color: var(--tgipass-btn-light-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-light-color);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--tgipass-btn-primary-bg);
+  --bs-btn-border-color: var(--tgipass-btn-primary-border);
+  --bs-btn-hover-color: var(--tgipass-btn-primary-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-primary-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-primary-border);
+  --bs-btn-active-color: var(--tgipass-btn-primary-color);
+  --bs-btn-active-bg: var(--tgipass-btn-primary-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-primary-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-primary-bg);
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: var(--tgipass-btn-primary-border);
+  --bs-gradient: none;
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--tgipass-btn-secondary-bg);
+  --bs-btn-border-color: var(--tgipass-btn-secondary-border);
+  --bs-btn-hover-color: var(--tgipass-btn-secondary-color);
+  --bs-btn-hover-bg: var(--tgipass-btn-secondary-bg);
+  --bs-btn-hover-border-color: var(--tgipass-btn-secondary-border);
+  --bs-btn-active-color: var(--tgipass-btn-secondary-color);
+  --bs-btn-active-bg: var(--tgipass-btn-secondary-bg);
+  --bs-btn-active-border-color: var(--tgipass-btn-secondary-border);
+  --bs-btn-disabled-color: var(--tgipass-btn-secondary-bg);
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: var(--tgipass-btn-secondary-border);
+  --bs-gradient: none;
+}
+
+.btn-outline-primary:focus-visible,
+.btn-outline-secondary:focus-visible {
+  box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--tgipass-btn-primary-bg) 32%, transparent);
+}
+
+/* Sync Bootstrap semantic tokens so subtle / outline / action variants follow */
+:root {
+  --bs-primary: var(--tgipass-btn-primary-bg);
+  --bs-secondary: var(--tgipass-btn-secondary-bg);
+  --bs-success: var(--tgipass-btn-success-bg);
+  --bs-info: var(--tgipass-btn-info-bg);
+  --bs-warning: var(--tgipass-btn-warning-bg);
+  --bs-danger: var(--tgipass-btn-danger-bg);
+  --bs-dark: var(--tgipass-btn-dark-bg);
+  --bs-light: var(--tgipass-btn-light-bg);
+  --bs-body-font-family: var(--tgipass-body-font-family);
+}
+
+/* Form controls — input, textarea, dropdown, checkbox, radio */
+.form-control,
+textarea.form-control {
+  background-color: var(--tgipass-form-input-bg) !important;
+  color: var(--tgipass-form-input-color) !important;
+  border-color: var(--tgipass-form-input-border) !important;
+}
+
+.form-control:focus,
+textarea.form-control:focus {
+  border-color: var(--tgipass-form-input-focusBorder) !important;
+  box-shadow: 0 0 0 1px var(--tgipass-form-input-focusBorder) !important;
+}
+
+.form-select {
+  background-color: var(--tgipass-form-select-bg) !important;
+  color: var(--tgipass-form-select-color) !important;
+  border-color: var(--tgipass-form-select-border) !important;
+}
+
+.form-select:focus {
+  border-color: var(--tgipass-form-select-focusBorder) !important;
+  box-shadow: 0 0 0 1px var(--tgipass-form-select-focusBorder) !important;
+}
+
+.bootstrap-select > .dropdown-toggle {
+  background-color: var(--tgipass-form-select-bg) !important;
+  color: var(--tgipass-form-select-color) !important;
+  border-color: var(--tgipass-form-select-border) !important;
+}
+
+.form-check-input {
+  background-color: var(--tgipass-form-check-bg) !important;
+  border-color: var(--tgipass-form-check-border) !important;
+}
+
+.form-check-input:checked {
+  background-color: var(--tgipass-form-check-checkedBg) !important;
+  border-color: var(--tgipass-form-check-checkedBg) !important;
+}
+
+.form-check-input:focus {
+  border-color: var(--tgipass-form-input-focusBorder) !important;
+}
+
+/* Shell: prevent horizontal scrollbar at page bottom (dashboard, Dynamic UI, etc.) */
+html {
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+}
+
+.page-layout {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+}
+
+footer.footer-wrapper,
+.footer-wrapper {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.footer-wrapper .container-fluid {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.footer-wrapper .row {
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.footer-wrapper [class*="col-"] {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.footer-wrapper ul.list-inline {
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100%;
+}

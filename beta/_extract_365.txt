@@ -1,0 +1,133 @@
+﻿.dpb-page-header {
+  background: linear-gradient(135deg, var(--tgipass-topnav-bg, #0D919C), var(--tgipass-topnav-bg-end, #034C52));
+  color: #fff;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.dpb-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr) 280px;
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (max-width: 1199.98px) {
+  .dpb-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dpb-panel {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 12px;
+  background: var(--tgipass-app-card-bg, var(--bs-body-bg));
+  min-height: 120px;
+}
+
+.dpb-panel__head {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--bs-border-color);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.dpb-panel__body {
+  padding: 0.75rem;
+}
+
+.dpb-catalog {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.35rem;
+  max-height: 65vh;
+  overflow: auto;
+}
+
+.dpb-catalog-item {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 8px;
+  background: transparent;
+  padding: 0.45rem 0.55rem;
+  font-size: 0.8rem;
+  cursor: grab;
+}
+
+.dpb-catalog-item:hover {
+  border-color: var(--tgipass-btn-primary-bg, #0D919C);
+}
+
+.dpb-canvas-wrap {
+  min-height: 420px;
+}
+
+.dpb-canvas {
+  min-height: 360px;
+  border: 2px dashed var(--bs-border-color);
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+.dpb-canvas.is-dragover {
+  border-color: var(--tgipass-btn-primary-bg, #0D919C);
+  background: color-mix(in srgb, var(--tgipass-btn-primary-bg, #0d919c) 8%, transparent);
+}
+
+.dpb-field-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 8px;
+  padding: 0.35rem 0.5rem;
+  margin-bottom: 0.4rem;
+  cursor: pointer;
+  background: var(--tgipass-app-card-bg, #fff);
+}
+
+.dpb-field-chip.is-selected {
+  border-color: var(--tgipass-btn-primary-bg, #0D919C);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--tgipass-btn-primary-bg, #0d919c) 40%, transparent);
+}
+
+.dpb-preview-card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 12px;
+  padding: 0.75rem;
+  background: var(--tgipass-app-body-bg, #f5f5f5);
+}
+
+.dpb-saved-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--bs-border-color-translucent, #eee);
+  font-size: 0.82rem;
+}
+
+.dpb-toast {
+  position: fixed;
+  bottom: 5rem;
+  right: 1rem;
+  z-index: 12000;
+  background: #08363a;
+  color: #fff;
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.dpb-toast.show {
+  opacity: 1;
+}

@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- begin::UrbanHub Meta Basic -->
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#0D919C">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="LayoutDrop">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="keywords" content="Real Estate Dashboard, Property Management System, Real Estate Admin Template, Property Listing Dashboard, Rent & Lease Management, Real Estate CRM, Agent Management System, Housing Society Dashboard, Apartment Management System, Real Estate Analytics, Property Booking Dashboard, Real Estate Web App, Bootstrap Real Estate Template, Modern Real Estate UI Kit, Responsive Admin Template, Property Sales Dashboard">
+  <meta name="description" content="UrbanHub is a modern and feature-rich Real Estate Management Admin Dashboard Template built with Bootstrap. It includes tools for managing properties, agents, leads, bookings, payments, maintenance, and detailed analytics — perfect for real estate companies, builders, housing societies, and property management platforms.">
+  <!-- end::UrbanHub Meta Basic -->
+
+  <!-- begin::UrbanHub Meta Social -->
+  <meta property="og:url" content="https://ipass.telangana.gov.in/">
+  <meta property="og:site_name" content="TGiPASS V4.0">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:title" content="TGiPASS V4.0">
+  <meta property="og:description" content="UrbanHub is a professional Real Estate Management Admin Dashboard Template with tools for managing properties, agents, payments, bookings, and analytics.">
+  <meta property="og:image" content="https://ipass.telangana.gov.in/">
+  <!-- end::UrbanHub Meta Social -->
+
+  <!-- begin::UrbanHub Meta Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:url" content="https://ipass.telangana.gov.in/">
+  <meta name="twitter:creator" content="@layoutdrop">
+  <meta name="twitter:title" content="TGiPASS V4.0">
+  <meta name="twitter:description" content="A complete Real Estate Admin Dashboard Template for managing listings, agents, payments, bookings, and analytics.">
+  <!-- end::UrbanHub Meta Twitter -->
+
+  <!-- begin::UrbanHub Website Page Title -->
+  <title>TGiPASS V4.0</title>
+  <!-- end::UrbanHub Website Page Title -->
+
+  <!-- begin::UrbanHub Mobile Specific -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- end::UrbanHub Mobile Specific -->
+
+  <!-- begin::UrbanHub Favicon Tags -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+  <!-- end::UrbanHub Favicon Tags -->
+
+  <!-- begin::UrbanHub Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="../css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!-- end::UrbanHub Google Fonts -->
+
+  <link rel="stylesheet" href="assets/libs/bootstrap-select/css/bootstrap-select.min.css">
+
+  <!-- begin::UrbanHub Required Stylesheet -->
+  <link rel="stylesheet" href="assets/libs/flaticon/css/all/all.css">
+  <link rel="stylesheet" href="assets/libs/lucide/lucide.css">
+  <link rel="stylesheet" href="assets/libs/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/libs/simplebar/simplebar.css">
+  <!-- end::UrbanHub Required Stylesheet -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- begin::UrbanHub CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/libs/jsvectormap/jsvectormap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- end::UrbanHub CSS Stylesheet -->
+
+</head>
+
+<body>
+  <div class="page-layout">
+
+    <!-- begin::UrbanHub Page Header -->
+    <header class="app-header">
+      <div class="app-header-inner">
+        <div class="app-header-start">
+          <button class="app-toggler" type="button">
+            <i class="fi fi-br-angle-small-left"></i>
+          </button>
+          <div class="app-header-brand">
+            <a class="navbar-brand-logo" href="index.html">
+              <img src="assets/images/cmslogo.jpg" alt="">
+            </a>
+            
+          </div>
+          <form class="d-none d-xl-flex align-items-center h-100 w-lg-450px w-xxl-300px position-relative" action="#">
+            <a class="navbar-brand-logo ml-5 mr-5" href="index.html">
+              <img src="assets/images/cmslogo.jpg" alt=""> 
+            </a>
+             <!-- <img src="assets/images/logo1.jpg" alt="UrbanHub Admin Dashboard"> -->
+            <input type="text" class="form-control px-sm-3 bg-light" placeholder="Search anything">
+            <button type="button" class="btn btn-sm text-primary border-0 position-absolute end-0 me-3 p-0">
+              <i class="fi fi-rr-search"></i>
+            </button>
+            
+          </form>
+          <h6 class="mt-2 fw-bold"><i class="icon-phone-call"></i> Helpdesk :: 040-23441636</h6>
+          
+        </div>
+        <div class="app-header-end">
+          <div class="d-flex align-items-center gap-sm-1 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="javascript:void(0);" class="btn btn-icon btn-action-gray" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <i class="icon-bell">
+                  <span class="visually-hidden">New alerts</span>
+                </i>
+              </a>
+              <div class="dropdown-menu dropdown-menu-lg-end p-0 w-300px mt-2">
+                <div class="px-3 py-3 border-bottom d-flex justify-content-between align-items-center">
+                  <h6 class="mb-0">Notifications <span class="badge badge-sm rounded-pill bg-primary ms-1">9</span>
+                  </h6>
+                  <i class="bi bi-x-lg cursor-pointer"></i>
+                </div>
+                <div class="p-2" style="height: 300px;" data-simplebar="">
+                  <ul class="list-group list-group-hover list-group-smooth list-group-unlined">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar2.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">Need to update the details.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">7 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-success rounded-circle text-white">D</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Design Team</h6>
+                        <small class="text-body d-block">Check your shared folder.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">6 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-dark rounded-circle text-white">
+                        <i class="fi fi-rr-lock"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Security Update</h6>
+                        <small class="text-body d-block">Password successfully set.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-info rounded-circle text-white">
+                        <i class="fi fi-rr-shopping-cart"></i>
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Invoice #1432</h6>
+                        <small class="text-body d-block">has been paid Amount: $899.00</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs bg-danger rounded-circle text-white">R</div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Emma Smith</h6>
+                        <small class="text-body d-block">added you to Dashboard Analytics</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">5 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-success rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar3.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Olivia Clark</h6>
+                        <small class="text-body d-block">You can now view the “Report”.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">4 hr ago</small>
+                      </div>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                      <div class="avatar avatar-xs avatar-status-danger rounded-circle me-1">
+                        <img src="assets/images/avatar/avatar5.webp" alt="">
+                      </div>
+                      <div class="ms-2 me-auto">
+                        <h6 class="mb-0">Isabella Walker</h6>
+                        <small class="text-body d-block">@Isabella please review.</small>
+                        <small class="text-muted position-absolute end-0 top-0 mt-2 me-3">2 hr ago</small>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="p-2">
+                  <a href="javascript:void(0);" class="btn w-100 btn-primary">View all notifications</a>
+                </div>
+              </div>
+            </div>
+            <a href="email/inbox.html.htm" class="btn btn-md btn-icon btn-action-gray">
+              <i class="icon-message-square-text"></i>
+              <span class="visually-hidden">Inbox</span>
+            </a>
+            <a href="calendar.html.htm" class="btn btn-md btn-icon btn-action-gray d-none d-sm-flex">
+              <i class="icon-calendar"></i>
+              <span class="visually-hidden">Calendar</span>
+            </a>
+            <a href="javascript:void(0);" class="btn btn-md btn-icon btn-action-gray theme-btn">
+              <i class="icon-sun-medium icon-light"></i>
+              <i class="icon-moon icon-dark"></i>
+            </a>
+          </div>
+          <div class="d-flex align-items-center gap-sm-2 gap-0 px-lg-2 px-sm-2 px-1">
+            <div class="dropdown text-end">
+              <a href="#" class="d-flex align-items-center py-2" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+                <div class="text-end me-2 d-none d-lg-inline-block">
+                  <div class="fw-bold text-dark">Y Kalyanbabu</div>
+                  <small class="text-body d-block lh-sm">
+                    <i class="fi fi-rr-angle-down text-3xs me-1"></i> Manager
+                  </small>
+                </div>
+                <div class="avatar avatar-sm rounded-circle avatar-status-success">
+                  <img src="assets/images/avatar/avatar1.webp" alt="">
+                </div>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end w-225px mt-1">
+                <li class="d-flex align-items-center p-2">
+                  <div class="avatar avatar-sm rounded-circle">
+                    <img src="assets/images/avatar/avatar1.webp" alt="">
+                  </div>
+                  <div class="ms-2">
+                    <div class="fw-bold text-dark">Y Kalyanbabu </div>
+                    <small class="text-body d-block lh-sm">kalyan_y@gamil.com</small>
+                  </div>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-user scale-1x"></i> View Profile
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/faq.html.htm">
+                    <i class="fi fi-rs-interrogation scale-1x"></i> Help Center
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="profile.html.htm">
+                    <i class="fi fi-rr-settings scale-1x"></i> Account Settings
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="pages/pricing.html.htm">
+                    <i class="fi fi-rr-usd-circle scale-1x"></i> Upgrade Plan
+                  </a>
+                </li>
+                <li>
+                  <div class="dropdown-divider my-1"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2 text-danger" href="authentication/login.html.htm">
+                    <i class="fi fi-sr-exit scale-1x"></i> Log Out
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end::UrbanHub Page Header -->
+     <header class="uh-topnav">
+  
+  <div class="uh-left">
+   
+
+    <ul class="uh-menu">
+      <li><a class="active" href="index.html"><i data-lucide="home"></i> Dashboard</a></li>
+<!-- 
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="factory"></i> Industry Registration <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="#"><i data-lucide="inbox"></i> Inbox</a></li>
+          <li><a href="#"><i data-lucide="send"></i> Messages</a></li>
+        </ul>
+      </li> -->
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="map-pin"></i> Plot Allotment <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="plotallotment.html"><i data-lucide="calendar-days"></i> New Apply</a></li>
+          <li><a href="Userdashboard.html"><i data-lucide="clock"></i> Check DashBoard</a></li>
+          <li><a href="frmTSIICPaymentPrint.html"><i data-lucide="settings"></i> Payment Print Ack</a></li>
+        </ul>
+      </li>
+
+       <li class="uh-dropdown">
+        <a href="#"><i data-lucide="file-plus"></i> Pre-Establishment(CFE) <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="PreEstablishmentdashboard.html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="Questionnaire.html"><i data-lucide="calendar-days"></i> Questionnaire</a></li>
+          <!-- <li><a href="DepartmentApprovalDetails.html"><i data-lucide="clock"></i> CAF</a></li> -->
+          <li><a href="CfeQueryRespondDetails.html"><i data-lucide="settings"></i> Respond To Query</a></li>
+
+          <li><a href="DepartmentApprovalDetails.html"><i data-lucide="settings"></i> Payment</a></li>
+          <li><a href="ApplicationTrakerDetailed.html"><i data-lucide="settings"></i> Track Your Application</a></li>
+          <!-- <li><a href="ApplicantPaymentDtls.html"><i data-lucide="settings"></i> Payment History</a></li>
+          <li><a href="AcknowledgmentEntrPrint.html"><i data-lucide="settings"></i> Print Acknowledgment</a></li>
+          
+          <li><a href="CFEPrint.html"><i data-lucide="settings"></i> Print CFE</a></li>
+          <li><a href="SearchDuplicateReceipt.html"><i data-lucide="settings"></i> Duplicate Receipt</a></li> -->
+        </ul>
+      </li>
+
+
+      <li class="uh-dropdown">
+        <a href="#"><i data-lucide="settings"></i> Pre-Operational(CFO) <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="PreOperational(CFO).html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="QuestionnaireCFO.html"><i data-lucide="calendar-days"></i> Questionnaire</a></li>
+          <li><a href="DepartmentApprovalDetailsCFO.html"><i data-lucide="clock"></i> CAF</a></li>
+          <li><a href="CFEDepartmentsViewApplStatusCFO.html"><i data-lucide="settings"></i> Respond To Query</a></li>
+
+          <li><a href="DepartmentApprovalDetailsCFO.html"><i data-lucide="settings"></i> Payment</a></li>
+          <li><a href="AcknowledgmentEntrPrint.html"><i data-lucide="settings"></i>Print Acknowledgment</a></li>
+          <li><a href="ApplicationTrakerDetailed.html"><i data-lucide="settings"></i> Track Your Application</a></li>
+          <li><a href="CFOPrint.html"><i data-lucide="settings"></i> Print CFO</a></li>
+        </ul>
+      </li>
+      
+      <li class="uh-dropdown"><a href="#"><i data-lucide="refresh-cw"></i> Renewals <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="RenewalDashboard.html"><i data-lucide="clock"></i> Dashboard</a></li>
+          <li><a href="RenewalApplicationslist.html"><i data-lucide="file-text"></i>Print Acknowledgment</a></li>
+        </ul>
+      </li>
+      
+      <li><a href="#"><i data-lucide="badge-percent"></i> Incentives</a></li>
+      <li><a href="#"><i data-lucide="alert-circle"></i> Help Desk</a></li>
+      
+
+      <!-- <li class="uh-dropdown">
+        <a href="#"><i data-lucide="grid-2x2"></i> Other's <i data-lucide="chevron-down"></i></a>
+        <ul class="uh-submenu">
+          <li><a href="Loan.html"><i data-lucide="calendar-days"></i> Loan Application</a></li>
+          <li><a href="#"><i data-lucide="clock"></i> Check DashBoard</a></li>
+          <li><a href="#"><i data-lucide="settings"></i> Payment Print Ack</a></li>
+        </ul>
+      </li> -->
+    </ul>
+  </div>
+
+  <!-- <div class="uh-right">
+    <input type="text" placeholder="Search anything..." class="uh-search">
+    <div class="uh-profile">RB</div>
+  </div> -->
+
+</header>
+
+<nav aria-label="breadcrumb" class="breadcrumb">
+                  <ol class="breadcrumb p-3 rounded">
+                    <li class="breadcrumb-item">
+                      <a class="link-primary" href="javascript:void(0);">
+                        <i class="fi fi-rr-home"></i>
+                        <span class="visually-hidden">Home</span>
+                      </a>
+                    </li>
+                    <li class="breadcrumb-item">
+                      <a class="link-primary fw-medium text-decoration-none" href="javascript:void(0);">Dashboard</a>
+                    </li>
+                    <!-- <li class="breadcrumb-item active" aria-current="page">
+                      Data
+                    </li> -->
+                  </ol>
+                  <ol>
+                    <!-- <button type="button" class="btn btn-sm btn-subtle-dark waves-effect waves-light"><i data-lucide="send-to-back"></i> Back</button> -->
+
+                    <button type="button" class="btn btn-sm btn-subtle-dark waves-effect waves-light"><i data-lucide="send-to-back"></i> Back</button>
+                  </ol>
+                </nav>
+
+    <!-- begin::UrbanHub Sidebar Menu -->
+    <aside class="app-menubar" id="menubar">
+      <button class="app-toggler" type="button">
+        <i class="fi fi-br-angle-small-left"></i>
+      </button>
+      <div class="app-navbar-brand">
+        <a class="navbar-brand-logo" href="index.html.htm">
+          <img src="assets/images/logo1.jpg" alt="UrbanHub Admin Dashboard">
+        </a>
+        
+      </div>
+      <nav class="app-navbar" data-simplebar="">
+        <ul class="menubar">
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);">
+              <i class="icon-house"></i>
+              <span class="menu-label">Dashboard</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="index.html.htm">
+                  <span class="menu-label">Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="index-2.html.htm">
+                  <span class="menu-label">Agent Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="index-3.html.htm">
+                  <span class="menu-label">Analytics Dashboard</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="add-agent.html.htm">
+                  <span class="menu-label">Add Agents</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="all-agents.html.htm">
+                  <span class="menu-label">All Agents</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="agent-profile.html.htm">
+                  <span class="menu-label">Agent Profile</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="add-property.html.htm">
+                  <span class="menu-label">Add Property</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-list.html.htm">
+                  <span class="menu-label">Property List</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-grid.html.htm">
+                  <span class="menu-label">Property Grid</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="property-details.html.htm">
+                  <span class="menu-label">Property Details</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="chat.html.htm">
+              <i class="icon-message-square-text"></i>
+              <span class="menu-label">Chat</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="calendar.html.htm">
+              <i class="icon-calendar-days"></i>
+              <span class="menu-label">Calendar</span>
+            </a>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-mail-open"></i>
+              <span class="menu-label">Email</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="email/inbox.html.htm">
+                  <span class="menu-label">Inbox</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="email/compose.html.htm">
+                  <span class="menu-label">Compose</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="email/read-email.html.htm">
+                  <span class="menu-label">Read email</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-file"></i>
+              <span class="menu-label">Pages</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="pages/pricing.html.htm">
+                  <span class="menu-label">Pricing</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/faq.html.htm">
+                  <span class="menu-label">FAQ's</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/coming-soon.html.htm">
+                  <span class="menu-label">Coming Soon</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="pages/error-404.html.htm">
+                  <span class="menu-label">Error 404</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-circle-user-round"></i>
+              <span class="menu-label">Authentication</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/login.html.htm">
+                  <span class="menu-label">Login</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/register.html.htm">
+                  <span class="menu-label">Register</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/forgot-password.html.htm">
+                  <span class="menu-label">Forgot Password</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="authentication/new-password.html.htm">
+                  <span class="menu-label">New Password</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-folder-open"></i>
+              <span class="menu-label">UI Components</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="components/accordion.html.htm">
+                  <span class="menu-label">Accordion</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/alerts.html.htm">
+                  <span class="menu-label">Alerts</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/badge.html.htm">
+                  <span class="menu-label">Badge</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/breadcrumb.html.htm">
+                  <span class="menu-label">Breadcrumb</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/buttons.html.htm">
+                  <span class="menu-label">Buttons</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/typography.html.htm">
+                  <span class="menu-label">Typography</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/button-group.html.htm">
+                  <span class="menu-label">Button Group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/card.html.htm">
+                  <span class="menu-label">Card</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/collapse.html.htm">
+                  <span class="menu-label">Collapse</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/carousel.html.htm">
+                  <span class="menu-label">Carousel</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/dropdowns.html.htm">
+                  <span class="menu-label">Dropdowns</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/modal.html.htm">
+                  <span class="menu-label">Modal</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/list-group.html.htm">
+                  <span class="menu-label">List Group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/tabs.html.htm">
+                  <span class="menu-label">Tabs</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/offcanvas.html.htm">
+                  <span class="menu-label">Offcanvas</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/pagination.html.htm">
+                  <span class="menu-label">Pagination</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/popovers.html.htm">
+                  <span class="menu-label">Popovers</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/progress.html.htm">
+                  <span class="menu-label">Progress</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/scrollspy.html.htm">
+                  <span class="menu-label">Scrollspy</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/spinners.html.htm">
+                  <span class="menu-label">Spinners</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/toasts.html.htm">
+                  <span class="menu-label">Toasts</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="components/tooltips.html.htm">
+                  <span class="menu-label">Tooltips</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-star"></i>
+              <span class="menu-label">Icons</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="icons/flaticon.html.htm">
+                  <span class="menu-label">Flaticon</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="icons/lucide.html.htm">
+                  <span class="menu-label">Lucide</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="icons/fontawesome.html.htm">
+                  <span class="menu-label">Font Awesome</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-file-text"></i>
+              <span class="menu-label">Form Elements</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-elements.html.htm">
+                  <span class="menu-label">Form Elements</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-floating.html.htm">
+                  <span class="menu-label">Form floating</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-input-group.html.htm">
+                  <span class="menu-label">Form input group</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-layout.html">
+                  <span class="menu-label">Form layout</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/form-validation.html">
+                  <span class="menu-label">Form validation</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/flatpickr.html">
+                  <span class="menu-label">Flatpickr</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="forms/tagify.html">
+                  <span class="menu-label">Tagify</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-table-2"></i>
+              <span class="menu-label">Table</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="table/tables-basic.html">
+                  <span class="menu-label">Table</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="table/tables-datatable.html">
+                  <span class="menu-label">Datatable</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-chart-pie"></i>
+              <span class="menu-label">Charts</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="chart/apexchart.html">
+                  <span class="menu-label">Apex Chart</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="chart/chartjs.html">
+                  <span class="menu-label">Chart JS</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-map-pinned"></i>
+              <span class="menu-label">Maps</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item">
+                <a class="menu-link" href="maps/jsvectormap.html">
+                  <span class="menu-label">JS Vector Map</span>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a class="menu-link" href="maps/leaflet.html">
+                  <span class="menu-label">Leaflet</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="javascript:void(0);">
+              <i class="icon-badge-percent"></i>
+              <span class="menu-label">Badge</span>
+              <span class="badge badge-sm rounded-pill bg-secondary ms-2 float-end">5</span>
+            </a>
+          </li>
+          <li class="menu-item menu-arrow">
+            <a class="menu-link" href="javascript:void(0);" role="button">
+              <i class="icon-layers"></i>
+              <span class="menu-label">Multi Level</span>
+            </a>
+            <ul class="menu-inner">
+              <li class="menu-item menu-arrow">
+                <a class="menu-link" href="javascript:void(0);">
+                  <span class="menu-label">Multi Level 2</span>
+                </a>
+                <ul class="menu-inner">
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                  <li class="menu-item">
+                    <a class="menu-link" href="javascript:void(0);">
+                      <span class="menu-label">Multi Level 3</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="app-footer">
+        <a href="pages/faq.html.htm" class="btn btn-outline-light btn-shadow btn-app-nav w-100">
+          <i class="fi fi-rs-interrogation text-primary"></i>
+          <span class="nav-text">Help and Support</span>
+        </a>
+      </div>
+    </aside>
+    <!-- end::UrbanHub Sidebar Menu -->
+
+    <main class="app-wrapper">
+      <div class="row">
+        <div class="col-lg-12">
+            <div class="card">
+              <div class="card-header">
+                <h6 class="card-title">Departments</h6>
+              </div>
+              <div class="card-body">
+                <h6 class="mb-0">The following are the Approvals required for Establishment of your Unit. Please select the Approvals for which you intend to apply for.</h6>
+                <form class="row g-3 needs-validation" novalidate="">
+                      <div class="alert alert-danger mt-3" role="alert">
+                        <i class="fi fi-ss-octagon-exclamation me-1"></i>Note: Before starting construction You have to obtain all the below
+                      </div>
+                      <div class="alert alert-success mt-1" role="alert">
+                        <i class="fi fi-sr-trophy-star me-1"></i>approvals: Otherwise You will be penalised as per provisions.
+                      </div>
+                    <div class="col-12">
+                      <div class="border rounded-2 mb-4">
+                        <!-- <div class="border-bottom p-3">
+                          <h6 class="card-title">Table without Card</h6>
+                        </div> -->
+                        <div class="table-responsive">
+                          <table class="table table-striped table-border-bottom-0 mb-0">
+                            <thead class="table-light">
+                              <tr>
+                                <th>S No</th>
+                                <th>Approval Required for</th>
+                                <th>Department Name</th>
+                                <th>Fee(Rs.)</th>
+                                <th>Apply for Approval</th>
+                                <th>Amount</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>1</td>
+                                <td>Building Permit Release Fee</td>
+                                <td>Panchayat Raj</td>
+                                <td>200000000</td>
+                                <td class="text-center"><input class="form-check-input m-0" data-checkbox="" type="checkbox"></td>
+                                <td>0</td>
+                              </tr>
+                               <tr>
+                                <td>2</td>
+                                <td>Industrial Building Plan Approval from DT&CP</td>
+                                <td>Town and Country Planning</td>
+                                <td>5000</td>
+                                <td class="text-center"><input class="form-check-input m-0" data-checkbox="" type="checkbox"></td>
+                                <td>0</td>
+                              </tr>
+                              <tr>
+                                <td>3</td>
+                                <td>Industry Department User Charges</td>
+                                <td>Industries</td>
+                                <td>5000</td>
+                                <td class="text-center"><input class="form-check-input m-0" data-checkbox="" type="checkbox"></td>
+                                <td>5000.00</td>
+                              </tr>
+                              <tr>
+                                <td>4</td>
+                                <td>Service Connection Certificate from TGNPDCL</td>
+                                <td>TGNPDCL</td>
+                                <td>0</td>
+                                <td class="text-center"><input class="form-check-input m-0" data-checkbox="" type="checkbox"></td>
+                                <td>0</td>
+                              </tr>
+                              <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <th class="text-center">Total Fee</th>
+                                <th>10,000</th>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    </div>  
+
+                    <div class="alert alert-danger mt-3" role="alert">
+                        <i class="fi fi-ss-octagon-exclamation me-1"></i>Note: <ul>
+                          <li>1. Initial Department fee has to be paid through TG-iPASS online system.</li>
+                          <li>2. Any Additional payment raised by the department has to be paid through TG-iPASS online system.</li>
+                          <li>3. If any payment done through the respective department will not be considered and stage of the application will not be escalated.</li>
+                        </ul>
+                      </div>
+
+
+                  <div class="col-12 d-flex" style="justify-content: center; gap:10px;">
+                    <button type="button" class="btn btn-warning waves-effect waves-light">Clear All</button>
+                    <button class="btn btn-primary" type="submit">Submit</button>
+                    <a href="EntrepreneurDetails.html" <button class="btn btn-primary" type="submit">Next</a></button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+      </div>
+
+    </main>
+
+    <!-- begin::UrbanHub Footer -->
+    <footer class="footer-wrapper">
+      <div class="container-fluid">
+        <div class="row g-3">
+          <div class="col-md-8 text-center text-md-start">
+            <p class="mb-0">CMS Computers India Pvt. Ltd.</p>
+          </div>
+          <div class="col-md-4">
+            <ul class="d-flex list-inline mb-0 gap-4 flex-wrap justify-content-center justify-content-md-end">
+              <li>
+                <a class="text-body" href="index.html">Home</a>
+              </li>
+              <li>
+                <a class="text-body" href="pages/faq.html.htm">Faq's</a>
+              </li>
+              <li>
+                <a class="text-body" href="pages/faq.html.htm">Support</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end::UrbanHub Footer -->
+
+  </div>
+  <!-- begin::UrbanHub Page Scripts -->
+  <script src="assets/libs/global/global.min.js"></script>
+  <script src="assets/libs/jsvectormap/jsvectormap.min.js"></script>
+  <script src="assets/libs/jsvectormap/maps/world.js"></script>
+  <script src="assets/js/jsvectormap.js"></script>
+  <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/js/apexchart.js"></script>
+  <script src="assets/js/appSettings.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+
+ <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- end::UrbanHub Page Scripts -->
+   <script>
+    function toggleMenu() {
+  document.querySelector(".menu").classList.toggle("active");
+}
+
+/* Load icons */
+lucide.createIcons();
+   </script>
+</body>
+
+</html>

@@ -1,0 +1,584 @@
+/* Dynamic UI page: content width (top offset from fixed header + menu via tgipass-fixed-topnav.css) */
+body.dynamicui-page main.app-wrapper {
+  margin-top: 0;
+  width: auto;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+html[data-tgipass-menu-layout="vertical"] body.dynamicui-page nav.breadcrumb {
+  margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px);
+  margin-right: 8px;
+  width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px);
+  max-width: calc(100vw - var(--tgipass-vertical-menu-width, 220px) - 16px);
+  box-sizing: border-box;
+}
+
+html[data-tgipass-menu-layout="horizontal"] body.dynamicui-page nav.breadcrumb {
+  margin-left: 8px;
+  margin-right: 8px;
+  width: calc(100% - 16px);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Vertical sidebar: full-height column on Dynamic UI (desktop) */
+@media (min-width: 992px) {
+  html[data-tgipass-menu-layout="vertical"] body.dynamicui-page header.uh-topnav,
+  html[data-tgipass-menu-layout="vertical"] body.dynamicui-page .uh-topnav {
+    display: flex;
+    height: calc(100vh - var(--app-header-height, 70px));
+    min-height: calc(100vh - var(--app-header-height, 70px));
+  }
+}
+
+html[data-tgipass-menu-layout="vertical"] body.dynamicui-page main.app-wrapper {
+  margin-top: 0;
+  margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px) !important;
+  width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px) !important;
+  max-width: none;
+}
+
+html[data-tgipass-menu-layout="horizontal"] body.dynamicui-page main.app-wrapper {
+  margin-left: 8px;
+  margin-right: 8px;
+  width: calc(100% - 16px);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+html[data-tgipass-menu-layout="horizontal"] body.dynamicui-page .footer-wrapper {
+  margin-left: 8px !important;
+  margin-right: 8px !important;
+  width: calc(100% - 16px) !important;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+html[data-tgipass-menu-layout="vertical"] body.dynamicui-page .footer-wrapper {
+  margin-left: calc(var(--tgipass-vertical-menu-width, 220px) + 8px) !important;
+  margin-right: 8px !important;
+  width: calc(100% - var(--tgipass-vertical-menu-width, 220px) - 16px) !important;
+  max-width: calc(100vw - var(--tgipass-vertical-menu-width, 220px) - 16px);
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+@media (max-width: 991.98px) {
+  body.dynamicui-page main.app-wrapper,
+  html[data-tgipass-menu-layout="vertical"] body.dynamicui-page main.app-wrapper {
+    margin-top: 0;
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+    width: calc(100% - 16px) !important;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  body.dynamicui-page nav.breadcrumb,
+  html[data-tgipass-menu-layout="vertical"] body.dynamicui-page nav.breadcrumb {
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+    width: calc(100% - 16px) !important;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  body.dynamicui-page .footer-wrapper {
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+    width: calc(100% - 16px) !important;
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+}
+
+body.dynamicui-page .container-fluid {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.dynamicui-page .du-hero {
+  background: linear-gradient(135deg, var(--tgipass-btn-primary-bg, #0D919C) 0%, var(--tgipass-btn-dark-bg, #08363A) 100%);
+  color: #fff;
+  border-radius: 0.75rem;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.dynamicui-page .du-hero p {
+  margin-bottom: 0;
+  opacity: 0.9;
+}
+
+.dynamicui-page .du-scope-card {
+  border-left: 4px solid var(--tgipass-btn-primary-bg, #0D919C);
+}
+
+.dynamicui-page .du-scope-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 2rem;
+  background: var(--bs-light);
+  color: var(--bs-dark);
+  white-space: nowrap;
+}
+
+.dynamicui-page .du-scope-badge.has-override {
+  background: var(--tgipass-btn-primary-bg, #0D919C);
+  color: #fff;
+}
+
+.dynamicui-page .du-scope-hint {
+  font-size: 0.8125rem;
+  color: var(--bs-secondary-color);
+  padding: 0.65rem 0.85rem;
+  background: var(--bs-secondary-bg);
+  border-radius: 0.5rem;
+}
+
+.dynamicui-page .du-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--bs-heading-color);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--tgipass-btn-primary-bg, #0D919C);
+  display: inline-block;
+}
+
+.dynamicui-page .du-card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.75rem;
+  background: var(--bs-body-bg);
+  height: 100%;
+  transition: box-shadow 0.2s ease;
+}
+
+.dynamicui-page .du-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.dynamicui-page .du-card-header {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid var(--bs-border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.dynamicui-page .du-class-badge {
+  font-family: var(--bs-font-monospace);
+  font-size: 0.75rem;
+  background: var(--bs-light);
+  color: var(--bs-dark);
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.35rem;
+  white-space: nowrap;
+}
+
+.dynamicui-page .du-preview {
+  padding: 1.25rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  background: var(--bs-secondary-bg);
+  border-radius: 0 0 0.75rem 0.75rem;
+}
+
+.dynamicui-page .du-controls {
+  padding: 0.875rem 1rem;
+}
+
+.dynamicui-page .du-control-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.dynamicui-page .du-control-row label {
+  font-size: 0.75rem;
+  color: var(--bs-secondary-color);
+  margin-bottom: 0;
+  min-width: 58px;
+}
+
+.dynamicui-page .du-control-row input[type="color"] {
+  width: 42px;
+  height: 32px;
+  padding: 2px;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.35rem;
+  cursor: pointer;
+  background: transparent;
+}
+
+.dynamicui-page .du-control-row .du-hex {
+  font-family: var(--bs-font-monospace);
+  font-size: 0.7rem;
+  color: var(--bs-secondary-color);
+  flex: 1;
+  text-align: right;
+}
+
+.dynamicui-page .du-nav-layout-preview {
+  border: 1px dashed var(--bs-border-color);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--bs-tertiary-bg);
+}
+
+.dynamicui-page .du-nav-layout-sample {
+  display: grid;
+  gap: 6px;
+  min-height: 88px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.dynamicui-page .du-nav-layout-sample.horizontal {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr;
+}
+
+.dynamicui-page .du-nav-layout-sample.vertical {
+  grid-template-columns: 72px 1fr;
+  grid-template-rows: auto 1fr;
+}
+
+.dynamicui-page .du-nav-layout-sample.vertical .du-nav-layout-header {
+  grid-column: 1 / -1;
+}
+
+.dynamicui-page .du-nav-layout-sample.vertical .du-nav-layout-bar {
+  grid-row: 2;
+  min-height: 72px;
+}
+
+.dynamicui-page .du-nav-layout-sample.vertical .du-nav-layout-content {
+  grid-row: 2;
+}
+
+.dynamicui-page .du-nav-layout-header,
+.dynamicui-page .du-nav-layout-bar,
+.dynamicui-page .du-nav-layout-content {
+  border-radius: 6px;
+  padding: 8px 6px;
+}
+
+.dynamicui-page .du-nav-layout-header {
+  background: var(--bs-secondary-bg);
+  color: var(--bs-body-color);
+}
+
+.dynamicui-page .du-nav-layout-bar {
+  background: linear-gradient(101.72deg, var(--tgipass-topnav-bg, #0d919c) 14.51%, var(--tgipass-topnav-bg-end, #034c52) 95.93%);
+}
+
+html[data-tgipass-topnav-via="1"] .dynamicui-page .du-nav-layout-bar,
+html[data-tgipass-topnav-via="1"] .du-topnav-sample,
+html[data-tgipass-topnav-via="1"] #du-topnav-sample {
+  background: linear-gradient(
+    101.72deg,
+    var(--tgipass-topnav-bg, #0d919c) 14.51%,
+    var(--tgipass-topnav-bg-via) 55%,
+    var(--tgipass-topnav-bg-end, #034c52) 95.93%
+  );
+}
+
+.dynamicui-page .du-nav-layout-content {
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  color: var(--bs-secondary-color);
+  min-height: 40px;
+}
+
+.dynamicui-page .du-layout-preview {
+  border: 1px dashed var(--bs-border-color);
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: var(--bs-tertiary-bg);
+}
+
+.dynamicui-page .du-layout-preview-menu.is-vertical {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px !important;
+}
+
+.dynamicui-page .du-layout-preview-chip {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--tgipass-topnav-bg, #0d919c);
+  color: #fff;
+  font-size: inherit;
+}
+
+.dynamicui-page .du-layout-preview-menu.is-vertical .du-layout-preview-chip {
+  display: block;
+  text-align: left;
+}
+
+.dynamicui-page .du-dashboard-grid-preview .du-dash-split-sample {
+  display: flex;
+  gap: 8px;
+  min-height: 100px;
+}
+
+.dynamicui-page .du-dash-notify-sample {
+  flex: 0 0 var(--du-preview-notify, 33.33%);
+  background: var(--tgipass-btn-info-bg, #02b4fa);
+  color: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.dynamicui-page .du-dash-main-sample {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.dynamicui-page .du-dash-cards-sample {
+  display: grid;
+  grid-template-columns: repeat(var(--du-preview-card-cols, 3), minmax(0, 1fr));
+  gap: 6px;
+}
+
+.dynamicui-page .du-dash-card-sample {
+  display: block;
+  min-height: 36px;
+  border-radius: 6px;
+  background: var(--bs-secondary-bg);
+  border: 1px solid var(--bs-border-color);
+}
+
+.dynamicui-page .du-font-preview {
+  padding: 1.5rem;
+  border: 1px dashed var(--bs-border-color);
+  border-radius: 0.5rem;
+  background: var(--bs-secondary-bg);
+}
+
+.dynamicui-page .du-font-preview h5 {
+  margin-bottom: 0.25rem;
+}
+
+.dynamicui-page .du-nav-bg-preview {
+  padding: 1rem;
+  border: 1px dashed var(--bs-border-color);
+  border-radius: 0.5rem;
+  background: var(--bs-secondary-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.dynamicui-page .du-topnav-sample {
+  height: 40px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.dynamicui-page .du-menubar-sample {
+  height: 56px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  color: var(--bs-body-color);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border: 1px solid var(--bs-border-color);
+}
+
+.dynamicui-page .du-actions {
+  position: sticky;
+  bottom: 1rem;
+  z-index: 10;
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.dynamicui-page .du-usage {
+  font-size: 0.7rem;
+  color: var(--bs-secondary-color);
+}
+
+.dynamicui-page .du-subtle-grid .du-preview {
+  min-height: 56px;
+}
+
+.dynamicui-page .du-size-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 1rem;
+  background: var(--bs-secondary-bg);
+  border-radius: 0.5rem;
+}
+
+.du-toast {
+  position: fixed;
+  bottom: 5rem;
+  right: 1.5rem;
+  z-index: 1050;
+  padding: 0.75rem 1.25rem;
+  background: var(--tgipass-btn-primary-bg, #0D919C);
+  color: #fff;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s, transform 0.3s;
+  pointer-events: none;
+}
+
+.du-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dynamicui-page .du-components-body.du-loading {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.dynamicui-page .du-inventory-card .card-body,
+.dynamicui-page .du-inventory-card {
+  padding: 1rem 1.25rem;
+}
+
+.dynamicui-page .du-summary-source {
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+}
+
+.dynamicui-page .du-summary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dynamicui-page .du-chip {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  background: var(--bs-secondary-bg);
+  border-radius: 2rem;
+  color: var(--bs-body-color);
+}
+
+.dynamicui-page .du-chip-val {
+  font-weight: 700;
+  color: var(--tgipass-btn-primary-bg, #0D919C);
+}
+
+.dynamicui-page .du-count-badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.15rem 0.45rem;
+  margin-left: 0.35rem;
+  border-radius: 2rem;
+  background: var(--tgipass-btn-info-bg, #02B4FA);
+  color: #fff;
+  vertical-align: middle;
+}
+
+.dynamicui-page .du-section-count {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--bs-secondary-color);
+  margin-left: 0.35rem;
+}
+
+.dynamicui-page .du-class-badge-wide {
+  white-space: normal;
+  word-break: break-all;
+  max-width: 70%;
+}
+
+.dynamicui-page .du-utility-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dynamicui-page .du-utility-tag {
+  font-size: 0.75rem;
+  font-family: var(--bs-font-monospace);
+  padding: 0.3rem 0.6rem;
+  background: var(--bs-light);
+  border-radius: 0.35rem;
+  color: var(--bs-dark);
+}
+
+.dynamicui-page .du-utility-tag em {
+  font-style: normal;
+  color: var(--bs-secondary-color);
+}
+
+.dynamicui-page .du-typo-item {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  height: 100%;
+}
+
+.dynamicui-page .du-typo-item code {
+  font-size: 0.75rem;
+}
+
+.dynamicui-page .du-typo-sample {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--bs-border-color);
+}
+
+.dynamicui-page .du-live-card .du-preview button,
+.dynamicui-page .du-live-card .du-preview a.btn {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dynamicui-page .du-font-hint {
+  padding: 0.5rem 0.75rem;
+  background: var(--bs-secondary-bg);
+  border-radius: 0.35rem;
+}
+
+.dynamicui-page .du-form-preview {
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.dynamicui-page .du-form-preview .form-check {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
